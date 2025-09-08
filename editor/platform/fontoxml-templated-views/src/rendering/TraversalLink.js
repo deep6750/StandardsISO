@@ -1,0 +1,1 @@
+class i{constructor(){this.parentTraversal=void 0;this._previousLink=void 0;this._nextLink=void 0;this.parentTraversal=null;this._previousLink=null;this._nextLink=null}}export default i;

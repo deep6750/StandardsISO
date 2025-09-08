@@ -1,0 +1,1 @@
+import r from"./Duration";export default function o(o,t){const n=r.fromString(o);const f=r.fromString(t);return n.compare(f)}

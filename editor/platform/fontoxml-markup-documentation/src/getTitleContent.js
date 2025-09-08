@@ -1,0 +1,1 @@
+import r from"fontoxml-blueprints/src/readOnlyBlueprint";import e from"fontoxml-schema-experience/src/format";import t from"fontoxml-selectors/src/evaluateXPathToString";export default function o(o,n=r,i){const a=e.metadata.get("title-query",o,n,{currentHierarchyNodeId:i});if(!a){return""}return t(a,o,n,undefined,{currentHierarchyNodeId:i})}

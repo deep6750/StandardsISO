@@ -1,0 +1,1 @@
+class i{constructor(i,s){this._parentNode=void 0;this._extensionPossibilities=void 0;this._parentNode=i;this._extensionPossibilities=s}acceptsNodeAtOffset(i,s){if(i>=this._extensionPossibilities.length){return false}return this._extensionPossibilities[i].some((function(i){return i(s)}))}}export default i;

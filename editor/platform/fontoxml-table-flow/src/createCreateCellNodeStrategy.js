@@ -1,0 +1,1 @@
+import e from"fontoxml-dom-namespaces/src/namespaceManager";function n(n,r){return function t(o,a,m){return e.createElementNS(o.node,n,r)}}export default n;

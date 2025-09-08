@@ -1,0 +1,1 @@
+import t from"fontoxml-dom-identification/src/getNodeId";import e from"./findMathElement";import o from"./primitives/serializeMathElementToMathMLString";const i=["serializeMathElementToMathMLString",function i(r){const n=e(r.contextNodeId);if(n){r.mathNodeId=t(n);r.mathNodeStructure=o(n)}return r}];export default i;

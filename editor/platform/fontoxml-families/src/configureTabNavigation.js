@@ -1,0 +1,1 @@
+import{ensureXQExpression as t}from"fontoxml-selectors/src/xq";export default function o(o,e,r,a){if(!r){return}o.addDeclarations(t(e),a,{"tab-navigation-item-selector":r})}

@@ -1,0 +1,1 @@
+import{css as e}from"glamor";const o=e({whiteSpace:"nowrap",textOverflow:"ellipsis",overflow:"hidden"});export default o;

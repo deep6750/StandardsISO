@@ -1,0 +1,1 @@
+class t{constructor(){this._content=void 0;this._content=[]}addContent(t){let n=this._content.findIndex((function(n){return(n.priority||1)<(t.priority||1)}));if(n<0){n=this._content.length}this._content.splice(n,0,t)}getAllContent(){return this._content}}const n=new t;export default n;

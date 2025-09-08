@@ -1,0 +1,1 @@
+import o from"fontoxml-modular-ui/src/uiManager";import r from"./ui/KeyboardShortcutsModal";export default function t(){o.registerReactComponent("KeyboardShortcutsModal",r)}

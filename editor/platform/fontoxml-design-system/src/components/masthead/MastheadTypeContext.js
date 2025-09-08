@@ -1,0 +1,1 @@
+import{createContext as t}from"react";const e=t("default");export default e;

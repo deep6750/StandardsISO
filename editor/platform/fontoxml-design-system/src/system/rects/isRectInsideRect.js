@@ -1,0 +1,1 @@
+const t=(t,o)=>t.left>=o.left&&t.right<=o.right&&t.top>=o.top&&t.bottom<=o.bottom;export default t;

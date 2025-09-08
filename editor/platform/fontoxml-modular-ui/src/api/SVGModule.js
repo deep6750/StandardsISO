@@ -1,0 +1,1 @@
+export const GET_AS_STRING=Symbol("GET_AS_STRING");export default class S{constructor(S){this[GET_AS_STRING]=void 0;this[GET_AS_STRING]=()=>S}}

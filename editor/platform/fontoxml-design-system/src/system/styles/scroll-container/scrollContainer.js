@@ -1,0 +1,1 @@
+import{css as o}from"glamor";import r from"../padding/fixPaddingBottomPlusOverflowY";import t from"../padding/padding";const a=(a,d="auto",f="hidden")=>o({overflowX:f,overflowY:d,transform:"translateZ(0)",willChange:"transform"},t(a),r(a));export default a;

@@ -1,0 +1,1 @@
+export default function o(o,n,e){const t=o.findHeaderRowNodes({node:n},{},e);const d=o.findBodyRowNodes({node:n},{},e);const s=o.findFooterRowNodes({node:n},{},e);const u=t.length+d.length+s.length;const c=o.getNumberOfColumns({node:n},{},e);return{rowCount:u,columnCount:c}}

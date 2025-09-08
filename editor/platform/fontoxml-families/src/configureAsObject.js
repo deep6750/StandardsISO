@@ -1,0 +1,1 @@
+import e from"./configureAsBaseObject";import t from"./object/ObjectTemplate";export default function o(o,r,c,f){e(o,r,new t(f),{},c,f)}

@@ -1,0 +1,1 @@
+import{createXQ as t}from"fontoxml-selectors/src/xq";const e=t({defaultElementNamespaceURI:"http://www.w3.org/1999/xhtml"});export default e;

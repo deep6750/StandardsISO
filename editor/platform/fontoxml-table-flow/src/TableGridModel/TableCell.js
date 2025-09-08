@@ -1,0 +1,1 @@
+class i{constructor(i,t,s,e){this.origin=void 0;this.size=void 0;this.data=void 0;this.element=void 0;this.origin=i;this.size=t;this.data=e||{};this.element=s}clone(){const t=this.element.cloneNode(false);return new i(JSON.parse(JSON.stringify(this.origin)),JSON.parse(JSON.stringify(this.size)),t,JSON.parse(JSON.stringify(this.data)))}}export default i;

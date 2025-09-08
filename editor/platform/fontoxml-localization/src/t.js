@@ -1,0 +1,1 @@
+import o from"./localizationManager";export default function r(r,t,a){return o.format(r,t,a)}

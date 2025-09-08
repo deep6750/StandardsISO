@@ -1,0 +1,1 @@
+import o from"fontoxml-selection/src/selectionManager";import t from"fontoxml-selectors/src/useExternalDataInXPath";export default function e(e){const n=t(e.domFacade,(t=>o.selectionChangeNotifier.addCallback((function e(){if(o.getCommonAncestorContainer()===n){return}t()}))),(()=>o.getCommonAncestorContainer()));return n}

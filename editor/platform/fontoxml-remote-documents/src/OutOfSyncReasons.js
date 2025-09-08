@@ -1,0 +1,1 @@
+var n=function(n){n["NOT_FOUND"]="not found";n["ACCESS_FORBIDDEN"]="access forbidden";n["CMS_REVISION_CHANGED"]="cms revision changed";return n}(n||{});export default n;

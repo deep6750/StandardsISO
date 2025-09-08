@@ -1,0 +1,7 @@
+{
+	"dependencies": {
+		"fontoxml-configuration": "*",
+		"fontoxml-errors": "*"
+	},
+	"role": "internal"
+}

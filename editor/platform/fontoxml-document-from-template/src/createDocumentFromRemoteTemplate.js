@@ -1,0 +1,1 @@
+import o from"fontoxml-remote-documents/src/documentLoader";import t from"./api/createDocumentFromTemplateDocument";export default async function e(e,m){const r=await o.loadDocument(e,{detachFromCms:true});return t(r,m)}

@@ -1,0 +1,1 @@
+function t(t,e,o){return o.metadata.get("block-types",t,e)}const e={getBlockTypesForNode:t};export default e;

@@ -1,0 +1,1 @@
+var T=function(T){T["ANNOTATION"]="ENTITY_TYPE_ANNOTATION";T["REPLY"]="ENTITY_TYPE_REPLY";return T}(T||{});export default T;

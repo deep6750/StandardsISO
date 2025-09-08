@@ -1,0 +1,1 @@
+import o from"fontoxml-block-flow/src/BlockTypeClass";const l=new o("C");export default l;

@@ -1,0 +1,1 @@
+{"set-scope-selector-node":{"steps":{"type":"action/setScopeSelectorNodeId","data":{"contextNodeId":"{{contextNodeId}}","scopeSelectorName":"{{scopeSelectorName}}","scrollIntoView":true}}}}

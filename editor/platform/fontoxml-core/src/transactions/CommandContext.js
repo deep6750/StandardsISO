@@ -1,0 +1,1 @@
+import o from"../dom/dom";import t from"./transactionManager";export default class n{constructor(t){this.transactionInfo=void 0;this.dom=void 0;this.format=void 0;this.transactionInfo=null;this.dom=o;this.format=t}setTransactionInfo(o){this.transactionInfo=o}onBeforeBlueprintRealize(o,n){return t.onBeforeBlueprintRealize(o,n,this.transactionInfo)}}

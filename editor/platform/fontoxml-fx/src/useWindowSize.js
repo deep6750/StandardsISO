@@ -1,0 +1,1 @@
+import{useCallback as e,useLayoutEffect as i,useState as n}from"react";function t(){const[t,r]=n({width:0,height:0});const w=e((()=>{r({width:window.innerWidth,height:window.innerHeight})}),[]);i((()=>{r({width:window.innerWidth,height:window.innerHeight});window.addEventListener("resize",w);return()=>{window.removeEventListener("resize",w)}}),[]);return t}export default t;

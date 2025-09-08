@@ -1,0 +1,1 @@
+import e from"./DependencyTrackingDomFacade";export default class t{constructor(e){this._domFacade=void 0;this._domFacade=e}get(t,a){const c=new e(this._domFacade,a);let d;let n=false;try{d=t(c)}catch(e){d=e;n=true}const o=c.getDependencySummary();return{dependencySummary:o,isThrown:n,value:d}}}

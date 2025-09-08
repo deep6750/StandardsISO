@@ -1,0 +1,1 @@
+import e from"./createIconWidget";export default function r(r,o){o=o||{};return r?e("check-square-o",o):e("square-o",o)}

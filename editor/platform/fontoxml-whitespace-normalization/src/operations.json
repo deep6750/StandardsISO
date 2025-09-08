@@ -1,0 +1,1 @@
+{"normalize-whitespace":{"steps":{"type":"custom-mutation/normalize-whitespace","data":{"contextNodeId":"{{contextNodeId}}"}}},"move-caret-over-virtual-space":{"steps":{"type":"custom-mutation/move-caret-over-virtual-space"}},"remove-virtual-space":{"steps":{"type":"custom-mutation/remove-virtual-space"}}}

@@ -1,0 +1,1 @@
+let e=0;const t=new Map;const r=new Map;export function generateLabelQueryRefKey(n){if(t.has(n)){return t.get(n)}const a=`labelQueryRef_${e}`;t.set(n,a);r.set(a,n);e++;return a}export function getLabelQueryFromRef(e){if(!r.has(e)){throw new Error(`The labelQueryRef "${e}" does not exist in the labelQueryByLabelQueryRefKey map.`)}return r.get(e)}

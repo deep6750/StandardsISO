@@ -1,0 +1,1 @@
+function e(e,t){if(!e&&!t){return false}if(e&&!t||!e&&t){return true}const n=Object.keys(e);const r=Object.keys(t);return n.length!==r.length||n.some((n=>e[n]!==t[n]))}export default e;

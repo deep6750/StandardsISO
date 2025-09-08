@@ -1,0 +1,1 @@
+import o from"fontoxml-connectors-standard/src/validateResponseProperty";import t from"fontoxml-connectors-standard/src/validateResponseStatus";import n from"./validateAnnotation";export default function a(a){t(a,[201,400,403]);if(!a.ok){return}o(a.body,"annotation","body.annotation");const r=a.body.annotation;n(r,"body.annotation")}

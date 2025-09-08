@@ -1,0 +1,1 @@
+import t from"fontoxml-configuration/src/configurationManager";export default function a(){t.setDefault("node-metadata-hash-xpath",null)}

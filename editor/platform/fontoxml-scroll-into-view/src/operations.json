@@ -1,0 +1,1 @@
+{"scroll-node-into-view":{"steps":{"type":"action/scrollNodeIntoView"}},"scroll-up-in-content-view":{"keyBinding":"page-up","osxKeyBinding":"page-up","steps":{"type":"action/scrollPageUpInContentView"}},"scroll-down-in-content-view":{"keyBinding":"page-down","osxKeyBinding":"page-down","steps":{"type":"action/scrollPageDownInContentView"}}}

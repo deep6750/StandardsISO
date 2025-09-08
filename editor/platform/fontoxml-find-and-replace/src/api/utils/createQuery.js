@@ -1,0 +1,1 @@
+export default function e(e,n){const r=e.split("").map((function(e){return e.replace(/[-[\]/{}()*+?.\\^$|]/g,"\\$&")})).join("");return{queryString:e,regex:new RegExp(r,n.isCaseSensitive?"g":"ig"),matchWholeWord:!!n.isWholeWordOnly}}

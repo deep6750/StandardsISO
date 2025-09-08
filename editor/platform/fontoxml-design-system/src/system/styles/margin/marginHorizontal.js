@@ -1,0 +1,1 @@
+import{css as r}from"glamor";import m from"./marginLeft";import o from"./marginRight";const t=t=>r(m(t),o(t));export default t;

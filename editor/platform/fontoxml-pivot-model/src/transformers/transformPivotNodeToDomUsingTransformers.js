@@ -1,0 +1,1 @@
+export default function t(t,o,e,n,r){for(let f=0,l=o.length;f<l;++f){const l=o[f];const u=l.transformPivotTreeToDomNodes(t,e,n,r);if(u){return u}}return null}

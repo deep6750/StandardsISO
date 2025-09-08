@@ -1,0 +1,1 @@
+import r from"fontoxml-views/src/View";import e from"./layoutBasedCursorNavigationManager";export default class o extends r{constructor(r,o){super();this._removeFromManager=void 0;this._removeFromManager=e.addView(r,o)}destroy(){this._removeFromManager();super.destroy()}}

@@ -1,0 +1,1 @@
+import e from"fontoxml-families/src/configureAsBaseObject";import{ensureXQExpression as o}from"fontoxml-selectors/src/xq";import t from"./api/template/WirisMathMLTemplate";export default function r(r,m,f,i,s){i=i?o(i):i;e(r,m,new t(i,false),{},f,s)}

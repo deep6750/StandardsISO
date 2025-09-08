@@ -1,0 +1,1 @@
+import{toColorVars as o}from"../color";import r from"./fontoBlue";import t from"./neutral";const e={fontoBlue:o(r),neutral:o(t)};export default e;

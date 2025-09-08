@@ -1,0 +1,1 @@
+export default class t{constructor(t){this.operationIsActive=void 0;this.operationIsEnabled=void 0;this.operationIsActive=false;this.operationIsEnabled=t}static notAllowed(){return new t(false)}static ok(){return new t(true)}}

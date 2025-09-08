@@ -1,0 +1,1 @@
+function e(e){const c={};Object.keys(e).forEach((n=>{const o=e[n];if(e[n]&&o.clone){c[n]=o.clone()}else{c[n]=e[n]}}));return c}export default e;

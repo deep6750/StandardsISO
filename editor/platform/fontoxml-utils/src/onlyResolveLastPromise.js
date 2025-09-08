@@ -1,0 +1,1 @@
+export default function e(e){let n=null;return(...r)=>{if(n){n()}return Promise.race([new Promise((function(e,r){n=r})),e(...r).then((e=>{n=null;return e}))])}}

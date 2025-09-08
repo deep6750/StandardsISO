@@ -1,0 +1,1 @@
+export default function t(t){return t.type.split("/")[1]}

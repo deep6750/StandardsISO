@@ -1,0 +1,9 @@
+{
+	"dependencies": {
+		"fontoxml-families": "*",
+		"fontoxml-operations": "*",
+		"fontoxml-structure": "*"
+	},
+	"devDependencies": {},
+	"role": "add-on"
+}

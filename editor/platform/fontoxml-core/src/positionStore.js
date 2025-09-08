@@ -1,0 +1,1 @@
+import o from"./dom/dom";export default o.positions;

@@ -1,0 +1,1 @@
+export function createRecreateColumnName(e){return function c(n,t,a){if(!n.specification.columnName){n.specification.columnName=`${e}-${n.columnIndex}`}}}const e={createRecreateColumnName:createRecreateColumnName};export default e;

@@ -1,0 +1,20 @@
+{
+	"dependencies": {
+		"fontoxml-base-flow": "*",
+		"fontoxml-blueprints": "*",
+		"fontoxml-configuration": "*",
+		"fontoxml-core": "*",
+		"fontoxml-documents": "*",
+		"fontoxml-dom-identification": "*",
+		"fontoxml-dom-utils": "*",
+		"fontoxml-schema-experience": "*",
+		"fontoxml-selectors": "*",
+		"fontoxml-validation": "*",
+		"fontoxml-whitespace-normalization": "*"
+	},
+	"devDependencies": {
+		"fontoxml-indices": "*",
+		"fontoxml-vendors": "*"
+	},
+	"role": "internal"
+}

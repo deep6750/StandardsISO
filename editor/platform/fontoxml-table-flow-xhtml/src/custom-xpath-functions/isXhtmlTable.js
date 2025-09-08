@@ -1,0 +1,1 @@
+import o from"fontoxml-table-flow/src/isTableNodeInstanceOfTableDefinition";import t from"../table-definition/XhtmlTableDefinition";const e=[{namespaceURI:"http://www.fontoxml.com/functions",localName:"is-xhtml-table"},["node()?"],"xs:boolean",function(e,n){return n&&o(e.domFacade,n,t)}];export default e;

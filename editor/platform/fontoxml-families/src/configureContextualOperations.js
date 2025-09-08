@@ -1,0 +1,1 @@
+import{configureOrthogonalContextualOperations as o}from"fontoxml-operations/src/contextualOperationSets";import t from"fontoxml-operations/src/validateContextualOperations";import{ensureXQExpression as r}from"fontoxml-selectors/src/xq";export default function e(e,n,i,a){if(!i){return}t(i);o(e,r(n),{priority:a,contextualOperations:i})}

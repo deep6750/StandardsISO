@@ -1,0 +1,1 @@
+import e from"fontoxml-views/src/View";class r extends e{constructor(e,r){super();this._deregisterView=void 0;this._deregisterView=r(e)}destroy(){super.destroy();this._deregisterView()}}export default r;

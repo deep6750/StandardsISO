@@ -1,0 +1,1 @@
+import o from"fontoxml-configuration/src/configurationManager";const t=o.get("additional-whitespace-code-points");const n=" ";const c=n.codePointAt(0);const e=new Set([9,10,13,c].concat(t));export default function i(o){return e.has(o)}

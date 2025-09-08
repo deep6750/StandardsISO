@@ -1,0 +1,1 @@
+import{NAVIGATOR_BORDER_RADIUS as t}from"./constants";const o={position:"absolute",top:0,left:0,right:0,bottom:0,borderBottomRightRadius:t,borderBottomLeftRadius:t};export default o;

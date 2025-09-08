@@ -1,0 +1,1 @@
+import e from"fontoxml-configuration/src/configurationManager";export default function a(){e.setDefault("find-and-replace-configuration",{enableReplace:"all",enablePresearch:false,maxDocumentsInMemory:5})}

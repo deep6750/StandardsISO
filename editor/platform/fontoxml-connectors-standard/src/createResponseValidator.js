@@ -1,0 +1,1 @@
+export default function e(e,r){return s=>{try{e(s)}catch(e){if(r){e.message+=` In server response while ${r}.`}else{e.message+=" In server response."}throw e}}}

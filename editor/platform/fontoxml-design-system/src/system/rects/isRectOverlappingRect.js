@@ -1,0 +1,1 @@
+const t=(t,e)=>{if(t.right<e.left){return false}if(t.left>e.right){return false}if(t.bottom<e.top){return false}if(t.top>e.bottom){return false}return true};export default t;

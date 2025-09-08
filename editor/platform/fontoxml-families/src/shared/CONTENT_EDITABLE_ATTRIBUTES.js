@@ -1,0 +1,1 @@
+const e={contenteditable:"true",spellcheck:"false",tabindex:"-1","data-gramm":"false"};export default e;

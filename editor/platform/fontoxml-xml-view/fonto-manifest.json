@@ -1,0 +1,16 @@
+{
+	"dependencies": {
+		"fontoxml-configuration": "*",
+		"fontoxml-design-system": "*",
+		"fontoxml-dom-utils": "*",
+		"fontoxml-editor": "*",
+		"fontoxml-fx": "*",
+		"fontoxml-localization": "*",
+		"fontoxml-scroll-into-view": "*",
+		"fontoxml-selectors": "*",
+		"fontoxml-styles": "*",
+		"fontoxml-templated-views": "*",
+		"fontoxml-vendors": "*"
+	},
+	"role": "add-on"
+}

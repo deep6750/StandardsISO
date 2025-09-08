@@ -1,0 +1,1 @@
+class e{render(e){throw new Error("Not implemented")}}export default e;

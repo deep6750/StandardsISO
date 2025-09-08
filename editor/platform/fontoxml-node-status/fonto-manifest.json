@@ -1,0 +1,8 @@
+{
+	"dependencies": {
+		"fontoxml-design-system": "*",
+		"fontoxml-fx": "*",
+		"fontoxml-vendors": "*"
+	},
+	"role": "internal"
+}

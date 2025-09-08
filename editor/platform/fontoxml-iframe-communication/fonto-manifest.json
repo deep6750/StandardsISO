@@ -1,0 +1,8 @@
+{
+	"dependencies": {
+		"fontoxml-configuration": "*",
+		"fontoxml-operations": "*",
+		"fontoxml-remote-documents": "*"
+	},
+	"role": "internal"
+}

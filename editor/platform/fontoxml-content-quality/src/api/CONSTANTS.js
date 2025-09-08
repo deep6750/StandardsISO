@@ -1,0 +1,1 @@
+const _={FCQ_ANNOTATION_ID_PREFIX:"fcq",FCQ_ANNOTATION_TYPE_PREFIX:"fcq",FCQ_NAMESPACE_PREFIX:"fcq-hints",FCQ_NAMESPACE_URI:"http://schemas.fontoxml.com/fcq/1.0/hints.xsd",FCQ_ATTRIBUTE_LANGUAGE:"language",FCQ_ATTRIBUTE_DATA:"data",FCQ_ATTRIBUTE_COLLAPSED_SUB_CHUNK:"collapsedSubChunk"};export default _;

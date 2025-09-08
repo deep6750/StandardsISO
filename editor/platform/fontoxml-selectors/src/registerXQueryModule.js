@@ -1,0 +1,1 @@
+import{registerXQueryModule as o}from"fontoxpath";import r from"fontoxml-configuration/src/configurationManager";import{GET_AS_STRING as t}from"./api/XQueryModule";const e=r.get("fonto-debug-build");export default function i(r){if(typeof r!=="string"){r=r[t]()}return o(r,{debug:e})}

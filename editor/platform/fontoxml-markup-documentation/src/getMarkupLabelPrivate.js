@@ -1,0 +1,1 @@
+import r from"fontoxml-blueprints/src/readOnlyBlueprint";import t from"fontoxml-schema-experience/src/format";import e from"fontoxml-selectors/src/evaluateXPathToString";import{isXQExpression as o}from"fontoxml-selectors/src/xq";export default function l(l,m,n){if(!n){n=r}let f=t.metadata.get("markup-label",l,n);if(f===null){f=undefined}if(o(f)){return e(f,l,n)}return f}

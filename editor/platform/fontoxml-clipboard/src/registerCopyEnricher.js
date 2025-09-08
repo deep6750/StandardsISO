@@ -1,0 +1,1 @@
+import r from"./api/import-export/copyEnrichers";export default function e(e){r.registeredEnrichers.push(e)}

@@ -1,0 +1,14 @@
+[
+	{
+		"id": "3bdc342f-f544-4b36-b3c8-30c4e8f7e301",
+		"hash": "6004d2c38aecd08a569cce9e097b8530",
+		"author": {
+			"id": "test-user",
+			"displayName": "Test user",
+			"email": "test@email.org",
+			"roleId": "test-user"
+		},
+		"lastModifiedTimestamp": "2025-07-09T07:03:21.916Z",
+		"_editSessionToken": "515e1957-1abe-49cc-b143-e23e309053be"
+	}
+]

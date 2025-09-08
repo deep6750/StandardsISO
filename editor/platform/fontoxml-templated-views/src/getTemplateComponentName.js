@@ -1,0 +1,1 @@
+export default function t(t,e){return`template/${t}/${e||""}`}

@@ -1,0 +1,1 @@
+import t from"./notificationManager";export default function i(i,o){return t.triggerNotification(i,o)}

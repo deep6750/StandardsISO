@@ -1,0 +1,1 @@
+import{deleteCharacterData as t}from"fontoxml-base-flow/src/primitives";export default function e(e,f,o,s,n,r){const i=o.getData(e.container);for(let l=0,c=s.length;l<c;++l){const c=s[l];let u=-1;const a=c.length;if(f){if(i.substr(e.offset,a)===c){u=e.offset}}else if(i.substr(e.offset-a,a)===c){u=e.offset-a}if(u===-1){continue}return t(e,f,o,a,n,r)}return false}

@@ -1,0 +1,1 @@
+import t from"../remoteDocumentStateManager";export default function e(e){const r=e&&t.getState(e);if(r===null){return{state:{}}}return{state:r}}

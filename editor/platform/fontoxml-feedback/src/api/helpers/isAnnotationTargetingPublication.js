@@ -1,0 +1,1 @@
+import e from"../../ReviewTargetType";export default function t(t){return t.targets.some((t=>t.type===e.PUBLICATION_SELECTOR))}

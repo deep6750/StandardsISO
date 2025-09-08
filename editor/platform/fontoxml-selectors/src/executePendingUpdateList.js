@@ -1,0 +1,1 @@
+import{executePendingUpdateList as o}from"fontoxpath";export default o;

@@ -1,0 +1,1 @@
+let e=e=>e,a,n;import t from"fontoxml-selectors/src/xq";const o={isEnabledOnLoad:false,checkTimeout:200,baseIETFLanguageQuery:t(a||(a=e`(ancestor-or-self::*[@xml:lang][1]/@xml:lang, "en-US")[1]`)),nodeIETFLanguageQuery:t(n||(n=e`@Q{http://www.w3.org/XML/1998/namespace}lang`)),maxConcurrentRequests:2,maxFragmentsPerRequest:20};export default o;

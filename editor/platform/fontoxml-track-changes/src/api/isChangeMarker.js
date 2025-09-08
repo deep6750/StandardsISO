@@ -1,0 +1,1 @@
+import t from"fontoxml-dom-utils/src/domInfo";import r from"./ChangeType";export default function o(o){if(!t.isProcessingInstruction(o)){return false}return o.target===`${r.ADDITION}-end`||o.target===`${r.ADDITION}-start`||o.target===r.DELETION}

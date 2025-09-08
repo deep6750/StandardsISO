@@ -1,0 +1,1 @@
+import t from"fontoxml-operations/src/operationsManager";export default function a(){t.addAlternativeOperation("tab","navigate-to-next-item-in-tab-context",50);t.addAlternativeOperation("shift-tab","navigate-to-previous-item-in-tab-context",50)}

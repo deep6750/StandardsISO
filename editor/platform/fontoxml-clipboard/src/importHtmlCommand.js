@@ -1,0 +1,1 @@
+import t from"fontoxml-base-flow/src/BlueprintedCommand";import r from"./api/import-export/importHtml";class o extends t{constructor(){super(((t,o,e,s,a)=>r(o,s,e,t.html,false,false)))}getTransactionInfo(t,r){return{alwaysScrollCursorIntoView:true,isTrackTextChangesCompatible:true}}}const e=new o;export default e;

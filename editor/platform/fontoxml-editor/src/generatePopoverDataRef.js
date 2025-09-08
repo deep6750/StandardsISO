@@ -1,0 +1,1 @@
+let e=0;const t=new Map;const o=new Map;export function generatePopoverDataRefKey(r){if(t.has(r)){return t.get(r)}const a=`popoverRef_${e}`;t.set(r,a);o.set(a,r);e++;return a}export function getPopoverDataFromRef(e){if(!o.has(e)){throw new Error(`The popoverDataRef "${e}" does not exist in the popoverDataByPopoverDataRefKey map.`)}return o.get(e)}

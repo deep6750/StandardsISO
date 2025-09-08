@@ -1,0 +1,1 @@
+var n=function(n){n["ADDITION"]="fontoxml-change-addition";n["DELETION"]="fontoxml-change-deletion";return n}(n||{});export default n;

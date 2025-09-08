@@ -1,0 +1,6 @@
+{
+	"dependencies": {
+		"fontoxml-platform-base": "*"
+	},
+	"role": "add-on"
+}

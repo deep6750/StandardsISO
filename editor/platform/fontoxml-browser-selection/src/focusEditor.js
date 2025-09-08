@@ -1,0 +1,1 @@
+import o from"./api/browserSelectionManager";export default function e(e=false){o.focusEditor(e)}

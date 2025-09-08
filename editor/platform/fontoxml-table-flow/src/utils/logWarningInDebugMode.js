@@ -1,0 +1,1 @@
+import o from"fontoxml-configuration/src/configurationManager";const n=o.get("fonto-debug-build");const t=[];export default function i(o){if(n&&!t.includes(o)){t.push(o);console.warn(o)}}

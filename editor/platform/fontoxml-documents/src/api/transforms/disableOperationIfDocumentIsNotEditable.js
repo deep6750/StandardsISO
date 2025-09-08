@@ -1,0 +1,1 @@
+import e from"../../documentCapabilitiesManager";const t=["disableOperationIfDocumentIsNotEditable",function t(a){const i=a.documentId;if(i){a.operationState={active:false,enabled:e.hasCapability(i,"editable")}}return a},undefined];export default t;

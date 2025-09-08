@@ -1,0 +1,1 @@
+import t from"./font-stacks/fontStackManager";export default function a(a,n){t.registerOverlayFontFamilyInternal(a,n)}

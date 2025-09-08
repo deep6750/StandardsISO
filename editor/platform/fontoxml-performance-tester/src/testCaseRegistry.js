@@ -1,0 +1,1 @@
+const e=Object.create(null);const t={registerTestCase(t,r){e[t]=r},getTestCase(t){if(!(t in e)){throw new Error(`Test case ${t} not registered.`)}return e[t]}};export default t;

@@ -1,0 +1,1 @@
+import o from"fontoxml-configuration/src/configurationManager";export default function n(){o.setDefault("xml-parse-options",undefined)}

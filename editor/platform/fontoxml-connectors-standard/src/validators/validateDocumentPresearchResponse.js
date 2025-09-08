@@ -1,0 +1,1 @@
+import r from"../validateResponseProperty";import o from"../validateResponseStatus";export default function t(t){o(t,[200,500]);if(t.ok){r(t.body,"results");const o=t.body.results;if(!Array.isArray(o)){throw new Error('property "results" is not an array')}o.forEach(((o,t)=>{const s=`results[${t}]`;r(o,"status",s);if(o.body){r(o.body,"documentId",`${s}.body`)}}))}}

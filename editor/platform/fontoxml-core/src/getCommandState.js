@@ -1,0 +1,1 @@
+import t from"./transactions/CommandContext";export default function n(n,o,a){a=a||{};const e=new t(n);e.setTransactionInfo(o.getTransactionInfo(e,a));return o.getState(e,a)}

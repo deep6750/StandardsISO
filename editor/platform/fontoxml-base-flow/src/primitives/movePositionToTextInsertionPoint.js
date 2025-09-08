@@ -1,0 +1,1 @@
+import e from"../flowMetadataHelper";import t from"./createDefaultTextContainer";export default function r(r,n,i){n.beginOverlay();const l=r.clone();const o=function o(){if(t(r.clone(),n,i,l)){return true}let a=r.nextSibling;while(a&&(e.isDetached(a,n,i)||e.isClosed(a,n,i))){a=n.getNextSibling(a)}if(a){r.setAtBegin(a);return o()}return false}();n.discardOverlay();return o}

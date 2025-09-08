@@ -1,0 +1,1 @@
+const n=function n(){return["cv-line-widget"]};export default function t(){return n}

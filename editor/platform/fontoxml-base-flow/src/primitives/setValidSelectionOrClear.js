@@ -1,0 +1,1 @@
+import e from"./ensureValidSelection";export default function i(i,o,t,l){if(!e(i,o,t,l)&&!e(i,o,!t,l)){l.clearSelection()}}

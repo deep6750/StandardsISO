@@ -1,0 +1,16 @@
+{
+	"dependencies": {
+		"fontoxml-base-flow": "*",
+		"fontoxml-block-flow": "*",
+		"fontoxml-core": "*",
+		"fontoxml-documents": "*",
+		"fontoxml-dom-identification": "*",
+		"fontoxml-dom-utils": "*",
+		"fontoxml-operations": "*",
+		"fontoxml-selection": "*",
+		"fontoxml-templated-views": "*",
+		"fontoxml-views": "*"
+	},
+	"devDependencies": {},
+	"role": "internal"
+}

@@ -1,0 +1,1 @@
+export default function e(e,t,n,r){const o=e.tableDefinition;if(!o.supportsHeaders){return false}const a=e.increaseHeaderRowCount();if(!a){return false}return o.applyToDom(e,t,n,r)}

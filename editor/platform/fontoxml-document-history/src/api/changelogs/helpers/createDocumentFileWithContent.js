@@ -1,0 +1,1 @@
+import o from"fontoxml-connectors-standard/src/DocumentFileWithContent";import t from"fontoxml-remote-documents/src/DocumentFile";export default function e(e,n){const c=new t(e,{},{isLockAcquired:false,isLockAvailable:false},"");const r=new o(c,n);return r}

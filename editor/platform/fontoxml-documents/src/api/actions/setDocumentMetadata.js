@@ -1,0 +1,1 @@
+import t from"../../documentsManager";const e=["setDocumentMetadata",function e(n){const a=n.documentId;const o=n.documentMetadata;t.setDocumentMetadata(a,o)},undefined];export default e;

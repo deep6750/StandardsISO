@@ -1,0 +1,11 @@
+{
+	"dependencies": {
+		"fontoxml-base-flow": "*",
+		"fontoxml-blueprints": "*",
+		"fontoxml-core": "*",
+		"fontoxml-modular-schema-experience": "*",
+		"fontoxml-operations": "*",
+		"fontoxml-selectors": "*"
+	},
+	"role": "internal"
+}

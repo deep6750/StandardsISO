@@ -1,0 +1,1 @@
+import t from"fontoxml-configuration/src/configurationManager";export default function e(){t.setDefault("enable-auto-capitalize-sentences",true)}

@@ -1,0 +1,1 @@
+export let Direction=function(r){r["UP"]="up";r["DOWN"]="down";r["BACKWARD"]="backward";r["FORWARD"]="forward";return r}({});

@@ -1,0 +1,1 @@
+import e from"../getMarkupLabelPrivate";export default function r(){return function r(t){return e(t)||t.nodeName}}

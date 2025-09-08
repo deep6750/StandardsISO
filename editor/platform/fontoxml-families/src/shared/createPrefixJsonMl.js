@@ -1,0 +1,1 @@
+export default function t(t){if(!t){return null}return["cv-prefix",{"cv-font-stack":"interface"},t]}

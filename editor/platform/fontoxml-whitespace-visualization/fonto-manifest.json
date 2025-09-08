@@ -1,0 +1,8 @@
+{
+	"dependencies": {
+		"fontoxml-configuration": "*",
+		"fontoxml-editor": "*",
+		"fontoxml-families": "*"
+	},
+	"role": "add-on"
+}

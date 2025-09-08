@@ -1,0 +1,1 @@
+import e from"./context-menu/contextMenuManager";export default function t(t,n,o,r){e.registerContextMenu(t,n,o,r)}

@@ -1,0 +1,1 @@
+let o=o=>o,t;import e from"fontoxml-blueprints/src/readOnlyBlueprint";import r from"fontoxml-selectors/src/evaluateXPathToBoolean";import n from"fontoxml-selectors/src/xq";export default function l(l){return[l.startContainer,l.endContainer].every((l=>r(n(t||(t=o`ancestor-or-self::*[fonto:is-table-cell(.)]`)),l,e)))}

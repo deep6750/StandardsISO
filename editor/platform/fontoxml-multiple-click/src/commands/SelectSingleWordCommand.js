@@ -1,0 +1,1 @@
+import{expandRangeToSurroundingWord as t}from"fontoxml-base-flow/src/baseFlowUtils";import e from"fontoxml-base-flow/src/BlueprintedCommand";function o(e,o,r,s){const n=t(s,o,r,false);s.setStart(n.startContainer,n.startOffset);s.setEnd(n.endContainer,n.endOffset);return true}class r extends e{constructor(){super(o)}}export default r;

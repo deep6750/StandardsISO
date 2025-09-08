@@ -1,0 +1,1 @@
+import t from"fontoxml-blueprints/src/blueprintQuery";import r from"../flowMetadataHelper";export default function e(e,o,n){return t.findClosestAncestor(o,e,(function(t){return!r.isSplittable(t,o,n)}))}

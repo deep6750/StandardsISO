@@ -1,0 +1,1 @@
+import{unsafeMoveNodes as t}from"fontoxml-blueprints/src/blueprintMutations";function e(e,l){if(e.length===0){return null}for(let n=1,r=e.length;n<r;n++){const r=e[n];if(l.getChildNodes(r).length){t(l.getFirstChild(r),l.getLastChild(r),l,e[0],null,true)}l.removeChild(l.getParentNode(r),r)}return e[0]}export default e;

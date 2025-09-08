@@ -1,0 +1,1 @@
+export default function e(e,t,n){return function f(l){for(let f=0,r=l.length;f<r;++f){const r=l[f];if(e){let t=false;for(let n=0,f=e.length;n<f;++n){if(r.hasLabel(e[n])){t=true;break}}if(!t){continue}}t(r);if(n){r.addFallback(n)}}return l}}

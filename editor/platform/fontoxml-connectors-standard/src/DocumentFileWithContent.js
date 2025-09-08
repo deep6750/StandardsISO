@@ -1,0 +1,1 @@
+class t{constructor(t,o){this.documentFile=void 0;this.content=void 0;this.documentFile=t;this.content=o}}export default t;

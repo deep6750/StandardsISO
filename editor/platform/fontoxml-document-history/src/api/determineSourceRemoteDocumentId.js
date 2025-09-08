@@ -1,0 +1,1 @@
+import e from"fontoxml-documents/src/documentsManager";export default function o(o){let t;if(o.documentReference.sourceNodeId){t=e.getRemoteDocumentId(e.getDocumentIdByNodeId(o.documentReference.sourceNodeId))}else{t=o.documentReference.remoteDocumentId}return t}

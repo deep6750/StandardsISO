@@ -1,0 +1,1 @@
+import e from"../Index";import t from"./ActiveDispatcher";export default class i extends e{constructor(e){super();this._dispatcher=void 0;this._dispatcher=e===null?new t:e._dispatcher.fork()}deleteFromDispatcher(e){this._dispatcher.delete(e)}doSanityCheck(e,t,i,s){this._dispatcher.doSanityCheck(e,t,i,s)}getInvalidatedKeys(e,t){this._dispatcher.getInvalidatedKeys(e,t)}}

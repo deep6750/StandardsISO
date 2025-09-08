@@ -1,0 +1,1 @@
+import t from"fontoxml-base-flow/src/BlueprintedCommand";import o from"../primitives/toggleInlineFormatting";function r(t,r,e,n,i){return o(t,r,e,n,i)}class e extends t{constructor(){super(r)}}export default e;

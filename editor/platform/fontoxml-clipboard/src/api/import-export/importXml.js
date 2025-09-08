@@ -1,0 +1,1 @@
+import t from"./createPastedForest";import r from"./filterPastedForest";import e from"./importPastedForest";export default function o(o,f,i,m,s){let a=t(s,f,o);a=r(a,f,o,i);if(a.length===0){return false}return e(a,m,f,o,i)}

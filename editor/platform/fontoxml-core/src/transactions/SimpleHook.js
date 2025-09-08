@@ -1,0 +1,1 @@
+import o from"../Hook";export default class s extends o{constructor(o){super();this._callback=void 0;this._records=void 0;this._callback=o;this._records=null}onAfterCommand(o,s){this._records=s}onAfterCommit(o){const s=this._records===null?[]:this._records.concat();this._records=null;const r=this._callback;r(s,o)}onAfterRollback(o){this._records=null}}

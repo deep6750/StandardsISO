@@ -1,0 +1,1 @@
+export default function e(e,r,o,i,s,t){const a=e.tableDefinition;if(!a.supportsBorders&&t!==undefined){return false}if(s){if(e.headerRowCount===0){e.increaseHeaderRowCount()}}else{e.headerRowCount=0}if(t){e.tableSpecification.borders=true;e.giveCellsBorders()}else if(t===false){e.tableSpecification.borders=false;e.makeCellsBorderless()}return a.applyToDom(e,r,o,i)}

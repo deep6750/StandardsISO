@@ -1,0 +1,1 @@
+import t from"./getEnterMapping";export default function e(e,n,r){for(let t=e;t;t=n.getParentNode(t)){const e=r.metadata.get("shift-enter-mapping",t,n);if(e!==undefined){return e}}return t(e,n,r)}

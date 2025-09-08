@@ -1,0 +1,1 @@
+import{createContext as n}from"react";const o={};const e=()=>undefined;const d=()=>undefined;const t=()=>undefined;const i=()=>undefined;const c=()=>undefined;const u={};const F=n({feedbackByName:o,labelPosition:"above",onFormFieldBlur:e,onFormFieldChange:d,onFormFieldFocus:t,onFormFieldMount:i,onFormFieldUnmount:c,valueByName:u});export default F;

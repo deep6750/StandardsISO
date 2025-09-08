@@ -1,0 +1,1 @@
+import{useCallback as t,useEffect as r,useState as e}from"react";export default function i(i,n,o){const[c,u]=e(o);const a=t((t=>{u(t);n(t)}),[n]);r((()=>{const t=new MutationObserver((()=>{if(i&&i.getAttribute("dir")!==c){a(i.getAttribute("dir"))}}));if(i){t.observe(i,{attributeFilter:["dir"]})}return()=>{t.disconnect()}}),[i,a,c]);return{localDir:c,handleDirChange:a}}

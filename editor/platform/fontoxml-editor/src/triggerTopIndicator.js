@@ -1,0 +1,1 @@
+import o from"./top-indicator/topIndicatorManager";export default function r({icon:r,message:t}){return o.triggerTopIndicator({icon:r,message:t})}

@@ -1,0 +1,1 @@
+const t=["Webkit","O","Moz","ms"];export default function e(e,n){if(n in e){return n}const r=n.charAt(0).toUpperCase()+n.slice(1);for(let n=0,o=t.length;n<o;++n){const o=t[n]+r;if(o in e){return o}}return n}

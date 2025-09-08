@@ -1,0 +1,1 @@
+import{css as o}from"glamor";import r from"../reset/reset";const e=o(r,{display:"inline-block"});export default e;

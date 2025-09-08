@@ -1,0 +1,1 @@
+{"toggle-display-mode-document":{"label":"t__Document view","description":"t__Display all documents as a single one.","icon":"eye","state":{"enabled":true,"active":false},"steps":{"type":"action/toggleDisplayMode","data":{"modeName":"document","alternativeModeName":"collection"}}}}

@@ -1,0 +1,1 @@
+import t from"fontoxml-clipboard/src/addOtherPastedNodesFilter";import o from"./api/authorPasteFilter";export default function r(){t(o)}

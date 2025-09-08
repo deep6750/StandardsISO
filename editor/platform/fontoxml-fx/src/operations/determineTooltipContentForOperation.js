@@ -1,0 +1,1 @@
+import n from"fontoxml-operations/src/formatKeyBinding";export default function o(o,t){var i;let r=(i=t!=null?t:o.description)!=null?i:"";const e=n(o.keyBinding);if(e){r+=r?` (${e})`:e}return r}

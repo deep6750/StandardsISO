@@ -1,0 +1,1 @@
+import r from"fontoxml-fx/src/sidebarManager";export default function a(a){return r.addPreventChangeCallback(a)}

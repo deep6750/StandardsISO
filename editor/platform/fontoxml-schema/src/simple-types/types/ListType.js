@@ -1,0 +1,1 @@
+import t from"../facets/facetsByDataTypeName";import e from"./Type";class s extends e{constructor(e,s,i){super(e,s);this._type=void 0;this._type=i;this._facets=t.list}getWhiteSpace(){return"collapse"}validate(t,e){let s=t;if(e){s=this._normalizeWhiteSpace(t)}const i=s.split(" ");return i.every((t=>this._type.validate(t,false)))&&this._validateRestrictions(s)}}export default s;

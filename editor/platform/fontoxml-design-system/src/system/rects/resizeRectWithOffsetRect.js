@@ -1,0 +1,1 @@
+function n(){return n=Object.assign?Object.assign.bind():function(n){for(var t=1;t<arguments.length;t++){var r=arguments[t];for(var o in r)({}).hasOwnProperty.call(r,o)&&(n[o]=r[o])}return n},n.apply(null,arguments)}const t=(t,r)=>{const o=n({},t);for(const n of Object.keys(o)){const t=r[n];if(t){o[n]+=t}}return o};export default t;

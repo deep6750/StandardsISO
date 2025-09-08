@@ -1,0 +1,1 @@
+import t from"fontoxml-utils/src/unwrap";const r=new WeakMap;let e=1;function n(t){const n=`${e++}`;r.set(t,n);return n}export default function o(e){if(!e){throw new Error(`Expected a node but got ${e}.`)}if(!r.has(e)){e=t(e);if(!r.has(e)){return n(e)}}return r.get(e)}

@@ -1,0 +1,1 @@
+import e from"fontoxml-templated-views/src/Template";class r extends e{render(e){e.markFragment();e.renderCharacterData()}}export default r;

@@ -1,0 +1,1 @@
+import e from"fontoxml-blueprints/src/blueprintQuery";import t from"./getInnerLayoutType";export default function n(n,r){const o=r.getParentNode(n);if(!o||!e.isInDocument(r,o)){return false}return t(r,o)==="inline"}

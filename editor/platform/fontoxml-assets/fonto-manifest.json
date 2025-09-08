@@ -1,0 +1,12 @@
+{
+	"dependencies": {
+		"fontoxml-blueprints": "*",
+		"fontoxml-remote-documents": "*",
+		"fontoxml-selectors": "*",
+		"fontoxml-utils": "*"
+	},
+	"devDependencies": {
+		"fontoxml-families": "*"
+	},
+	"role": "internal"
+}

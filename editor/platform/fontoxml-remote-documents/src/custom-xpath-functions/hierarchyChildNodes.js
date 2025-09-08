@@ -1,0 +1,1 @@
+import{getHierarchyChildNodes as e}from"../resources/computeHierarchyAndResources";const o=[{namespaceURI:"http://www.fontoxml.com/functions",localName:"hierarchy-child-nodes"},["node()?"],"node()*",function(o,n){var r;if(!n){return[]}return e(o.domFacade,n,(r=o.currentContext.remoteDocumentNamespace)!=null?r:null)}];export default o;

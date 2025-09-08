@@ -1,0 +1,1 @@
+import e from"./TraversalLink";export default class s extends e{constructor(e,s){super();this.sourceContainer=void 0;this.sourceOffset=void 0;this.sourceContainer=e;this.sourceOffset=s}getLastChild(){let e=this._previousLink;while(e&&e instanceof s){e=e._previousLink}return e?e.getLastChild():null}insertInView(e,s){}removeFromView(){}}

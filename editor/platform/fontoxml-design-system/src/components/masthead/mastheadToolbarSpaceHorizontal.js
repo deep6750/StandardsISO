@@ -1,0 +1,1 @@
+import t from"../../system/styles/applyCss";const s=()=>t({"> :not(:last-child)":{marginRight:".5rem"}});export default s;

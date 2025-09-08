@@ -1,0 +1,1 @@
+export default function e(e,t,n){for(let r=e;r;r=t.getParentNode(r)){const e=n.metadata.get("enter-mapping",r,t);if(e!==undefined){return e}}throw new Error("No entermapping defined!")}

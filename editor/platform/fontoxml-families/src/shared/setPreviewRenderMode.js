@@ -1,0 +1,1 @@
+import e from"fontoxml-templated-views/src/getTemplateComponentName";import t from"./RenderOtherModeTemplate";export default function o(o,r,m,n){o.addDeclarations(r,n&&n.priority,{[e("content","preview")]:new t(m)})}

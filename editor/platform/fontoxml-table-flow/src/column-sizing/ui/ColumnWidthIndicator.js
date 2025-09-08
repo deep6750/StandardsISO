@@ -1,0 +1,1 @@
+import{Block as t,Label as o}from"fontoxml-design-system/src/components";import{jsx as e}from"react/jsx-runtime";const r=({isHighlighted:r,width:i})=>{const s=Math.round(i);return e(t,{applyCss:[{height:"100%"}],dataTestId:"column-width-indicator",style:{width:`${i}%`},children:e(o,{colorName:"text-muted-color",children:r?`${s}%`:""})})};export default r;

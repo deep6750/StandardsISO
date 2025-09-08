@@ -1,0 +1,1 @@
+import{css as o}from"glamor";import t from"../block/block";import r from"../block/inlineBlock";import e from"../font-size/fontSize";import i from"../font-stack/fontStack";const m=(m="m",f="none",l=false)=>o(l?t:r,i("interface"),e(m),{userSelect:f},{verticalAlign:"middle"});export default m;

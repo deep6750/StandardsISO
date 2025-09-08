@@ -1,0 +1,1 @@
+import e from"fontoxml-blueprints/src/blueprintQuery";export default function r(r,t,n){const o=[];for(let u=t;u&&u!==n;u=r.getParentNode(u)){o.push(e.getParentChildIndex(r,u))}return o.reverse()}

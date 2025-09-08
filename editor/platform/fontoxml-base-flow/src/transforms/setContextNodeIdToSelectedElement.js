@@ -1,0 +1,1 @@
+import e from"fontoxml-dom-identification/src/getNodeId";import t from"fontoxml-selection/src/selectionManager";const o=["setContextNodeIdToSelectedElement",function o(n){const d=t.getSelectedElement();if(!d){n.contextNodeId=null;return n}n.contextNodeId=e(d);return n},undefined];export default o;

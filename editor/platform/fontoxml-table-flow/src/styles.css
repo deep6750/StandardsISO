@@ -1,0 +1,513 @@
+:root {
+	/* These numbers are also used in fontoxml-scroll-into-view, please update them
+	if you change these. */
+	--fonto-column-selection-widget-size: 24px;
+	--fonto-row-selection-widget-size: 40px;
+	--fonto-insertion-widget-overflow-size: 8px;
+	--fonto-column-insertion-widget-size: 18px;
+	--fonto-row-insertion-widget-size: 18px;
+	--fonto-table-overflow-size: var(--fonto-insertion-widget-overflow-size);
+
+	/* Used for the insertion and custom widgets for (RTL) tables */
+	--cv-transform-translate-before-offset: -50%;
+	--cv-transform-translate-after-offset: 50%;
+}
+[dir='ltr'] {
+	--cv-transform-translate-before-offset: -50%;
+	--cv-transform-translate-after-offset: 50%;
+}
+[dir='rtl'] {
+	--cv-transform-translate-before-offset: 50%;
+	--cv-transform-translate-after-offset: -50%;
+}
+
+cv-table {
+	position: relative;
+	display: block;
+}
+cv-table::before,
+cv-table::after {
+	content: '';
+	display: table;
+	white-space: normal;
+}
+cv-table::after {
+	clear: both;
+}
+cv-table:not(:last-child) {
+	margin-bottom: 1.3125rem;
+}
+cv-table table {
+	table-layout: fixed;
+}
+
+/* Table layouting - start */
+cv-table > cv-block-boundary > cv-block-body {
+	margin: 8px 0;
+	position: relative;
+}
+
+cv-table:not(.show-widgets) {
+	--fonto-row-selection-widget-size: 0px;
+	--fonto-row-insertion-widget-size: 0px;
+}
+cv-table:not([has-insertion-widget]):not([has-row-before]) {
+	--fonto-row-insertion-widget-size: 0px;
+}
+cv-table:not([has-insertion-widget]):not([has-column-before]):not([has-row-before]) {
+	--fonto-column-insertion-widget-size: 0px;
+}
+cv-table:not([has-insertion-widget]) {
+	--fonto-insertion-widget-overflow-size: 0px;
+	/* 2px is the selection highlight overflowing border. */
+	--fonto-table-overflow-size: 2px;
+}
+cv-table:not([has-selection-widget]) {
+	--fonto-row-selection-widget-size: 0px;
+	--fonto-column-selection-widget-size: 0px;
+}
+
+cv-table > cv-block-boundary > cv-block-body {
+	inset-inline-start: calc(
+		(
+				var(--fonto-row-insertion-widget-size) +
+					var(--fonto-row-selection-widget-size)
+			) * -1
+	);
+	width: calc(
+		100% + var(--fonto-row-insertion-widget-size) +
+			var(--fonto-row-selection-widget-size) +
+			var(--fonto-table-overflow-size)
+	);
+}
+cv-table table {
+	width: calc(100% - var(--fonto-table-overflow-size));
+}
+cv-table[has-insertion-widget] table:not(.cv-table-widget-content) {
+	/* 8px is necessary to show plus icons. But they should not depend on
+	hover or focus, because it causes scrolling*/
+	margin-top: var(--fonto-insertion-widget-overflow-size);
+	margin-bottom: var(--fonto-insertion-widget-overflow-size);
+}
+
+/* Ensure the squiggles reposition themselves when there are table widgets.
+Without this, the squiggles will be offset to the left or right with/without
+the widgets (irrespective of when those widgets are shown: on focus, on hover,
+on focus or hover or always).
+Note: these vars will be 0 when there aren't any widgets.
+The table-overflow-size is always 8, and that still leads to correct squiggle
+positions with and without table (column) overflow present.
+*/
+cv-table cv-squiggle-root {
+	inset-inline-start: calc(
+		var(--fonto-row-insertion-widget-size) +
+			var(--fonto-row-selection-widget-size) +
+			var(--fonto-table-overflow-size)
+	);
+}
+/* Minimum column width.
+The minimum width of a column should be 2.5rem. The columns wider than the
+narrowest column in the table should grow proportionally. min-width of the
+cv-overflow-content is 100% and it is set in fontoxml-families/src/styles.css
+1px is for the border of table.
+*/
+cv-overflow[cv-overflow-content-type='table']:not([cv-overflow-mode='compact'])
+	> cv-overflow-curtains
+	> cv-overflow-viewport
+	> cv-overflow-content {
+	width: calc(
+		(2.5rem / var(--fonto-min-column-width)) +
+			var(--fonto-row-insertion-widget-size) +
+			var(--fonto-row-selection-widget-size) +
+			var(--fonto-table-overflow-size) + 1px
+	);
+}
+/* Table layouting - end */
+
+cv-table th,
+cv-table td {
+	position: relative;
+	padding: 8px;
+}
+
+cv-table th.focus,
+cv-table td.focus {
+	position: relative;
+}
+cv-table th.focus:not(.cv-hover-highlight):not(.cv-selection-highlight)::after,
+cv-table td.focus:not(.cv-hover-highlight):not(.cv-selection-highlight)::after {
+	content: '';
+	display: block;
+	position: absolute;
+	pointer-events: none;
+	top: -3px;
+	bottom: -3px;
+	left: -3px;
+	right: -3px;
+}
+/* Table header cell
+Text alignment is set to "inherit" to override the browser default value
+"center". The text alignment can not be set to "left" as that will affect the
+way RTL content is rendered.
+*/
+cv-table th {
+	background-color: rgba(158, 158, 158, 0.125);
+	font-weight: normal;
+	text-align: inherit;
+}
+cv-table caption {
+	position: relative;
+}
+
+/*
+Borders
+
+By default we use dashed borders to represent "invisible" borders,
+meaning in the XML there are no borders configured for this table.
+Then based on the cv-table-border attribute and/or the cv-table-[column/row]-separator
+attributes we make the borders "visible" with a solid border style.
+ */
+cv-table table {
+	border-collapse: collapse;
+}
+
+cv-table th,
+cv-table td {
+	border-width: 1px;
+	border-style: dashed;
+	border-color: #ccc9c9;
+}
+
+/* Some types of tables have a tbody element inside the table element, others don't.
+We cannot use descendant selectors (space): they are too slow and get confusing
+with nested tables.
+So either use
+> * > * >
+or
+> * >
+to match both cases.
+Note: the cv-table-border attribute is on the table element,
+the cv-table-first-row attribute is on the td element(s) that represent the
+actual table cells (not on the td elements used for widgets).
+*/
+
+/* Start by drawing a solid border on all 4 "sides" of the actual table cells */
+[cv-table-border='all'] > * > * > [cv-table-first-row],
+[cv-table-border='all'] > * > [cv-table-first-row] {
+	border-top: 1px solid #4f4f4f;
+}
+
+[cv-table-border='all'] > * > * > [cv-table-last-row],
+[cv-table-border='all'] > * > [cv-table-last-row] {
+	border-bottom: 1px solid #4f4f4f;
+}
+
+/* ltr tables (indicated by table element table-dir attribute) */
+[table-dir='ltr'][cv-table-border='all'] > * > * > [cv-table-first-column],
+[table-dir='ltr'][cv-table-border='all'] > * > [cv-table-first-column] {
+	border-left: 1px solid #4f4f4f;
+}
+
+[table-dir='ltr'][cv-table-border='all'] > * > * > [cv-table-last-column],
+[table-dir='ltr'][cv-table-border='all'] > * > [cv-table-last-column] {
+	border-right: 1px solid #4f4f4f;
+}
+
+/* rtl tables (indicated by table element table-dir attribute) */
+[table-dir='rtl'][cv-table-border='all'] > * > * > [cv-table-first-column],
+[table-dir='rtl'][cv-table-border='all'] > * > [cv-table-first-column] {
+	border-right: 1px solid #4f4f4f;
+}
+
+[table-dir='rtl'][cv-table-border='all'] > * > * > [cv-table-last-column],
+[table-dir='rtl'][cv-table-border='all'] > * > [cv-table-last-column] {
+	border-left: 1px solid #4f4f4f;
+}
+
+/* Then "fill in" the borders between the actual table cells if there is a
+separator between its row/column and the next according to the XML
+(cv-table-[row/column]-separator are mapped from the table model,
+which is mapped from the XML).
+Note: rows in the thead should always have a line/border below them, including
+theads with multiple rows, as the final row of the thead is never the final row
+of the table (otherwise the table would be empty),
+that's why we don't need [cv-table-last-row] for rows in a thead.
+And inside a thead there's always a row element, so that's why we can use
+> * > to match on cells in any kind of row element, without relying on a
+descendant selector that could cause issues issues in nested tables.
+*/
+thead > * > [cv-table-row-separator='1'],
+[cv-table-row-separator='1']:not([cv-table-last-row]) {
+	border-bottom-style: solid;
+	border-bottom-color: #4f4f4f;
+}
+
+/* ltr tables (indicated by td element table-dir attribute,
+intentionally not the table element table-dir attribute to prevent additional
+selectors > * > * > and/or > * > here) */
+[table-dir='ltr'][cv-table-column-separator='1']:not([cv-table-last-column]) {
+	border-right-style: solid;
+	border-right-color: #4f4f4f;
+}
+/* rtl tables (indicated by td element table-dir attribute) */
+[table-dir='rtl'][cv-table-column-separator='1']:not([cv-table-last-column]) {
+	border-left-style: solid;
+	border-left-color: #4f4f4f;
+}
+
+/* cell highlighting */
+
+/* focus highlighting */
+cv-table th.focus:not(.cv-hover-highlight):not(.cv-selection-highlight)::after,
+cv-table td.focus:not(.cv-hover-highlight):not(.cv-selection-highlight)::after {
+	border-color: rgba(223, 191, 47, 0.5);
+	border-style: solid;
+	border-width: 5px;
+}
+
+/* hover highlighting */
+cv-table.cv-hover-highlight
+	td[cv-table-widget-scope='table'][cv-table-widget-function='highlight']::after,
+cv-table.cv-hover-highlight td[cv-table-widget-function='highlight'],
+cv-table.cv-widget-highlight
+	td[cv-table-widget-scope='table'][cv-table-widget-function='highlight']::after,
+cv-table.cv-widget-highlight td[cv-table-widget-function='highlight'],
+:root:not(:active) [cv-table-widget-function='highlight']:hover,
+:not(cv-table).cv-widget-highlight {
+	background-color: #fdd835;
+}
+
+cv-table.cv-hover-highlight
+	cv-table:not(.cv-hover-highlight)
+	td[cv-table-widget-function='highlight'],
+cv-table.cv-widget-highlight
+	cv-table:not(.cv-widget-highlight)
+	td[cv-table-widget-function='highlight'] {
+	background-color: #e4eaee;
+}
+
+/* (cell) selection highlighting */
+fx-templated-view-content.cv-cursor-table-selection
+	table:not(.cv-table-widget-content)
+	th[node-id],
+fx-templated-view-content.cv-cursor-table-selection
+	table:not(.cv-table-widget-content)
+	td[node-id] {
+	cursor: text;
+}
+th.cv-selection-highlight,
+td.cv-selection-highlight {
+	caret-color: transparent;
+}
+
+/* Yellow selection highlight for the table with focus
+to match the regular active selection styles */
+table.focus th.cv-selection-highlight::after,
+table.focus td.cv-selection-highlight::after {
+	content: '';
+	position: absolute;
+	display: block;
+	background-color: rgba(223, 191, 47, 0.05);
+	border-color: rgba(223, 191, 47, 0.5);
+	border-style: solid;
+}
+
+/* Grey selection highlight for the table without focus
+to match the regular inactive selection styles */
+th.cv-selection-highlight::after,
+td.cv-selection-highlight::after {
+	content: '';
+	position: absolute;
+	display: block;
+	background-color: rgba(200, 210, 214, 0.1);
+	border-color: rgba(200, 210, 214, 0.675);
+	border-style: solid;
+}
+
+/* Cell dashed hover highlight; used when adjusting column sizes */
+cv-table.cv-hover-highlight th[node-id]::before,
+cv-table.cv-hover-highlight td[node-id]::before,
+th[node-id].cv-hover-highlight::before,
+td[node-id].cv-hover-highlight::before {
+	content: '';
+	position: absolute;
+	display: block;
+	top: 1px;
+	inset-inline-start: 1px;
+	bottom: 0;
+	inset-inline-end: 0;
+	outline: 2px dashed #dfbf2f;
+	box-shadow: 0 0 0 2px white;
+	z-index: 1;
+}
+cv-table.cv-hover-highlight
+	cv-table:not(.cv-hover-highlight)
+	th[node-id]::before,
+cv-table.cv-hover-highlight
+	cv-table:not(.cv-hover-highlight)
+	td[node-id]::before {
+	content: none;
+}
+
+cv-block-boundary[cv-no-highlight] {
+	position: relative;
+	z-index: 0;
+}
+
+/* Table widget styles*/
+cv-table.show-widgets > * > * > cv-content {
+	background-color: #fff;
+}
+cv-table[has-insertion-widget] cv-overflow > cv-insertion-line {
+	position: absolute;
+	outline: 1.5px dashed #59b0f6;
+	box-shadow: 0 0 0 1.5px #fff;
+	z-index: 3;
+	width: 0;
+	height: 0;
+	opacity: 0;
+	pointer-events: none;
+}
+cv-table cv-scrollbar-container {
+	z-index: 2;
+}
+
+/* compensate overflow gradient position to exactly match a table for each
+possible table widget config
+
+rely on these CSS vars:
+--scrollbar-width (0px or 15px on OSX)
+--scrollbar-compensation (1px if scrollbar is always visible, 8px if shown when scrolling)
+--fonto-column-selection-widget-size (24px)
+--fonto-insertion-widget-overflow-size (8px if there are insertion widgets, else 0px)
+
+*/
+cv-table cv-overflow-viewport::before,
+cv-table cv-overflow-viewport::after {
+	/* z-index so the gradient sits on top of the table widgets */
+	z-index: 4;
+	top: calc(var(--fonto-insertion-widget-overflow-size));
+	bottom: calc(
+		var(--scrollbar-width) + var(--cv-scrollbar-compensation) +
+			var(--fonto-insertion-widget-overflow-size)
+	);
+}
+/* move the top up visually (= smaller number) by deducting the size of the
+column selection widgets when they are visible so the gradient also covers them
+Note: the insertion widgets use a white background which makes it ugly to use
+an overflow gradient over them, so that is intentionally not happening */
+cv-table.show-widgets cv-overflow-viewport::before,
+cv-table.show-widgets cv-overflow-viewport::after {
+	top: calc(
+		var(--fonto-insertion-widget-overflow-size) -
+			var(--fonto-column-selection-widget-size)
+	);
+}
+
+/* cell alignments */
+[cv-table-cell-horizontal-alignment='left'] {
+	text-align: left;
+}
+
+[cv-table-cell-horizontal-alignment='center'] {
+	text-align: center;
+}
+
+[cv-table-cell-horizontal-alignment='right'] {
+	text-align: right;
+}
+
+[cv-table-cell-horizontal-alignment='justify'] {
+	text-align: justify;
+	/* Firefox workaround: This will prevent text to overflow cell. (See DEV-19267)
+	The text will wrap on line breaks. */
+	white-space: pre-line;
+}
+
+[cv-table-cell-vertical-alignment='top'] {
+	vertical-align: top;
+}
+
+[cv-table-cell-vertical-alignment='center'] {
+	vertical-align: middle;
+}
+
+[cv-table-cell-vertical-alignment='bottom'] {
+	vertical-align: bottom;
+}
+
+/* cell element menu button */
+.cell-element-menu-button-container {
+	position: absolute;
+	display: block;
+	padding: 4px;
+	top: 0;
+	right: 0;
+	z-index: 1;
+}
+.cell-element-menu-button {
+	border: 2px solid #b9bbbb;
+	border-radius: 2px;
+	background-color: #f7f9f9;
+	width: 14px;
+	height: 14px;
+	pointer-events: none;
+	opacity: 0;
+}
+.cell-element-menu-button[popover-visible] {
+	border-color: #a8acae;
+	background-color: #e0e5e8;
+	opacity: 1;
+}
+.cell-element-menu-button-content {
+	font-size: 10px;
+	line-height: 1;
+	text-align: center;
+}
+.cell-element-menu-button-content .fa-caret-up {
+	position: absolute;
+	left: 8px;
+	opacity: 0;
+}
+.cell-element-menu-button[popover-visible]
+	.cell-element-menu-button-content
+	.fa-caret-up {
+	opacity: 1;
+}
+.cell-element-menu-button[popover-visible]
+	.cell-element-menu-button-content
+	.fa-caret-down {
+	opacity: 0;
+}
+table[cv-read-only-for-widgets] .cell-element-menu-button-container {
+	display: none;
+}
+
+/* read-only visualizations */
+th[cv-read-only],
+td[cv-read-only] {
+	background-color: #f7f9f9;
+}
+th[cv-read-only]::before,
+td[cv-read-only]::before {
+	content: '';
+	display: block;
+	position: absolute;
+	pointer-events: none;
+	top: 4px;
+	bottom: 4px;
+	left: 4px;
+	right: 4px;
+	z-index: 0;
+	border: 1px dashed #acacac;
+}
+[cv-read-only] th[cv-read-only] {
+	background-color: rgba(158, 158, 158, 0.125);
+}
+[cv-read-only] td[cv-read-only] {
+	background-color: transparent;
+}
+[cv-read-only] th[cv-read-only]::before,
+[cv-read-only] td[cv-read-only]::before {
+	display: none;
+}

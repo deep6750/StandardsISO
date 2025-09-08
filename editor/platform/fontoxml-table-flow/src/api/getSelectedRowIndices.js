@@ -1,0 +1,1 @@
+import t from"./getSingleSelectedCell";export default function e(e,o,n){const i=[];if(n){const n=t();if(n){const t=e.getCellByNode(n);if(!t){return[]}const r=Math.min(o,t.origin.row);const l=Math.max(o,t.origin.row+t.size.rows-1);for(let t=r;t<=l;t++){i.push(t)}}}if(i.length===0){i.push(o)}return i}

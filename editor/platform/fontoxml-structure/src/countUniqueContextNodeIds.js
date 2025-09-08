@@ -1,0 +1,1 @@
+export default function t(t){let e=0;const o=new Set;for(const n of t){if(n.contextNodeId===null){e++}o.add(n.contextNodeId)}return e+o.size}

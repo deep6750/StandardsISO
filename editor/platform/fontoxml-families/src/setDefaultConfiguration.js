@@ -1,0 +1,1 @@
+import e from"fontoxml-configuration/src/configurationManager";export default function t(){e.setDefault("enable-experiment/paste-plain-text-if-breakable-with-newline",true)}

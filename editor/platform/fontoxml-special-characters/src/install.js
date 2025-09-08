@@ -1,0 +1,1 @@
+import a from"fontoxml-modular-ui/src/uiManager";import r from"./specialCharactersManager";import e from"./ui/SpecialCharactersDialog";export default function t(){a.registerReactComponent("SpecialCharactersDialog",e);r.addCharacterSetPath("default","assets/character-sets/defaultCharacterSet.json")}

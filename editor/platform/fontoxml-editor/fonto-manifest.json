@@ -1,0 +1,32 @@
+{
+	"dependencies": {
+		"fontoxml-blueprints": "*",
+		"fontoxml-configuration": "*",
+		"fontoxml-design-system": "*",
+		"fontoxml-documents": "*",
+		"fontoxml-dom-identification": "*",
+		"fontoxml-dom-utils": "*",
+		"fontoxml-errors": "*",
+		"fontoxml-focus-highlight-view": "*",
+		"fontoxml-fx": "*",
+		"fontoxml-localization": "*",
+		"fontoxml-markup-documentation": "*",
+		"fontoxml-modular-ui": "*",
+		"fontoxml-notifications": "*",
+		"fontoxml-operations": "*",
+		"fontoxml-remote-documents": "*",
+		"fontoxml-scroll-into-view": "*",
+		"fontoxml-selection": "*",
+		"fontoxml-selectors": "*",
+		"fontoxml-shortcuts-overview": "*",
+		"fontoxml-squiggles": "*",
+		"fontoxml-templated-views": "*",
+		"fontoxml-utils": "*",
+		"fontoxml-vendors": "*",
+		"fontoxml-views": "*"
+	},
+	"devDependencies": {
+		"fontoxml-connectors-standard": "*"
+	},
+	"role": "internal"
+}

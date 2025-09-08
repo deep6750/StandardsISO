@@ -1,0 +1,1 @@
+function e(e,t){let o=0;const r=e.getWidth();while(o<r){const r=e.getCellAtCoordinates(t,o);if(!r){throw new Error(`expected a cell at ${t}, ${o}`)}if(r.origin.row===t){return true}o+=r.size.columns}return false}function t(t){for(let o=t.getHeight()-1;o>=0;o--){if(!e(t,o)){t.deleteRow(o)}}}export default t;

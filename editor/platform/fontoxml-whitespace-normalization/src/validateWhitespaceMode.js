@@ -1,0 +1,1 @@
+const e=new Set(["normalize","preserve","auto"]);export default function o(o){if(!e.has(o)){throw new Error(`"${o}" is not a valid value for "whitespace" - use one of "normalize", "preserve" or "auto"`)}}

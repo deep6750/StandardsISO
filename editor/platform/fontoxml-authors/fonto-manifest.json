@@ -1,0 +1,16 @@
+{
+	"dependencies": {
+		"fontoxml-clipboard": "*",
+		"fontoxml-configuration": "*",
+		"fontoxml-core": "*",
+		"fontoxml-documents": "*",
+		"fontoxml-dom-utils": "*"
+	},
+	"devDependencies": {
+		"fontoxml-blueprints": "*",
+		"fontoxml-indices": "*",
+		"fontoxml-vendors": "*",
+		"fontoxml-unit-test-utils": "*"
+	},
+	"role": "internal"
+}

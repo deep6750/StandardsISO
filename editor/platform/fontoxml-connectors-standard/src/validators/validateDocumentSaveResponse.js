@@ -1,0 +1,1 @@
+import o from"../validateResponseProperty";import c from"../validateResponseStatus";import e from"./validateLock";export default function a(a){c(a,[200,204,403,400,404,412,500]);switch(a.status){case 200:case 400:case 403:case 412:if(a.body&&a.body.lock){o(a.body.lock,"isLockAcquired","lock");o(a.body.lock,"isLockAvailable","lock");e(a.body.lock,"lock")}break}}

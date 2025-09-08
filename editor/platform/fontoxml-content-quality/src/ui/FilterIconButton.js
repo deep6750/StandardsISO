@@ -1,0 +1,1 @@
+import o from"fontoxml-fx/src/FxFilterIconButton";import t from"./useShowFilterIcon";import{jsx as e}from"react/jsx-runtime";const n=({isDisabled:n,isDropOpened:r,onRef:i,toggleDrop:s,tooltipContent:l})=>{const p=t();return e(o,{isDisabled:n,isSelected:r,onClick:s,onRef:i,showFilterIcon:p,tooltipContent:l,type:"transparent"})};export default n;

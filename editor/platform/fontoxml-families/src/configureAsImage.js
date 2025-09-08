@@ -1,0 +1,1 @@
+import e from"./configureAsBaseObject";import r from"./images/ImageTemplate";export default function m(m,o,t,f){e(m,o,new r(f.referenceQuery),{},t,f)}

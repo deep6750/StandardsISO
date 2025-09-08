@@ -1,0 +1,1 @@
+export default function t(t,e,n){const c=document.createEvent("CustomEvent");c.initCustomEvent(e,!!n.bubbles,!!n.cancelable,n.detail);return t.dispatchEvent(c)}

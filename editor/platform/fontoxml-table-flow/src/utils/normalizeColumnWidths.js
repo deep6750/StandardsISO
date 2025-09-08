@@ -1,0 +1,1 @@
+export default function n(n){const o=n.tableDefinition;const i=n.columnSpecifications.map((n=>n.columnWidth||""));const c=o.normalizeColumnWidths(i);n.columnSpecifications.forEach(((n,o)=>{n.columnWidth=c[o]}))}

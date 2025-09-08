@@ -1,0 +1,1 @@
+import o from"./getSelectionFocusContainer";const e=[{namespaceURI:"http://www.fontoxml.com/functions",localName:"selection-focus-container"},[],"node()?",e=>o(e)];export default e;

@@ -1,0 +1,1 @@
+export default function x(){let x=typeof Date.now==="function"?Date.now():(new Date).getTime();return"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,(function(t){const e=(x+Math.random()*16)%16|0;x=Math.floor(x/16);return(t==="x"?e:e&7|8).toString(16)}))}

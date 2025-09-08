@@ -1,0 +1,1 @@
+import e from"fontoxml-templated-views/src/overlayViewManager";import t from"./api/MultiClickOverlayView";export default function o(){e.useOverlay(["content-view"],(function(e){return new t(e.getViewRootNode())}))}

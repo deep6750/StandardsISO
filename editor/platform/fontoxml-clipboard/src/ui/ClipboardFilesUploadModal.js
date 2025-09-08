@@ -1,0 +1,1 @@
+import{Modal as o,ModalBody as i,ModalHeader as s,SpinnerIcon as t,StateMessage as r}from"fontoxml-design-system/src/components";import e from"fontoxml-localization/src/t";import{jsx as n,jsxs as m}from"react/jsx-runtime";const c=()=>m(o,{size:"xs",children:[n(s,{icon:"info-circle",title:e("Uploading your image…")}),n(i,{children:n(r,{visual:n(t,{})})})]});export default c;

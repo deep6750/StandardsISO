@@ -1,0 +1,1 @@
+import n from"./domQuery";export default function t(t,o){const e=o.ownerDocument.defaultView;return function(r){const c=e==null?void 0:e.getSelection();if(c!=null&&c.rangeCount){const e=c.getRangeAt(0);if(n.containsInternal(o,e.commonAncestorContainer)){t(r)}}}}

@@ -1,0 +1,1 @@
+import o from"../applyCss";const e=o({position:"relative",boxSizing:"border-box",userSelect:"none"});export default e;

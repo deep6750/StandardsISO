@@ -1,0 +1,1 @@
+import a from"fontoxml-modular-schema-experience/src/sxManager";import e from"./commands/NavigateInTabContextCommand";export default function t(t){a.setMetadataDefaults({"tab-navigation-item-selector":undefined});t.addCommand("navigate-in-tab-context",new e)}

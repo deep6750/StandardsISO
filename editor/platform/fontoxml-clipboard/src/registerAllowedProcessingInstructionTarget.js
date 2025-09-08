@@ -1,0 +1,1 @@
+import o from"./api/import-export/allowedProcessingInstructionTargets";export default function t(t){o.add(t)}

@@ -1,0 +1,1 @@
+import{useEffect as t,useState as e}from"react";import r from"fontoxml-documents/src/documentsManager";export default function n(n,o){const[c,u]=e(r.getDocumentAspect(n,o));t((()=>{if(!n){return}const t=r.addAspectChangedNotifier(n,o,(()=>{u(r.getDocumentAspect(n,o))}));return()=>t()}),[n,o]);if(!n){return null}return c}

@@ -1,0 +1,1 @@
+import t from"./AnnotationReplacementDetails";import{jsx as a}from"react/jsx-runtime";const n=({annotationId:n,metadata:o})=>a(t,{annotationId:n,metadata:o});export default n;

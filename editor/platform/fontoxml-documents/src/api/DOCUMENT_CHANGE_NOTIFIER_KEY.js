@@ -1,0 +1,1 @@
+const o="fontoxml-documents/document-change-notifier";export default o;

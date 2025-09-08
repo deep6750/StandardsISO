@@ -1,0 +1,1 @@
+import o from"../drop/Drop";import{jsx as e}from"react/jsx-runtime";const n={"> fds-horizontal-separation-line:last-child":{display:"none"}};const r=({children:r,onRef:t})=>e(o,{applyCss:n,onRef:t,children:r});r.displayName="ContextMenu";export default r;

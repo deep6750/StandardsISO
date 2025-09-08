@@ -1,0 +1,1 @@
+export default function t(t,e,n,u,r){const l=e.getAttributeNS(t,n,u);if(l!==null){return l}const i=r.metadata.get("attributes-model",t,e);if(!i){return null}const o=i.getAttributeModel(n,u);const a=o&&o.defaultValue;if(a!==undefined){return a}return null}

@@ -1,0 +1,1 @@
+export default function r(r,n,e){if(!r||r[n]===undefined||r[n]===null){throw new Error(`Missing ${n} property${e?` for ${e}`:""}.`)}}

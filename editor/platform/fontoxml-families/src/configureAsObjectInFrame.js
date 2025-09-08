@@ -1,0 +1,1 @@
+import o from"fontoxml-block-flow/src/createBlockTypesForNode";import e from"./configureAsBaseObject";import t from"./object/ObjectInFrameTemplate";import r from"./shared/blockTypes";export default function c(c,l,p,s){e(c,l,new t(s),{"is-closed":false,"layout-type":"block","block-types":o(r.cBlockType),"inner-layout-type":"block","supports-block-layout":true},p,s)}

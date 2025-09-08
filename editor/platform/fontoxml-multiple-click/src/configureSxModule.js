@@ -1,0 +1,1 @@
+import e from"./commands/SelectSingleBlockCommand";import m from"./commands/SelectSingleWordCommand";export default function o(o){o.addCommand("select-single-word",new m).addCommand("select-single-block",new e)}

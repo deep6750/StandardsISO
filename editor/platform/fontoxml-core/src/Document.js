@@ -1,0 +1,1 @@
+import o from"./dom/LocalDom";class t{constructor(t,e){this.documentId=void 0;this.dom=void 0;this.schemaExperience=void 0;this.dom=new o(t,this);this.schemaExperience=e}destroy(){this.dom.destroy()}}export default t;

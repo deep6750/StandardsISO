@@ -1,0 +1,1 @@
+var E=function(E){E["ADD"]="CHANGE_TYPE_ADD";E["EDIT"]="CHANGE_TYPE_EDIT";E["DELETE"]="CHANGE_TYPE_DELETE";return E}(E||{});export default E;

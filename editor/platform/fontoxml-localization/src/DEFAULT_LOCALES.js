@@ -1,0 +1,1 @@
+const e=["en-GB","en"];export default e;

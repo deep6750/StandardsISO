@@ -1,0 +1,1 @@
+import{css as e}from"glamor";import r from"../reset/reset";const t=(t="row")=>e(r,{display:"flex",flexDirection:t,minHeight:0,minWidth:0});export default t;

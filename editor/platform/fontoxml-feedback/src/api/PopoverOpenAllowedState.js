@@ -1,0 +1,1 @@
+var O=function(O){O[O["NOT_ALLOWED"]=0]="NOT_ALLOWED";O[O["ALLOWED_NOT_OPEN"]=1]="ALLOWED_NOT_OPEN";O[O["ALLOWED_OPEN"]=2]="ALLOWED_OPEN";return O}(O||{});export default O;

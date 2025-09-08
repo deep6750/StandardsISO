@@ -1,0 +1,1 @@
+export default function e(e,n){const t=new RegExp(`[\\?&]${n}=([^&]*)`);const o=t.exec(e);if(!o||!o.length){return null}const c=o[1].replace(/\+/g," ");return decodeURIComponent(c)}

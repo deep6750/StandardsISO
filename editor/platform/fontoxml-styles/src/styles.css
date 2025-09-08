@@ -1,0 +1,1069 @@
+@charset "UTF-8";
+
+/* Force ordering these files in this particular order by using a numeric prefix.
+This is necessary because otherwise webpack will sort them alphabetically,
+which breaks using certain old and new icons together. */
+@import '1.font-awesome-v4-shims.css';
+@import '2.font-awesome-all.css';
+
+/*
+ * Fonto / FDS font-face definitions
+ */
+
+/*
+ * Arabic
+ */
+@font-face {
+	/* Noto Sans, italic, 400, arabic */
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 400;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-sans-normal-variable-arabic-v18.woff2')
+		format('woff2');
+	unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891,
+		U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41,
+		U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+0000-00FF, U+0131, U+0152-0153,
+		U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F,
+		U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	/* Arabic, Arabic Presentation Forms-A, Arabic Presentation Forms-B */
+	/* unicode-range: U+0600-06FF, U+FB50-FDFF, U+FE80-FEFC, U+0000-00FF; */
+}
+@font-face {
+	/* Noto Sans, italic, 700, arabic */
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 700;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-sans-normal-variable-arabic-v18.woff2')
+		format('woff2');
+	unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891,
+		U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41,
+		U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+0000-00FF, U+0131, U+0152-0153,
+		U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F,
+		U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	/* Arabic, Arabic Presentation Forms-A, Arabic Presentation Forms-B */
+	/* unicode-range: U+0600-06FF, U+FB50-FDFF, U+FE80-FEFC, U+0000-00FF; */
+}
+@font-face {
+	/* Noto Sans, normal, 400, arabic */
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-normal-variable-arabic-v18.woff2')
+		format('woff2');
+	unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891,
+		U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41,
+		U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+0000-00FF, U+0131, U+0152-0153,
+		U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F,
+		U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	/* Arabic, Arabic Presentation Forms-A, Arabic Presentation Forms-B */
+	/* unicode-range: U+0600-06FF, U+FB50-FDFF, U+FE80-FEFC, U+0000-00FF; */
+}
+@font-face {
+	/* Noto Sans, normal, 700, arabic */
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-normal-variable-arabic-v18.woff2')
+		format('woff2');
+	unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891,
+		U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41,
+		U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+0000-00FF, U+0131, U+0152-0153,
+		U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F,
+		U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+	/* Arabic, Arabic Presentation Forms-A, Arabic Presentation Forms-B */
+	/* unicode-range: U+0600-06FF, U+FB50-FDFF, U+FE80-FEFC, U+0000-00FF; */
+}
+@font-face {
+	/* Noto Serif, italic, 700, arabic (Naskh) */
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 400;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-serif-normal-variable-arabic-v33.woff2')
+		format('woff2');
+	unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891,
+		U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41,
+		U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+	/* Arabic, Arabic Presentation Forms-A, Arabic Presentation Forms-B */
+	/* unicode-range: U+0600-06FF, U+FB50-FDFF, U+FE80-FEFC, U+0000-00FF; */
+}
+@font-face {
+	/* Noto Serif, italic, 700, arabic (Naskh) */
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 700;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-serif-normal-variable-arabic-v33.woff2')
+		format('woff2');
+	unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891,
+		U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41,
+		U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+	/* Arabic, Arabic Presentation Forms-A, Arabic Presentation Forms-B */
+	/* unicode-range: U+0600-06FF, U+FB50-FDFF, U+FE80-FEFC, U+0000-00FF; */
+}
+@font-face {
+	/* Noto Serif, normal, 700, arabic (Naskh) */
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-serif-normal-variable-arabic-v33.woff2')
+		format('woff2');
+	unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891,
+		U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41,
+		U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+	/* Arabic, Arabic Presentation Forms-A, Arabic Presentation Forms-B */
+	/* unicode-range: U+0600-06FF, U+FB50-FDFF, U+FE80-FEFC, U+0000-00FF; */
+}
+@font-face {
+	/* Noto Serif, normal, 700, arabic (Naskh) */
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-serif-normal-variable-arabic-v33.woff2')
+		format('woff2');
+	unicode-range: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891,
+		U+0898-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41,
+		U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+	/* Arabic, Arabic Presentation Forms-A, Arabic Presentation Forms-B */
+	/* unicode-range: U+0600-06FF, U+FB50-FDFF, U+FE80-FEFC, U+0000-00FF; */
+}
+
+/*
+ * Hebrew
+ */
+@font-face {
+	/* Noto Sans, italic, 400, hebrew */
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 400;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-sans-normal-variable-hebrew-v43.woff2')
+		format('woff2');
+	unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+	/* Hebrew, New Sheqel Sign, Dotted Circle, Alphabetic Presentation Forms  */
+	/* unicode-range: U+0590-05FF, U+20AA, U+25CC, U+FB1D-FB4F; */
+}
+@font-face {
+	/* Noto Sans, italic, 700, hebrew */
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 700;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-sans-normal-variable-hebrew-v43.woff2')
+		format('woff2');
+	unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+	/* Hebrew, New Sheqel Sign, Dotted Circle, Alphabetic Presentation Forms  */
+	/* unicode-range: U+0590-05FF, U+20AA, U+25CC, U+FB1D-FB4F; */
+}
+@font-face {
+	/* Noto Sans, normal, 400, hebrew */
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-normal-variable-hebrew-v43.woff2')
+		format('woff2');
+	unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+	/* Hebrew, New Sheqel Sign, Dotted Circle, Alphabetic Presentation Forms  */
+	/* unicode-range: U+0590-05FF, U+20AA, U+25CC, U+FB1D-FB4F; */
+}
+@font-face {
+	/* Noto Sans, normal, 700, hebrew */
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-normal-variable-hebrew-v43.woff2')
+		format('woff2');
+	unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+	/* Hebrew, New Sheqel Sign, Dotted Circle, Alphabetic Presentation Forms  */
+	/* unicode-range: U+0590-05FF, U+20AA, U+25CC, U+FB1D-FB4F; */
+}
+@font-face {
+	/* Noto Serif, italic, 700, hebrew */
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 400;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-serif-normal-variable-hebrew-v25.woff2')
+		format('woff2');
+	unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+	/* Hebrew, New Sheqel Sign, Dotted Circle, Alphabetic Presentation Forms  */
+	/* unicode-range: U+0590-05FF, U+20AA, U+25CC, U+FB1D-FB4F; */
+}
+@font-face {
+	/* Noto Serif, italic, 700, hebrew */
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 700;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-serif-normal-variable-hebrew-v25.woff2')
+		format('woff2');
+	unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+	/* Hebrew, New Sheqel Sign, Dotted Circle, Alphabetic Presentation Forms  */
+	/* unicode-range: U+0590-05FF, U+20AA, U+25CC, U+FB1D-FB4F; */
+}
+@font-face {
+	/* Noto Serif, normal, 700, hebrew */
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-serif-normal-variable-hebrew-v25.woff2')
+		format('woff2');
+	unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+	/* Hebrew, New Sheqel Sign, Dotted Circle, Alphabetic Presentation Forms  */
+	/* unicode-range: U+0590-05FF, U+20AA, U+25CC, U+FB1D-FB4F; */
+}
+@font-face {
+	/* Noto Serif, normal, 700, hebrew */
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-serif-normal-variable-hebrew-v25.woff2')
+		format('woff2');
+	unicode-range: U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+	/* Hebrew, New Sheqel Sign, Dotted Circle, Alphabetic Presentation Forms  */
+	/* unicode-range: U+0590-05FF, U+20AA, U+25CC, U+FB1D-FB4F; */
+}
+
+/*
+ * Cyrillic-ext
+ */
+@font-face {
+	/* Noto Sans, italic, 400, cyrillic-ext */
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-italic-400-cyrillic-ext-v30.woff2')
+		format('woff2');
+	unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F,
+		U+FE2E-FE2F;
+}
+@font-face {
+	/* Noto Sans, italic, 700, cyrillic-ext */
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-italic-700-cyrillic-ext-v30.woff2')
+		format('woff2');
+	unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F,
+		U+FE2E-FE2F;
+}
+@font-face {
+	/* Noto Sans, normal, 400, cyrillic-ext */
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-normal-400-cyrillic-ext-v30.woff2')
+		format('woff2');
+	unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F,
+		U+FE2E-FE2F;
+}
+@font-face {
+	/* Noto Sans, normal, 700, cyrillic-ext */
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-normal-700-cyrillic-ext-v30.woff2')
+		format('woff2');
+	unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F,
+		U+FE2E-FE2F;
+}
+@font-face {
+	/* Noto Serif, italic, 400, cyrillic-ext */
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 400;
+	src: url('assets/fonts/noto-serif-italic-variable-cyrillic-ext-v22.woff2')
+		format('woff2');
+	unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F,
+		U+FE2E-FE2F;
+}
+@font-face {
+	/* Noto Serif, italic, 700, cyrillic-ext */
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 700;
+	src: url('assets/fonts/noto-serif-italic-variable-cyrillic-ext-v22.woff2')
+		format('woff2');
+	unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F,
+		U+FE2E-FE2F;
+}
+@font-face {
+	/* Noto Serif, normal, 400, cyrillic-ext */
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-serif-normal-variable-cyrillic-ext-v22.woff2')
+		format('woff2');
+	unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F,
+		U+FE2E-FE2F;
+}
+@font-face {
+	/* Noto Serif, normal, 700, cyrillic-ext */
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-serif-normal-variable-cyrillic-ext-v22.woff2')
+		format('woff2');
+	unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F,
+		U+FE2E-FE2F;
+}
+@font-face {
+	/* Noto Sans Mono, italic, 400, cyrillic-ext */
+	font-family: 'Fonto Mono';
+	font-style: italic;
+	font-weight: 400;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-sans-mono-normal-variable-cyrillic-ext-v27.woff2')
+		format('woff2');
+	unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F,
+		U+FE2E-FE2F;
+}
+@font-face {
+	/* Noto Sans Mono, italic, 700, cyrillic-ext */
+	font-family: 'Fonto Mono';
+	font-style: italic;
+	font-weight: 700;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-sans-mono-normal-variable-cyrillic-ext-v27.woff2')
+		format('woff2');
+	unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F,
+		U+FE2E-FE2F;
+}
+@font-face {
+	/* Noto Sans Mono, normal, 400, cyrillic-ext */
+	font-family: 'Fonto Mono';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-mono-normal-variable-cyrillic-ext-v27.woff2')
+		format('woff2');
+	unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F,
+		U+FE2E-FE2F;
+}
+@font-face {
+	/* Noto Sans Mono, normal, 700, cyrillic-ext */
+	font-family: 'Fonto Mono';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-mono-normal-variable-cyrillic-ext-v27.woff2')
+		format('woff2');
+	unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F,
+		U+FE2E-FE2F;
+}
+
+/*
+ * Cyrillic
+ */
+@font-face {
+	/* Noto Sans, italic, 400, cyrillic */
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-italic-400-cyrillic-v30.woff2')
+		format('woff2');
+	unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+	/* Noto Sans, italic, 700, cyrillic */
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-italic-700-cyrillic-v30.woff2')
+		format('woff2');
+	unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+	/* Noto Sans, normal, 400, cyrillic */
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-normal-400-cyrillic-v30.woff2')
+		format('woff2');
+	unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+	/* Noto Sans, normal, 700, cyrillic */
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-normal-700-cyrillic-v30.woff2')
+		format('woff2');
+	unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+	/* Noto Serif, italic, 400, cyrillic */
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 400;
+	src: url('assets/fonts/noto-serif-italic-variable-cyrillic-v22.woff2')
+		format('woff2');
+	unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+	/* Noto Serif, italic, 700, cyrillic */
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 700;
+	src: url('assets/fonts/noto-serif-italic-variable-cyrillic-v22.woff2')
+		format('woff2');
+	unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+	/* Noto Serif, normal, 400, cyrillic */
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-serif-normal-variable-cyrillic-v22.woff2')
+		format('woff2');
+	unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+	/* Noto Serif, normal, 700, cyrillic */
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-serif-normal-variable-cyrillic-v22.woff2')
+		format('woff2');
+	unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+	/* Noto Sans Mono, italic, 400, cyrillic */
+	font-family: 'Fonto Mono';
+	font-style: italic;
+	font-weight: 400;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-sans-mono-normal-variable-cyrillic-v27.woff2')
+		format('woff2');
+	unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+	/* Noto Sans Mono, italic, 700, cyrillic */
+	font-family: 'Fonto Mono';
+	font-style: italic;
+	font-weight: 700;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-sans-mono-normal-variable-cyrillic-v27.woff2')
+		format('woff2');
+	unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+	/* Noto Sans Mono, normal, 400, cyrillic */
+	font-family: 'Fonto Mono';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-mono-normal-variable-cyrillic-v27.woff2')
+		format('woff2');
+	unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+	/* Noto Sans Mono, normal, 700, cyrillic */
+	font-family: 'Fonto Mono';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-mono-normal-variable-cyrillic-v27.woff2')
+		format('woff2');
+	unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/*
+ * Greek-ext
+ */
+@font-face {
+	/* Noto Sans, italic, 400, greek-ext */
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-italic-400-greek-ext-v30.woff2')
+		format('woff2');
+	unicode-range: U+1F00-1FFF;
+}
+@font-face {
+	/* Noto Sans, italic, 700, greek-ext */
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-italic-700-greek-ext-v30.woff2')
+		format('woff2');
+	unicode-range: U+1F00-1FFF;
+}
+@font-face {
+	/* Noto Sans, normal, 400, greek-ext */
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-normal-400-greek-ext-v30.woff2')
+		format('woff2');
+	unicode-range: U+1F00-1FFF;
+}
+@font-face {
+	/* Noto Sans, normal, 700, greek-ext */
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-normal-700-greek-ext-v30.woff2')
+		format('woff2');
+	unicode-range: U+1F00-1FFF;
+}
+@font-face {
+	/* Noto Serif, italic, 400, greek-ext */
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 400;
+	src: url('assets/fonts/noto-serif-italic-variable-greek-ext-v22.woff2')
+		format('woff2');
+	unicode-range: U+1F00-1FFF;
+}
+@font-face {
+	/* Noto Serif, italic, 700, greek-ext */
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 700;
+	src: url('assets/fonts/noto-serif-italic-variable-greek-ext-v22.woff2')
+		format('woff2');
+	unicode-range: U+1F00-1FFF;
+}
+@font-face {
+	/* Noto Serif, normal, 400, greek-ext */
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-serif-normal-variable-greek-ext-v22.woff2')
+		format('woff2');
+	unicode-range: U+1F00-1FFF;
+}
+@font-face {
+	/* Noto Serif, normal, 700, greek-ext */
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-serif-normal-variable-greek-ext-v22.woff2')
+		format('woff2');
+	unicode-range: U+1F00-1FFF;
+}
+@font-face {
+	/* Noto Sans Mono, italic, 400, greek-ext */
+	font-family: 'Fonto Mono';
+	font-style: italic;
+	font-weight: 400;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-sans-mono-normal-variable-greek-ext-v27.woff2')
+		format('woff2');
+	unicode-range: U+1F00-1FFF;
+}
+@font-face {
+	/* Noto Sans Mono, italic, 700, greek-ext */
+	font-family: 'Fonto Mono';
+	font-style: italic;
+	font-weight: 700;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-sans-mono-normal-variable-greek-ext-v27.woff2')
+		format('woff2');
+	unicode-range: U+1F00-1FFF;
+}
+@font-face {
+	/* Noto Sans Mono, normal, 400, greek-ext */
+	font-family: 'Fonto Mono';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-mono-normal-variable-greek-ext-v27.woff2')
+		format('woff2');
+	unicode-range: U+1F00-1FFF;
+}
+@font-face {
+	/* Noto Sans Mono, normal, 700, greek-ext */
+	font-family: 'Fonto Mono';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-mono-normal-variable-greek-ext-v27.woff2')
+		format('woff2');
+	unicode-range: U+1F00-1FFF;
+}
+
+/*
+ * Greek
+ */
+@font-face {
+	/* Noto Sans, italic, 400, greek */
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-italic-400-greek-v30.woff2')
+		format('woff2');
+	unicode-range: U+0370-03FF;
+}
+@font-face {
+	/* Noto Sans, italic, 700, greek */
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-italic-700-greek-v30.woff2')
+		format('woff2');
+	unicode-range: U+0370-03FF;
+}
+@font-face {
+	/* Noto Sans, normal, 400, greek */
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-normal-400-greek-v30.woff2')
+		format('woff2');
+	unicode-range: U+0370-03FF;
+}
+@font-face {
+	/* Noto Sans, normal, 700, greek */
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-normal-700-greek-v30.woff2')
+		format('woff2');
+	unicode-range: U+0370-03FF;
+}
+@font-face {
+	/* Noto Serif, italic, 400, greek */
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 400;
+	src: url('assets/fonts/noto-serif-italic-variable-greek-v22.woff2')
+		format('woff2');
+	unicode-range: U+0370-03FF;
+}
+@font-face {
+	/* Noto Serif, italic, 700, greek */
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 700;
+	src: url('assets/fonts/noto-serif-italic-variable-greek-v22.woff2')
+		format('woff2');
+	unicode-range: U+0370-03FF;
+}
+@font-face {
+	/* Noto Serif, normal, 400, greek */
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-serif-normal-variable-greek-v22.woff2')
+		format('woff2');
+	unicode-range: U+0370-03FF;
+}
+@font-face {
+	/* Noto Serif, normal, 700, greek */
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-serif-normal-variable-greek-v22.woff2')
+		format('woff2');
+	unicode-range: U+0370-03FF;
+}
+@font-face {
+	/* Noto Sans Mono, italic, 400, greek */
+	font-family: 'Fonto Mono';
+	font-style: italic;
+	font-weight: 400;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-sans-mono-normal-variable-greek-v27.woff2')
+		format('woff2');
+	unicode-range: U+0370-03FF;
+}
+@font-face {
+	/* Noto Sans Mono, italic, 700, greek */
+	font-family: 'Fonto Mono';
+	font-style: italic;
+	font-weight: 700;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-sans-mono-normal-variable-greek-v27.woff2')
+		format('woff2');
+	unicode-range: U+0370-03FF;
+}
+@font-face {
+	/* Noto Sans Mono, normal, 400, greek */
+	font-family: 'Fonto Mono';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-mono-normal-variable-greek-v27.woff2')
+		format('woff2');
+	unicode-range: U+0370-03FF;
+}
+@font-face {
+	/* Noto Sans Mono, normal, 700, greek */
+	font-family: 'Fonto Mono';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-mono-normal-variable-greek-v27.woff2')
+		format('woff2');
+	unicode-range: U+0370-03FF;
+}
+
+/*
+ * Latin-ext
+ */
+@font-face {
+	/* Noto Sans, italic, 400, latin-ext */
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-italic-400-latin-ext-v30.woff2')
+		format('woff2');
+	unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF,
+		U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	/* Noto Sans, italic, 700, latin-ext */
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-italic-700-latin-ext-v30.woff2')
+		format('woff2');
+	unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF,
+		U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	/* Noto Sans, normal, 400, latin-ext */
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-normal-400-latin-ext-v30.woff2')
+		format('woff2');
+	unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF,
+		U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	/* Noto Sans, normal, 700, latin-ext */
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-normal-700-latin-ext-v30.woff2')
+		format('woff2');
+	unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF,
+		U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	/* Noto Serif, italic, 400, latin-ext */
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 400;
+	src: url('assets/fonts/noto-serif-italic-variable-latin-ext-v22.woff2')
+		format('woff2');
+	unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF,
+		U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	/* Noto Serif, italic, 700, latin-ext */
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 700;
+	src: url('assets/fonts/noto-serif-italic-variable-latin-ext-v22.woff2')
+		format('woff2');
+	unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF,
+		U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	/* Noto Serif, normal, 400, latin-ext */
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-serif-normal-variable-latin-ext-v22.woff2')
+		format('woff2');
+	unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF,
+		U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	/* Noto Serif, normal, 700, latin-ext */
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-serif-normal-variable-latin-ext-v22.woff2')
+		format('woff2');
+	unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF,
+		U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	/* Noto Sans Mono, italic, 400, latin-ext */
+	font-family: 'Fonto Mono';
+	font-style: italic;
+	font-weight: 400;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-sans-mono-normal-variable-latin-ext-v27.woff2')
+		format('woff2');
+	unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF,
+		U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	/* Noto Sans Mono, italic, 700, latin-ext */
+	font-family: 'Fonto Mono';
+	font-style: italic;
+	font-weight: 700;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-sans-mono-normal-variable-latin-ext-v27.woff2')
+		format('woff2');
+	unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF,
+		U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	/* Noto Sans Mono, normal, 400, latin-ext */
+	font-family: 'Fonto Mono';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-mono-normal-variable-latin-ext-v27.woff2')
+		format('woff2');
+	unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF,
+		U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	/* Noto Sans Mono, normal, 700, latin-ext */
+	font-family: 'Fonto Mono';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-mono-normal-variable-latin-ext-v27.woff2')
+		format('woff2');
+	unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF,
+		U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/*
+ * Latin
+ */
+@font-face {
+	/* Noto Sans, italic, 400, latin */
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-italic-400-latin-v30.woff2')
+		format('woff2');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+		U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122,
+		U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	/* Noto Sans, italic, 700, latin */
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-italic-700-latin-v30.woff2')
+		format('woff2');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+		U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122,
+		U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	/* Noto Sans, normal, 400, latin */
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-normal-400-latin-v30.woff2')
+		format('woff2');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+		U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122,
+		U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	/* Noto Sans, normal, 700, latin */
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-normal-700-latin-v30.woff2')
+		format('woff2');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+		U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122,
+		U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	/* Noto Serif, italic, 400, latin */
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 400;
+	src: url('assets/fonts/noto-serif-italic-variable-latin-v22.woff2')
+		format('woff2');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+		U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122,
+		U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	/* Noto Serif, italic, 700, latin */
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 700;
+	src: url('assets/fonts/noto-serif-italic-variable-latin-v22.woff2')
+		format('woff2');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+		U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122,
+		U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	/* Noto Serif, normal, 400, latin */
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-serif-normal-variable-latin-v22.woff2')
+		format('woff2');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+		U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122,
+		U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	/* Noto Serif, normal, 700, latin */
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-serif-normal-variable-latin-v22.woff2')
+		format('woff2');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+		U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122,
+		U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	/* Noto Sans Mono, italic, 400, latin */
+	font-family: 'Fonto Mono';
+	font-style: italic;
+	font-weight: 400;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-sans-mono-normal-variable-latin-v27.woff2')
+		format('woff2');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+		U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122,
+		U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	/* Noto Sans Mono, italic, 700, latin */
+	font-family: 'Fonto Mono';
+	font-style: italic;
+	font-weight: 700;
+	/* Using the normal font as there is no italic variant. Note that this causes the text to visually not be italic. */
+	src: url('assets/fonts/noto-sans-mono-normal-variable-latin-v27.woff2')
+		format('woff2');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+		U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122,
+		U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	/* Noto Sans Mono, normal, 400, latin */
+	font-family: 'Fonto Mono';
+	font-style: normal;
+	font-weight: 400;
+	src: url('assets/fonts/noto-sans-mono-normal-variable-latin-v27.woff2')
+		format('woff2');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+		U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122,
+		U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	/* Noto Sans Mono, normal, 700, latin */
+	font-family: 'Fonto Mono';
+	font-style: normal;
+	font-weight: 700;
+	src: url('assets/fonts/noto-sans-mono-normal-variable-latin-v27.woff2')
+		format('woff2');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA,
+		U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122,
+		U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+#index-font-fonto-sans-italic-400 {
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 400;
+}
+#index-font-fonto-sans-italic-700 {
+	font-family: 'Fonto Sans';
+	font-style: italic;
+	font-weight: 700;
+}
+#index-font-fonto-sans-normal-400 {
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 400;
+}
+#index-font-fonto-sans-normal-700 {
+	font-family: 'Fonto Sans';
+	font-style: normal;
+	font-weight: 700;
+}
+#index-font-fonto-serif-italic-400 {
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 400;
+}
+#index-font-fonto-serif-italic-700 {
+	font-family: 'Fonto Serif';
+	font-style: italic;
+	font-weight: 700;
+}
+#index-font-fonto-serif-normal-400 {
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 400;
+}
+#index-font-fonto-serif-normal-700 {
+	font-family: 'Fonto Serif';
+	font-style: normal;
+	font-weight: 700;
+}
+#index-font-fonto-mono-italic-400 {
+	font-family: 'Fonto Mono';
+	font-style: italic;
+	font-weight: 400;
+}
+#index-font-fonto-mono-italic-700 {
+	font-family: 'Fonto Mono';
+	font-style: italic;
+	font-weight: 700;
+}
+#index-font-fonto-mono-normal-400 {
+	font-family: 'Fonto Mono';
+	font-style: normal;
+	font-weight: 400;
+}
+#index-font-fonto-mono-normal-700 {
+	font-family: 'Fonto Mono';
+	font-style: normal;
+	font-weight: 700;
+}
+#index-font-fonto-sans-italic-400::before,
+#index-font-fonto-sans-italic-700::before,
+#index-font-fonto-sans-normal-400::before,
+#index-font-fonto-sans-normal-700::before,
+#index-font-fonto-serif-italic-400::before,
+#index-font-fonto-serif-italic-700::before,
+#index-font-fonto-serif-normal-400::before,
+#index-font-fonto-serif-normal-700::before,
+#index-font-fonto-mono-italic-400::before,
+#index-font-fonto-mono-italic-700::before,
+#index-font-fonto-mono-normal-400::before,
+#index-font-fonto-mono-normal-700::before {
+	/* latin, latin-ext, greek, greek-ext, cyrillic, cyrillic-ext, arabic, hebrew */
+	content: 'a, \0100, \03B1, \1F00, \0400, \0460, \0627, \05D0';
+}
+
+/*
+ * Print styles
+ */
+@media print {
+	html {
+		display: flex;
+		height: 66.6667vh;
+		padding: 12.5vw;
+		font-family: 'Fonto Sans', sans-serif;
+		font-size: 150%;
+		line-height: 1.5;
+		color: black;
+		background-color: white;
+	}
+	html::before {
+		content: 'We’re sorry, but printing Fonto is currently not possible.';
+		margin: auto;
+	}
+	body {
+		display: none !important;
+	}
+}
+
+/**
+ * Browser selection
+ *
+ * This needs to have a slightly transparent background color, otherwise Chrome will hide any
+ * borders that are covered by the selection highlight.
+ */
+::selection {
+	color: rgba(0, 0, 0, 0.875);
+	background-color: rgba(252, 199, 0, 0.7);
+}

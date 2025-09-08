@@ -1,0 +1,1 @@
+import e from"fontoxml-dom-identification/src/getNodeId";import t from"../../documentsManager";const o=["setContextNodeIdToDocumentElementOfDocument",function o(n){const d=t.getDocumentNode(n.documentId);if(!d){return n}n.contextNodeId=e(d.documentElement);return n},undefined];export default o;

@@ -1,0 +1,1 @@
+import r from"./getKeyBindingParts";const t=navigator.appVersion.includes("Mac");export default function n(n){if(!n){return""}const e=r(n);const s=e.reduce(((r,n,e)=>{const s=n.substr(0,1).toUpperCase()+n.substr(1);if(t){return r+s}return e===0?s:`${r} + ${s}`}),"");return s}

@@ -1,0 +1,1 @@
+import o from"fontoxml-connectors-standard/src/validateResponseStatus";export default function t(t){o(t,[200]);if(!t.ok){return}if(!(t.body instanceof Blob)){throw new Error("response body is not a Blob.")}}

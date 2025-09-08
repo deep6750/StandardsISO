@@ -1,0 +1,1 @@
+import t from"fontoxml-blueprints/src/blueprintQuery";import r from"fontoxml-blueprints/src/readOnlyBlueprint";import e from"fontoxml-schema-experience/src/format";export default function o(o){return!!t.findClosestAncestor(r,o,(t=>e.metadata.get("inner-layout-type",t,r)==="auto"))}

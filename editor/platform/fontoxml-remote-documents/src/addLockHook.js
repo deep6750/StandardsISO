@@ -1,0 +1,1 @@
+import o from"./locking/lockManager";export default function r(r){return o.addLockHook(r)}

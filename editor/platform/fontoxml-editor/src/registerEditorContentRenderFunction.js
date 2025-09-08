@@ -1,0 +1,1 @@
+import e from"./editor/editorContentManager";export default function t(t){e.registerRenderFunction(t)}

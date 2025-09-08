@@ -1,0 +1,1 @@
+import e from"../BlueprintedCommand";import t from"../primitives/applyModelUsingStencil";function o(e,o,r){const n=o.lookup(e.contextNodeId);if(!n){return false}return t(n,e.stencil,e.model,o,r)}class r extends e{constructor(){super(o)}}export default r;

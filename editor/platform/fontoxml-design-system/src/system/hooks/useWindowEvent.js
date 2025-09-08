@@ -1,0 +1,1 @@
+import{useEffect as e}from"react";function t(t,r,n=true){e((()=>{window.addEventListener(t,r,n);return()=>{window.removeEventListener(t,r,n)}}),[n,r,t])}export default t;

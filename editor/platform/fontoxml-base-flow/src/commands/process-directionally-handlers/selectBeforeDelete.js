@@ -1,0 +1,1 @@
+import e from"../../flowMetadataHelper";import t from"../../primitives/deleteNodesInRange";export default function i(i,o,l,n,r,s){const a=o?i.nextSibling:i.previousSibling;if(a&&!e.isDetached(a,l,r)&&e.isSelectBeforeDelete(a,l,r)){l.beginOverlay();const e=s.cloneRange();e.selectNode(a);const i=t(e,l,r);l.discardOverlay();if(i){s.selectNode(a);n(true)}}}

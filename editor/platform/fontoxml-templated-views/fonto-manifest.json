@@ -1,0 +1,23 @@
+{
+	"dependencies": {
+		"fontoxml-blueprints": "*",
+		"fontoxml-configuration": "*",
+		"fontoxml-documents": "*",
+		"fontoxml-dom-descendant-index": "*",
+		"fontoxml-dom-identification": "*",
+		"fontoxml-dom-namespaces": "*",
+		"fontoxml-dom-utils": "*",
+		"fontoxml-indices": "*",
+		"fontoxml-modular-schema-experience": "*",
+		"fontoxml-selection": "*",
+		"fontoxml-selectors": "*",
+		"fontoxml-utils": "*",
+		"fontoxml-vendors": "*",
+		"fontoxml-view-culling": "*",
+		"fontoxml-views": "*"
+	},
+	"devDependencies": {
+		"fontoxml-core": "*"
+	},
+	"role": "internal"
+}

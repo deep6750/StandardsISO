@@ -1,0 +1,1 @@
+import e from"./TraversalLink";class r extends e{constructor(e){super();this.node=void 0;this.node=e}getLastChild(){return this.node}insertInView(e,r){e.insertBefore(this.node,r)}removeFromView(){this.parentTraversal.parentViewNode.removeChild(this.node)}}export default r;

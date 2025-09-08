@@ -1,0 +1,1 @@
+export const ADDING_REPLY_ID_PLACEHOLDER="ADDING_REPLY_ID_PLACEHOLDER";export const VIRTUAL_FOREST_MANAGER_ID="feedback-identifier";export const FEEDBACK_NAVIGATOR_ID="fontoxml-feedback";export const FEEDBACK_BALLOON_TYPE_ID="fontoxml-feedback";

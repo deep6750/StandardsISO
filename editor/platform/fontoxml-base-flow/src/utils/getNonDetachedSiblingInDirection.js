@@ -1,0 +1,1 @@
+import e from"../flowMetadataHelper";const t=32;export default function i(i,l,r,n){let o=0;while(i&&o<t){if(!e.isDetached(i,l,r)){return i}i=n?l.getPreviousSibling(i):l.getNextSibling(i);o+=1}return null}

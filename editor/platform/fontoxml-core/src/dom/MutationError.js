@@ -1,0 +1,1 @@
+export default class r extends Error{constructor(r,t){const e=t instanceof Error?t.message:"an error occurred while mutating the DOM";super(e);this.mutationResult=void 0;this.error=void 0;this.message=e;this.mutationResult=r;this.error=t||null}}

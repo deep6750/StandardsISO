@@ -1,0 +1,1 @@
+{"toggle-show-whitespace":{"label":"t__Whitespace","description":"t__Show or hide whitespace characters.","icon":"paragraph","steps":{"type":"operation/toggle-editor-class","data":{"class":"show-whitespace","forceState":"{{forceState}}"}}}}

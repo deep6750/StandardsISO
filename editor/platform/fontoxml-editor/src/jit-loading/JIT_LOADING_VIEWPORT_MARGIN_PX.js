@@ -1,0 +1,1 @@
+import o from"fontoxml-configuration/src/configurationManager";const t=o.get("jit-loading-placeholder-height-px");const i=o.get("jit-loading-viewport-margin-placeholder-heights");export default i*t;

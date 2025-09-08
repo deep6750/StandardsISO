@@ -1,0 +1,1 @@
+import{Modal as e,ModalBody as s,ModalHeader as t,Text as o}from"fontoxml-design-system/src/components";import r from"fontoxml-localization/src/t";import{jsx as i,jsxs as a}from"react/jsx-runtime";const n=({data:{pleaseWaitMessage:n}})=>a(e,{size:"xs",children:[i(t,{icon:"refresh",title:r("Please wait…")}),i(s,{children:i(o,{children:n})})]});export default n;

@@ -1,0 +1,1 @@
+import e from"fontoxml-documents/src/documentsHierarchy";import t from"fontoxml-documents/src/documentsManager";const o=o=>{const n=!!e.find((e=>e.documentReference.remoteDocumentId===o));if(!n){return false}const r=t.getDocumentIdByRemoteDocumentId(o,null);if(r){return false}return true};export default o;

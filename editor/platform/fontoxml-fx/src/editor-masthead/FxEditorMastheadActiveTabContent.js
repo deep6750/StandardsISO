@@ -1,0 +1,1 @@
+import{memo as t}from"react";let e=({tab:t})=>t.content;e=t(e);e.displayName="FxEditorMastheadActiveTabContent";export default e;

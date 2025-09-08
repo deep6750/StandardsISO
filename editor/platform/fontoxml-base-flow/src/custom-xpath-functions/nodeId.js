@@ -1,0 +1,1 @@
+import o from"fontoxml-dom-identification/src/getNodeId";const t=[{namespaceURI:"http://www.fontoxml.com/functions",localName:"node-id"},["node()"],"xs:string",(t,n)=>o(n)];export default t;

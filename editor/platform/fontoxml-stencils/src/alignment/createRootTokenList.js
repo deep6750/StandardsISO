@@ -1,0 +1,1 @@
+import e from"fontoxml-blueprints/src/blueprintQuery";import o from"./getNodeTypeForNode";export default function n(n,t,r){return[{type:o(t),value:t,blueprint:n,node:t,containsSelection:e.contains(n,t,r.findCommonAncestor()),selectionRange:r}]}

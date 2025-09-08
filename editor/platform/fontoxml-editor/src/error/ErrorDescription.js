@@ -1,0 +1,1 @@
+import{Block as o,Text as t}from"fontoxml-design-system/src/components";import e from"fontoxml-localization/src/t";import{jsx as n}from"react/jsx-runtime";const r={fontWeight:"bold"};const s=({align:s="left"})=>n(o,{applyCss:r,flex:"none",children:n(t,{align:s,children:e("Please copy and share the information below with your support team.")})});export default s;

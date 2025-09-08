@@ -1,0 +1,9 @@
+{
+	"dependencies": {
+		"fontoxml-dom-identification": "*"
+	},
+	"devDependencies": {
+		"fontoxml-vendors": "*"
+	},
+	"role": "internal"
+}

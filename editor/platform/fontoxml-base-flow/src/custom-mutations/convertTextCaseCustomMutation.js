@@ -1,0 +1,1 @@
+import t from"../CustomMutationResult";import o from"../primitives/convertTextCase";export default function e(e,r,i,n){return o(e.casing,n,r,i)?t.ok():t.notAllowed()}

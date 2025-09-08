@@ -1,0 +1,1 @@
+import{useContext as r,useEffect as t}from"react";import e from"../../components/app/IsInFDSPlaygroundContext";import n from"./remoteInputManager";export default function o(o,m,p){const u=r(e);t((()=>{if(!o.current||!p||u){return}const r=n.registerRemoteInputCallback(o.current,m);return()=>{r()}}),[p,o,u,m])}

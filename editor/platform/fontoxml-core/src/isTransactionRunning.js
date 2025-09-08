@@ -1,0 +1,1 @@
+import n from"./transactions/transactionManager";export default function t(){return n.isRunning()}

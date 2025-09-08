@@ -1,0 +1,1 @@
+class t{constructor(){this._frontendXPathAnnotatorConfigurations=[]}registerAnnotatorConfiguation(t){this._frontendXPathAnnotatorConfigurations.push(t)}getFrontendXPathAnnotatorConfigurations(){return this._frontendXPathAnnotatorConfigurations}}const n=new t;export default n;

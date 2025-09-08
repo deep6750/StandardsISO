@@ -1,0 +1,1 @@
+import o from"../validateResponseProperty";import t from"../validateResponseStatus";export default function a(a){t(a,[201,400,403,404,500]);if(a.ok){o(a.body,"id");o(a.body,"label");o(a.body,"type");if(a.body.metadata&&typeof a.body.metadata!=="object"){throw new Error("metadata (optional) is not an object.")}}}

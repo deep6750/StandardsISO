@@ -1,0 +1,1 @@
+import e from"fontoxml-configuration/src/configurationManager";export default function t(){e.setDefault("track-changes-is-enabled-on-startup",true);e.setDefault("enable-accept-and-reject-changes",true);e.setDefault("track-changes-is-initially-visible",true)}

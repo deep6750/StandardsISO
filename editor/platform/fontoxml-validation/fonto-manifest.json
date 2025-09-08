@@ -1,0 +1,18 @@
+{
+	"dependencies": {
+		"fontoxml-blueprints": "*",
+		"fontoxml-documents": "*",
+		"fontoxml-dom-identification": "*",
+		"fontoxml-dom-namespaces": "*",
+		"fontoxml-dom-utils": "*",
+		"fontoxml-errors": "*",
+		"fontoxml-indices": "*",
+		"fontoxml-modular-schema-experience": "*",
+		"fontoxml-schema": "*",
+		"fontoxml-schema-experience": "*",
+		"fontoxml-selectors": "*",
+		"fontoxml-utils": "*",
+		"fontoxml-vendors": "*"
+	},
+	"role": "internal"
+}

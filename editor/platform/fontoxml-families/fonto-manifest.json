@@ -1,0 +1,42 @@
+{
+	"dependencies": {
+		"fontoxml-assets": "*",
+		"fontoxml-base-flow": "*",
+		"fontoxml-block-flow": "*",
+		"fontoxml-blueprints": "*",
+		"fontoxml-configuration": "*",
+		"fontoxml-core": "*",
+		"fontoxml-design-system": "*",
+		"fontoxml-documents": "*",
+		"fontoxml-dom-identification": "*",
+		"fontoxml-dom-utils": "*",
+		"fontoxml-editor": "*",
+		"fontoxml-focus-highlight-view": "*",
+		"fontoxml-fx": "*",
+		"fontoxml-indices": "*",
+		"fontoxml-localization": "*",
+		"fontoxml-markup-documentation": "*",
+		"fontoxml-modular-schema-experience": "*",
+		"fontoxml-modular-ui": "*",
+		"fontoxml-node-status": "*",
+		"fontoxml-operations": "*",
+		"fontoxml-pipelined-importer": "*",
+		"fontoxml-remote-documents": "*",
+		"fontoxml-schema-experience": "*",
+		"fontoxml-selection": "*",
+		"fontoxml-selectors": "*",
+		"fontoxml-structure": "*",
+		"fontoxml-stencils": "*",
+		"fontoxml-styles": "*",
+		"fontoxml-tab-navigation": "*",
+		"fontoxml-templated-views": "*",
+		"fontoxml-utils": "*",
+		"fontoxml-vendors": "*",
+		"fontoxml-views": "*",
+		"fontoxml-whitespace-normalization": "*"
+	},
+	"devDependencies": {
+		"fontoxml-connectors-standard": "*"
+	},
+	"role": "internal"
+}

@@ -1,0 +1,1 @@
+import o from"fontoxml-core/src/Hook";class n extends o{constructor(o){super();this._onSelectionChangeCallback=void 0;this._onSelectionChangeCallback=o}onAfterCommit(o){var n;if(!((n=o.transactionInfo)!=null&&n.ignoreTransaction)){this._onSelectionChangeCallback()}}}export default n;

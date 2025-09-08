@@ -1,0 +1,1 @@
+import{isContextualOperationMenuGroup as o}from"fontoxml-operations/src/contextualOperations";export default function e(n){let t=0;for(const r of n){if(o(r)){if(r.menuGroupHeading!==undefined){t+=1}t+=e(r.contents)}else{t+=1}}return t}

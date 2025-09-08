@@ -1,0 +1,1 @@
+class t{constructor(t){this._compiler=void 0;this._vmByContentModelId=new Map;this._compiler=t}get(t){const e=this._vmByContentModelId.get(t.id);if(e){return e}const o=this._compiler.compile(t);this._vmByContentModelId.set(t.id,o);return o}}export default t;

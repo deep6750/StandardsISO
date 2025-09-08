@@ -1,0 +1,1 @@
+export default function n(){window.onbeforeunload=null}

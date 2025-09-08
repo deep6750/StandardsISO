@@ -1,0 +1,1 @@
+import t from"fontoxml-markup-documentation/src/getMarkupLabelPrivate";import e from"fontoxml-utils/src/caseConverter";const r=function r(o){return["cv-inline-label-widget",{"cv-font-stack":"interface"},e.uppercaseFirstLetter(t(o)||o.localName)]};export default function o(){return r}

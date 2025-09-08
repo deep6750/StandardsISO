@@ -1,0 +1,1 @@
+class e{constructor(){this._executeOperation=void 0;this._executeOperation=null}setExecuteOperation(e){this._executeOperation=e}executeOperation(e,t){if(!this._executeOperation){throw new Error("The operationsManager#executeOperation has not been injected yet")}return this._executeOperation(e,t)}}const t=new e;export default t;

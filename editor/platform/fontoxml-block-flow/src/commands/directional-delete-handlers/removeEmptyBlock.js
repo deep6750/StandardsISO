@@ -1,0 +1,1 @@
+import t from"../../primitives/removeEmptyBlock";export default function e(e,i,o,r,m,f){if(t(e,i,o,m,f)){r(true)}}

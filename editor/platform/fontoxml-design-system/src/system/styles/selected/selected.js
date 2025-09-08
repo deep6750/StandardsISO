@@ -1,0 +1,1 @@
+import{css as o}from"glamor";export const selectedBoxShadow="inset 1px 1px 4px rgba(0, 0, 0, .3)";const e=o({boxShadow:selectedBoxShadow});export default e;

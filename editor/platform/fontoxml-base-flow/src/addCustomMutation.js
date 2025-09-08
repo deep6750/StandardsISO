@@ -1,0 +1,1 @@
+import o from"./commands/CustomMutationCommand";function t(t,m,a){o.addCustomMutation(t,m,a)}export default t;

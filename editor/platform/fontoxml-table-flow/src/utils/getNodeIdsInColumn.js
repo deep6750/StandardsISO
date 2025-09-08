@@ -1,0 +1,1 @@
+import e from"fontoxml-dom-identification/src/getNodeId";function t(t,o){const n=t.getHeight();const r=[];let i=0;while(i<n){const n=t.getCellAtCoordinates(i,o);if(!n){throw new Error(`expected a cell at ${i}, ${o}`)}r.push(e(n.element));i+=n.size.rows}return r}export default t;

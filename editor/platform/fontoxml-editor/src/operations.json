@@ -1,0 +1,1 @@
+{"open-modal":{"steps":[{"type":"action/open-modal","data":{"modalName":"{{modalName}}","data":"{{data}}"}}]}}

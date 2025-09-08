@@ -1,0 +1,1 @@
+import e,{ContentModelType as t}from"./ContentModel";export default class o extends e{constructor(e,o){super(e,t.NODE,o)}accepts(e){throw new Error("Not implemented")}createDefault(e){throw new Error("Unable to create node matching content model (not implemented?)")}getContentModelForNode(e){throw new Error("Missing content model for node (not implemented?)")}}

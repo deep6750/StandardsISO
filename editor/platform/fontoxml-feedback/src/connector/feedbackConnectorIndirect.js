@@ -1,0 +1,1 @@
+let e=null;export function setFeedbackConnector(n){e=n}export function getFeedbackConnector(){if(!e){throw new Error("FeedbackConnector was not injected")}return e}

@@ -1,0 +1,1 @@
+import t from"fontoxml-configuration/src/configurationManager";export default function i(){t.setDefault("wiris-mathtype-initialization-parameters",{fontFamily:"stix",language:"en"});t.setDefault("wiris-mathtype-script-url","");t.setDefault("wiris-mathtype-render-script-url","")}

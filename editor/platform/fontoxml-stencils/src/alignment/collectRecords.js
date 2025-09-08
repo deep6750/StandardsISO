@@ -1,0 +1,1 @@
+export default function e(e){const c=[];(function e(o,r){if(!o.length){if(r.length){c.push(r)}}o.forEach((c=>{const o=c.record===null?r:[c.record].concat(r);e(c.prefixes,o)}))})(e,[]);return{isChoiceRecordSet:true,childRecords:c}}

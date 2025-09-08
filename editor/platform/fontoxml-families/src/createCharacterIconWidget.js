@@ -1,0 +1,1 @@
+const t=new Map;export default function e(e){const n=e;let c=t.get(n);if(!c){c=t.set(n,(function(){return["cv-character-icon-widget",e]})).get(n)}return c}

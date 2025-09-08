@@ -1,0 +1,1 @@
+import r from"./api/getStepName";import t from"./api/TransformStepManager";import n from"./operationsManager";const o=new t;n.addStepType("transform",(function t(n,e){const a=r(e);return o.runTransformStep(a,n)}),(function t(n,e){const a=r(e);return o.getStateForTransformStep(a,n)}));export default function e(r,t,n){o.addTransform(r,t,n)}

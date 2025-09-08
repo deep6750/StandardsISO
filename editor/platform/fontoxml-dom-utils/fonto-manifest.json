@@ -1,0 +1,13 @@
+{
+	"dependencies": {
+		"fontoxml-configuration": "*",
+		"fontoxml-dom-identification": "*",
+		"fontoxml-dom-namespaces": "*",
+		"fontoxml-utils": "*",
+		"fontoxml-vendors": "*"
+	},
+	"devDependencies": {
+		"fontoxml-vendors": "*"
+	},
+	"role": "internal"
+}

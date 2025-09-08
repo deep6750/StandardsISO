@@ -1,0 +1,1 @@
+import e from"fontoxml-configuration/src/configurationManager";import{Flex as o}from"fontoxml-design-system/src/components";import{jsx as n}from"react/jsx-runtime";const t=e.get("use-embedded-mode");const r=({children:e,productContext:r})=>n(o,{alignItems:"baseline",flex:t?"none":"1",spaceSize:"l",children:e});export default r;

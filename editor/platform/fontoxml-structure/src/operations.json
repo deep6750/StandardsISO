@@ -1,0 +1,1 @@
+{"open-quick-navigation":{"icon":"compass","label":"t__Quick navigation","description":"t__Open the quick navigation modal.","keyBinding":"ctrl+g","osxKeyBinding":"cmd+g","keyBindingIsGlobal":true,"steps":[{"type":"modal/QuickNavigationModal","data":{"isDialog":true}}]}}

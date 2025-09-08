@@ -1,0 +1,1 @@
+const t=(t,e)=>{const n=`^-?[0-9]*\\${t}?[0-9]*$`;return new RegExp(n,"gi").test(e)};export default t;

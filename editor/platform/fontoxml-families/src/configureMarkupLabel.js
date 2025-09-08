@@ -1,0 +1,1 @@
+import{ensureXQExpression as o}from"fontoxml-selectors/src/xq";export default function r(r,t,a,e){r.addDeclarations(o(t),e,{"markup-label":a})}

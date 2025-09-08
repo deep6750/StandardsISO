@@ -1,0 +1,1 @@
+function r(){return r=Object.assign?Object.assign.bind():function(r){for(var n=1;n<arguments.length;n++){var t=arguments[n];for(var o in t)({}).hasOwnProperty.call(t,o)&&(r[o]=t[o])}return r},r.apply(null,arguments)}import n from"fontoxml-fx/src/sidebarManager";export default function t(t){const o=r({},t,{route:"/editor"});n.editTab(o)}

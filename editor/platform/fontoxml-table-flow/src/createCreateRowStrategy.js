@@ -1,0 +1,1 @@
+import e from"fontoxml-blueprints/src/blueprintQuery";import n from"fontoxml-dom-namespaces/src/namespaceManager";function r(r,t){return function o(m,u,a){return n.createElementNS(e.getDocumentNode(a,m.node),r,t)}}export default r;

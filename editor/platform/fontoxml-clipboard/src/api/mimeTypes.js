@@ -1,0 +1,1 @@
+const t={PLAINTEXT:"text/plain",HTML:"text/html",RTF:"text/rtf",XML:"application/xml",JSON:"application/json"};export default t;

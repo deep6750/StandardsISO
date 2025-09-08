@@ -1,0 +1,1 @@
+import{canMutate as t,isValid as e}from"fontoxml-validation/src/validationUtils";import r from"../BlueprintedCommand";function o(r,o,n,i){const f=o.lookup(r.contextNodeId);if(!f){return false}const l=o.getParentNode(f);if(!l){return false}if(!t(o,l)){return false}o.removeChild(l,f);if(!e(o)){return false}return true}class n extends r{constructor(){super(o)}}export default n;

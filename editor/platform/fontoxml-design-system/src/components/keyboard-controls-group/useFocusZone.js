@@ -1,0 +1,1 @@
+import{useEffect as e,useRef as r}from"react";import t from"./focusAndKeyboardManager";export default function n(n,o=false){const u=r(null);e((()=>{const e=t.registerFocusZone(u.current,{element:u.current,type:n,shouldBeSkipped:o});return e}),[n,o]);return u}

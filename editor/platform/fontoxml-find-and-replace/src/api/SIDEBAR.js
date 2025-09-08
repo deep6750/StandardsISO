@@ -1,0 +1,1 @@
+export const TAB_ID="search";export const INNER_TAB_ID_ADVANCED_SEARCH="advanced";export const INNER_TAB_ID_REPLACE="replace";

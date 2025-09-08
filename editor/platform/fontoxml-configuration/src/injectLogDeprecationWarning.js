@@ -1,0 +1,1 @@
+let e=null;export const setLogDeprecationWarning=n=>{e=n};export const getLogDeprecationWarning=()=>e;

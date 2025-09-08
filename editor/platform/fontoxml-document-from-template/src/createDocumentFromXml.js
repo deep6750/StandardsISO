@@ -1,0 +1,1 @@
+import o from"fontoxml-documents/src/createDocumentControllerFromContent";import t from"fontoxml-documents/src/documentsManager";import n from"./api/createDocumentFromTemplateDocument";export default async function e(e,m){const r=await o(e);const c=t.addDocument(null,r);return n(c,m)}

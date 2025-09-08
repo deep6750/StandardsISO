@@ -1,0 +1,1 @@
+export default function t(t){t=t||"";let e=t.trim();if(!/(?::\/\/)|(?:mailto:)/i.exec(e)){e=`http://${e}`}return e}

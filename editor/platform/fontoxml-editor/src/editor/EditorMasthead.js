@@ -1,0 +1,1 @@
+import{useMemo as t}from"react";import r from"fontoxml-modular-ui/src/uiManager";import o from"./DefaultEditorMasthead";import{jsx as e}from"react/jsx-runtime";const a=()=>{const a=t((()=>r.getReactComponent("Masthead",true)||o),[]);return e(a,{})};export default a;

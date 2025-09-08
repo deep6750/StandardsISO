@@ -1,0 +1,1 @@
+import*as u from"slimdom";const r=/[\u0001-\u0008]|[\u000B-\u000C]|[\u000E-\u001F]|[\u007F-\u0084]|[\u0086-\u009F]/g;function e(u){return u.replace(r,"")}export default function o(r){const o=u.serializeToWellFormedString(r);return e(o)}

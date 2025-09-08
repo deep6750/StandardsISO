@@ -1,0 +1,1 @@
+import{useMemo as e}from"react";import t from"../label/Label";import{jsx as o}from"react/jsx-runtime";const r=({date:r,flex:i=1,size:l="s"})=>{const a=e((()=>typeof r==="string"?r:r.toLocaleString()),[r]);return o(t,{colorName:"text-muted-color",flex:i,size:l,tooltipContent:a,children:a})};r.displayName="TimelineEventDate";export default r;

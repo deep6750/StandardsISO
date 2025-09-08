@@ -1,0 +1,1 @@
+import t from"../../documentsManager";const e=["setDocumentIdToDocumentContainingContextNodeId",function e(n){const o=t.getDocumentIdByNodeId(n.contextNodeId);if(!o){return n}n.documentId=o;return n},undefined];export default e;

@@ -1,0 +1,1 @@
+import o from"fontoxml-operations/src/addAction";import n from"./iframeCommunicationManager";export default function a(){o("sendCloseSignalToIframe",(function o(a){n.sendClose(a.discardChanges||false)}))}

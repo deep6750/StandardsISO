@@ -1,0 +1,1 @@
+import t from"./editor/statusbarManager";export default function a(a){t.addContent(a)}

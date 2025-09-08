@@ -1,0 +1,25 @@
+{
+	"dependencies": {
+		"fontoxml-localization": "*",
+		"fontoxml-utils": "*",
+		"fontoxml-vendors": "*"
+	},
+	"devDependencies": {
+		"fontoxml-unit-test-utils": "*"
+	},
+	"importAliases": [
+		{
+			"alias": "fds/components",
+			"import": "fontoxml-design-system/src/components"
+		},
+		{
+			"alias": "fds/system",
+			"import": "fontoxml-design-system/src/system"
+		},
+		{
+			"alias": "fds/types",
+			"import": "fontoxml-design-system/src/types"
+		}
+	],
+	"role": "internal"
+}

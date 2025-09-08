@@ -1,0 +1,1 @@
+import{canContain as t}from"fontoxml-validation/src/validationUtils";export default function o(o,r,f){for(const i of r){if(!t(f,o,i)){return false}}return true}

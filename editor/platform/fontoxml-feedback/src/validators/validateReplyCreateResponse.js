@@ -1,0 +1,1 @@
+import o from"fontoxml-connectors-standard/src/validateResponseStatus";import t from"./validateReply";export default function r(r){o(r,[201,400,403,404,412]);if(!r.ok){return}t(r.body,"body")}

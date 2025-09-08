@@ -1,0 +1,1 @@
+import{Icon as o}from"fontoxml-design-system/src/components";import e from"./useHierarchyChangeIcons";import{jsx as r}from"react/jsx-runtime";const t=({node:t,fallback:n})=>{const c=e(t.hierarchyNodeId,"compact-outline");if(c.length===0){return n}const m=c[c.length-1];return r(o,{colorName:m.colorName,icon:m.icon})};export default t;

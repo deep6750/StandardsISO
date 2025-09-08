@@ -1,0 +1,1 @@
+function n(n,e,t){const i=[];for(let o=0;o<n;o++){const n=e.find(((n,e,i)=>t.findNextColumnSpecification(o,n,e,i)));if(n){i.push(n)}else{i.push(t.getDefaultColumnSpecification({columnIndex:o}))}}return i}export default n;

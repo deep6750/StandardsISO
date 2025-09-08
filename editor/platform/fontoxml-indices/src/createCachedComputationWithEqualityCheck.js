@@ -1,0 +1,1 @@
+import e from"./cache/createCachedComputationWithEqualityCheck";import t from"./indicesManager";export default function a(a,i,c){return e(t.getIndexSet(),"callback-index",a,"equality-index",i||((e,t)=>e===t),c)}

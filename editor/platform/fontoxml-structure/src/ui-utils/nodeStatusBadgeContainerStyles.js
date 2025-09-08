@@ -1,0 +1,1 @@
+import o from"fontoxml-styles/src/applyCss";const t=o([{flex:"none"},{width:"2.5rem"}]);export default t;

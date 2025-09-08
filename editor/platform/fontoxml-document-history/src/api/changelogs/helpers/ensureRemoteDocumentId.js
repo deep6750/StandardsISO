@@ -1,0 +1,1 @@
+import t from"./parseRemoteDocumentId";export default function e(e){const n=t(e);if(n===null){return e}return n.documentId}

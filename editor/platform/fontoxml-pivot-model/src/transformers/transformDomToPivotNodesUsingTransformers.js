@@ -1,0 +1,1 @@
+export default function t(t,o,n){for(let r=0,e=t.length;r<e;++r){const e=t[r];const f=e.transformDomToPivotNodes(o,n);if(f){return f}}return null}

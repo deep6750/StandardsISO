@@ -1,0 +1,1 @@
+import a from"./transactions/transactionManager";export default function t(t,n){a.setIndicesUpdateCallbacks(t,n)}

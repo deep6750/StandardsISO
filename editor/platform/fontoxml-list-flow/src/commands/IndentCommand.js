@@ -1,0 +1,1 @@
+import t from"fontoxml-base-flow/src/BlueprintedCommand";import r from"../primitives/indentList";import e from"./findListItems";function o(t,o,n,i,s){const m=e(o,i);if(m.length===0){return false}return r(m,o,n)}class n extends t{constructor(){super(o)}}export default n;

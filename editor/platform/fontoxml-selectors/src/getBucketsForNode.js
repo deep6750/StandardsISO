@@ -1,0 +1,1 @@
+import{getBucketsForNode as o}from"fontoxpath";export default o;

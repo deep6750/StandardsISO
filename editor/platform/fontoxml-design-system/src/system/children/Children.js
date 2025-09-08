@@ -1,0 +1,1 @@
+import{Children as r}from"react";class t{static toArray(t){return r.toArray(t||[])}static count(r){return t.toArray(r).length}static filter(r,a){return t.toArray(r).filter(a)}static forEach(r,a){t.toArray(r).forEach(a)}static map(r,a){return t.toArray(r).map(a)}}export default t;

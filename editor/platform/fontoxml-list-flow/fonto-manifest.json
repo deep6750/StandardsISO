@@ -1,0 +1,21 @@
+{
+	"dependencies": {
+		"fontoxml-base-flow": "*",
+		"fontoxml-blueprints": "*",
+		"fontoxml-clipboard": "*",
+		"fontoxml-core": "*",
+		"fontoxml-dom-identification": "*",
+		"fontoxml-dom-namespaces": "*",
+		"fontoxml-dom-utils": "*",
+		"fontoxml-families": "*",
+		"fontoxml-modular-schema-experience": "*",
+		"fontoxml-selectors": "*",
+		"fontoxml-stencils": "*",
+		"fontoxml-table-flow": "*"
+	},
+	"devDependencies": {
+		"fontoxml-indices": "*",
+		"fontoxml-vendors": "*"
+	},
+	"role": "internal"
+}

@@ -1,0 +1,1 @@
+export default function o(o,r,i){const n=o.headerRowCount;return i.origin.row<n&&r.origin.row>=n||i.origin.row>=n&&r.origin.row<n}

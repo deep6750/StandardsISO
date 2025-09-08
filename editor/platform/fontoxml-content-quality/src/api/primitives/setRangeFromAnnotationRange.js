@@ -1,0 +1,9 @@
+let e=e=>e,t;import n from"fontoxml-blueprints/src/blueprintQuery";import r from"fontoxml-blueprints/src/readOnlyBlueprint";import i from"fontoxml-dom-identification/src/getNodeId";import o from"fontoxml-dom-utils/src/domInfo";import s from"fontoxml-selectors/src/evaluateXPathToNumber";import f from"fontoxml-selectors/src/xq";function l(n,i){return s(f(t||(t=e`
+			let $normalizedOffset := if (child::node()[${0}][self::text()])
+			   then $offset + 1 else ${0}
+			 return child::node()[
+			    self::text() and
+			    position() <= $normalizedOffset and
+			    preceding-sibling::node()[1][self::text()]
+			] => count()
+		`),i,i),n,r,{offset:i})}function d(e,t){t=t.slice(0);t.shift();while(t.length){let n=t.shift();if(!o.isElement(e)&&!o.isDocument(e)){return null}let r=e.childNodes[n];if(!r){return null}n+=l(e,n);r=e.childNodes[n];e=r}if(!o.isTextNode(e)&&!o.isElement(e)){return null}return e}export default function u(e,t,s){if(!t.startContainerPointer||!t.endContainerPointer||!t.hasOwnProperty("startOffset")||!t.hasOwnProperty("endOffset")){return false}if(!t.startContainerPointer.length&&!t.startContainerPointer.length){if(t.startOffset!==0||t.endOffset!==1){return false}if(e.parentNode){s.selectNode(e)}else{s.selectNodeContents(e)}if(o.isElement(e)){return i(e)}return true}let f=d(e,t.startContainerPointer);let u=d(e,t.endContainerPointer);if(!f||!u){return false}let a=t.startOffset;let m=t.endOffset;if(t.startOffset>n.getNodeLength(r,f)){if(!o.isTextNode(f.nextSibling)||!o.isTextNode(f)){return false}a-=f.length;f=f.nextSibling}if(t.endOffset>n.getNodeLength(r,u)){if(!o.isTextNode(u.nextSibling)||!o.isTextNode(u)){return false}m-=u.length;u=u.nextSibling}if(o.isElement(f)){a+=l(f,a)}if(o.isElement(u)){m+=l(u,m)}s.setStart(f,a);s.setEnd(u,m);if(f===u&&o.isElement(f.childNodes[a])&&m-a===1){return i(f.childNodes[a])}return true}

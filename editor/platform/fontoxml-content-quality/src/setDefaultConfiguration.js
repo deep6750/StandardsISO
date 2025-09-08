@@ -1,0 +1,1 @@
+import t from"fontoxml-configuration/src/configurationManager";export default function n(){t.setDefault("content-quality-configuration",{});t.setDefault("enable-content-quality",true)}

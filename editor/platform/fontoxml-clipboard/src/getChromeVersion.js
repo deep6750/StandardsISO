@@ -1,0 +1,1 @@
+export default function e(){const e=/Chrom(e|ium)\/([0-9]+)\./.exec(navigator.userAgent);return e?parseInt(e[2],10):null}

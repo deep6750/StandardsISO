@@ -1,0 +1,1 @@
+import r from"../Template";class s extends r{constructor(r,s){super();this._skipOuterBoundaries=void 0;this._skipTraversal=void 0;this._skipOuterBoundaries=!!r;this._skipTraversal=!!s}render(r){if(!this._skipOuterBoundaries){r.markFragment()}if(!this._skipTraversal){r.traverse()}}}export default s;

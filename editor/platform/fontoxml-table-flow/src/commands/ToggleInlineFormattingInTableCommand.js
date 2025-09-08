@@ -1,0 +1,1 @@
+import e from"fontoxml-base-flow/src/BlueprintedCommand";import t from"../primitives/toggleInlineFormattingInTable";function r(e,r,n,o,i){if(e["overrideRange"]){return false}const{active:a,enabled:l}=t(e.inlineFormattingStructure,e.model,r,n);i.active=a;return l}export default class n extends e{constructor(){super(r)}}

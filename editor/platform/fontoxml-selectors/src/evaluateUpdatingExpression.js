@@ -1,0 +1,1 @@
+import{evaluateUpdatingExpression as t}from"fontoxpath";import e from"./createOptions";export default function r(r,a,o,n,i){if(!o){throw new TypeError("evaluateXPath should be called with a domFacade to prevent issues in blueprint context.")}i=e(a,o,i);let p;try{p=t(r,a,o,n,i)}catch(t){throw new Error(`Error when evaluating Update Facility script "${r}"\n${t.message}`)}return p}

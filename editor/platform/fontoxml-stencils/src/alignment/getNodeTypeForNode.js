@@ -1,0 +1,1 @@
+import t from"fontoxml-dom-utils/src/domInfo";export default function e(e){if(t.isElement(e)){return"element"}if(t.isProcessingInstruction(e)){return"processingInstruction"}if(t.isTextNode(e)){return"text"}return undefined}

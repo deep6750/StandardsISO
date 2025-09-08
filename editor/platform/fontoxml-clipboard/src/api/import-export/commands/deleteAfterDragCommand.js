@@ -1,0 +1,1 @@
+import e from"fontoxml-base-flow/src/BlueprintedCommand";import r from"../../moveOrCopySelection";class o extends e{constructor(){super(((e,o,t,n,a)=>{r(o,n,t,e.dragSourceRange,false);return true}))}getTransactionInfo(e,r){return{alwaysScrollCursorIntoView:true,isTrackTextChangesCompatible:true}}}const t=new o;export default t;

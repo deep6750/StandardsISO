@@ -1,0 +1,1 @@
+import{isHttpStatusCodeOk as t}from"../../utils/helpers";export default function n(n){const o=[];const e=[];n.forEach((n=>{if(t(n.status)&&n.valid!==false){o.push(n.annotation);return}e.push({id:n.annotation.id,documentId:n.annotation.documentId,error:n.status})}));return{succeededAnnotations:o,erroredAnnotations:e}}

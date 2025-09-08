@@ -1,0 +1,1 @@
+import{createXQ as o}from"fontoxml-selectors/src/xq";const t=o({namespaceDeclarations:{dh:"http://www.fontoxml.com/ns/fontoxml-delta"}});export default t;

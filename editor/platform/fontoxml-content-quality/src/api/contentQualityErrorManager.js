@@ -1,0 +1,1 @@
+import r from"fontoxml-utils/src/Notifier";class t{constructor(){this._lastError=null;this.errorNotifier=new r;this.toggleOnErrorNotifier=new r}getLastError(){return this._lastError}scheduleErrorUpdate(r,t){this._lastError=r||null;if(!t){console.error(r);this.toggleOnErrorNotifier.executeCallbacks()}this.errorNotifier.executeCallbacks()}}export default new t;

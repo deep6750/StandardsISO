@@ -1,0 +1,1 @@
+import e from"fontoxml-dom-namespaces/src/namespaceManager";export default function t(t){if(t==="fxd"){return"http://www.fontoxml.com/ns/fontoxml-delta"}return e.getNamespaceUri(null,t)}

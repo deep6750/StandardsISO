@@ -1,0 +1,1 @@
+import e from"./configureAsBaseObject";import n from"./inline-object/InlineObjectInFrameTemplate";export default function i(i,t,o,l){e(i,t,new n(l),{"is-closed":false,"inner-layout-type":"inline","layout-type":"inline"},o,l)}

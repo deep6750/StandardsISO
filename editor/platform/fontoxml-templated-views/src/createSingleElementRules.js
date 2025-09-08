@@ -1,0 +1,1 @@
+import e from"./getTemplateComponentName";import t from"./stylesheets/SingleElementTemplate";export default function n(n,m){return{[e("content")]:new t(n,m)}}

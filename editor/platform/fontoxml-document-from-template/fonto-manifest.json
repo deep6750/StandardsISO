@@ -1,0 +1,18 @@
+{
+	"dependencies": {
+		"fontoxml-blueprints": "*",
+		"fontoxml-configuration": "*",
+		"fontoxml-connector": "*",
+		"fontoxml-documents": "*",
+		"fontoxml-dom-identification": "*",
+		"fontoxml-dom-namespaces": "*",
+		"fontoxml-dom-utils": "*",
+		"fontoxml-operations": "*",
+		"fontoxml-remote-documents": "*",
+		"fontoxml-unique-ids": "*"
+	},
+	"devDependencies": {
+		"fontoxml-connectors-standard": "*"
+	},
+	"role": "internal"
+}

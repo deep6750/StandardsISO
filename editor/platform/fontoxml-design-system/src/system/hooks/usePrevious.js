@@ -1,0 +1,1 @@
+import{useEffect as r,useRef as t}from"react";export default function e(e){const n=t(undefined);r((()=>{n.current=e}),[e]);return n.current}

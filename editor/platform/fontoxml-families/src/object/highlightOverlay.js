@@ -1,0 +1,1 @@
+const e=["div",{class:"highlight-overlay",contenteditable:"false"}];export default e;

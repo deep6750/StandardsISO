@@ -1,0 +1,1 @@
+import o from"fontoxml-documents/src/documentsManager";import e from"./api/NormalizeNodesHook";export default function t(){o.useHook((function t(r){return new e(o.getDocumentController(r))}),500,{"cap/editable":true})}

@@ -1,0 +1,1 @@
+import{useContext as t,useEffect as e}from"react";import o from"../../components/app/FocusScopeStackContext";export default function r(r){const n=t(o);e((()=>{if(!n){return undefined}if(!r){return()=>{n.restoreFocusInActiveItem()}}return n.add(r)}),[r,n])}

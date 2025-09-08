@@ -1,0 +1,1 @@
+import e from"../flowMetadataHelper";export default function r(r,t,i,n){const u=t?r.current.nextSibling:r.current.previousSibling;if(u&&e.isDetached(u,n,i)){if(t){return r.skipNext()}return r.skipPrevious()}if(!u&&e.isDetached(r.current.container,n,i)){return false}if(t){return r.next()}return r.previous()}

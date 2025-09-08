@@ -1,0 +1,1 @@
+import{arePositionsEquivalent as o}from"fontoxml-base-flow/src/baseFlowUtils";import e from"fontoxml-blueprints/src/BlueprintPosition";export default function n(n,r,t,l){const f=e.fromReferenceNode(r,null,t);const s=e.fromRangeEnd(n,t);return n.collapsed&&o(f,s,t,l)}

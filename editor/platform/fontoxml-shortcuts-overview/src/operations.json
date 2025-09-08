@@ -1,0 +1,1 @@
+{"open-shortcuts-modal":{"description":"t__Show keyboard shortcuts","label":"t__Keyboard shortcuts","keyBinding":"ctrl+/","keyBindingIsGlobal":true,"osxKeyBinding":"cmd+/","icon":"keyboard","steps":[{"type":"modal/KeyboardShortcutsModal"}]}}

@@ -1,0 +1,1 @@
+import e from"fontoxml-modular-ui/src/uiManager";import r from"./isEditableNodeAndView";export default function o(o,t){if(!o){return false}const n=e.getReactComponent(o);if(n.hidePopoverInReadOnlyViews){return r(t)}return true}

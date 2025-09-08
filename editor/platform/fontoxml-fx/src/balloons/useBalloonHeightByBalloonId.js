@@ -1,0 +1,1 @@
+import{useCallback as t,useState as e}from"react";export default function n(){const[n,o]=e((()=>new Map));const r=t((({id:t,domNode:e})=>{o((n=>{const o=n.get(t);const r=e.getBoundingClientRect().height;if(o!==r){const e=new Map(n);e.set(t,r);return e}return n}))}),[]);return{balloonHeightByBalloonId:n,handleBalloonResize:r}}

@@ -1,0 +1,1 @@
+import r from"fontoxml-uuid-generator/src/generateUUID";export default function e(e){return`id-${r()}`}

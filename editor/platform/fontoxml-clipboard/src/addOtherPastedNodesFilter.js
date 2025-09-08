@@ -1,0 +1,1 @@
+import e from"./api/pastedNodesFilter";export default function t(t){e.otherFilterPastedNodes.push(t)}

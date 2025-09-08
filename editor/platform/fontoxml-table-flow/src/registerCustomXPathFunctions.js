@@ -1,0 +1,13 @@
+let e=e=>e,o;import t from"fontoxml-documents/src/documentsManager";import n from"fontoxml-dom-namespaces/src/namespaceManager";import l from"fontoxml-indices/src/createCachedComputationWithEqualityCheck";import a from"fontoxml-selectors/src/evaluateXPathToBoolean";import r from"fontoxml-selectors/src/registerCustomXPathFunction";import i from"fontoxml-selectors/src/xq";import s from"fontoxml-utils/src/unwrap";import m from"./cellSelectionManager";import c from"./custom-xpath-functions/columnSpec";import f from"./custom-xpath-functions/getColumnIndex";import u from"./custom-xpath-functions/isTable";import d from"./custom-xpath-functions/isTableCell";import{getGridModel as p}from"./indexedTableGridModels";import b from"./tableDefinitionManager";import g from"./utils/getFurthestTableCellAt";const x=n.getNamespaceUri(null,"fonto");export default function h(){r(...u);r({namespaceURI:x,localName:"is-table-figure"},["node()"],"xs:boolean",(function(e,o){return b.getTableDefinitions().some((function(t){return t.isTableFigure(o,e.domFacade)}))}));r(...d);r({namespaceURI:x,localName:"is-table-part"},["node()"],"xs:boolean",(function(e,o){return b.getTableDefinitions().some((function(t){return t.isTablePart(o,e.domFacade)}))}));r({namespaceURI:x,localName:"is-table-row"},["node()"],"xs:boolean",(function(e,o){return b.getTableDefinitions().some((function(t){return t.isTableRow(o,e.domFacade)}))}));r({namespaceURI:x,localName:"is-last-table-cell"},["node()"],"xs:boolean",(function(t,n){return a(i(o||(o=e`if (not(fonto:is-table-cell(.)) or ./following-sibling::*[fonto:is-table-cell(.)]) then
+					false()
+				else
+					let $row := ./parent::*[fonto:is-table-row(.)],
+					$following-siblings := $row/following-sibling::*[fonto:is-table-row(.) and child::*[fonto:is-table-cell(.)]][1] return
+					if ($following-siblings) then
+						false()
+					else
+						let $container := $row/parent::* return
+						if (not(fonto:is-table($container)) and boolean($container/following-sibling::*[fonto:is-table-part(.)])) then
+							false()
+						else
+							true()`)),n,t.domFacade)}));r(...f);const n=l(((e,o)=>{const t=p(o,e);return!!t&&"error"in t}));r({namespaceURI:x,localName:"is-broken-table"},["node()"],"xs:boolean",(function(e,o){return n(e.domFacade,s(o))}));r(...c);r({namespaceURI:x,localName:"selected-table-cells"},[],"element()*",(e=>m.getSelectedCellNodeIds().map((e=>t.getNodeById(e)))));r({namespaceURI:x,localName:"furthest-table-cell-at"},["element()*","xs:string"],"element()?",((e,o,t)=>{const n=p(o[0],e.domFacade);if(!n||"error"in n){return null}return g(n,o,t,e.domFacade)}))}

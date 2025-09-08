@@ -1,0 +1,1 @@
+export const RESULT_TYPE="fontoxml-find-and-replace-result";export const REPLACEMENT_TYPE="fontoxml-find-and-replace-replacement";

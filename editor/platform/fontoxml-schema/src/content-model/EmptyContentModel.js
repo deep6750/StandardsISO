@@ -1,0 +1,1 @@
+import t,{ContentModelType as e}from"./ContentModel";export default class r extends t{constructor(t,r){super(t,e.EMPTY,r)}accepts(t){return false}toString(){return`$empty$`}}

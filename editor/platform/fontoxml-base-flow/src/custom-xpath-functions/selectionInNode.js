@@ -1,0 +1,1 @@
+const o=[{namespaceURI:"http://www.fontoxml.com/functions",localName:"selection-in-node"},["node()"],"xs:boolean",null];export default o;

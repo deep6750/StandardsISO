@@ -1,0 +1,1 @@
+import{css as r}from"glamor";import o from"./marginValueByMarginSize";const m=m=>r({marginTop:o.get(m)});export default m;

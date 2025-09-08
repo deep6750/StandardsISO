@@ -1,0 +1,1 @@
+import n from"fontoxml-documents/src/documentsManager";function t(t,e=null){const o=e||n.getDocumentIdByRemoteDocumentId(t);if(!o){return null}const r=n.getDocumentFile(o);if(!r){return null}return typeof r.revisionId==="string"?r.revisionId:null}export default t;

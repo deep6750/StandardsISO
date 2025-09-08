@@ -1,0 +1,1 @@
+import{Flex as o,Statusbar as t}from"fontoxml-design-system/src/components";import r from"fontoxml-notifications/src/NotificationCenter";import n from"fontoxml-editor/src/editor/VersionInfo";import{jsx as e,jsxs as i}from"react/jsx-runtime";const s=()=>i(t,{children:[e(o,{flex:"1",justifyContent:"flex-end",children:e(r,{})}),e(n,{})]});export default s;

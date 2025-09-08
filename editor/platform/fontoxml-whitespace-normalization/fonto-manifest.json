@@ -1,0 +1,19 @@
+{
+	"dependencies": {
+		"fontoxml-base-flow": "*",
+		"fontoxml-browser-selection": "*",
+		"fontoxml-core": "*",
+		"fontoxml-dom-utils": "*",
+		"fontoxml-modular-schema-experience": "*",
+		"fontoxml-schema": "*",
+		"fontoxml-templated-views": "*",
+		"fontoxml-utils": "*",
+		"fontoxml-validation": "*"
+	},
+	"devDependencies": {
+		"fontoxml-indices": "*",
+		"fontoxml-schema-experience": "*",
+		"fontoxml-vendors": "*"
+	},
+	"role": "internal"
+}

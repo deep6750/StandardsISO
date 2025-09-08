@@ -1,0 +1,1 @@
+import e from"fontoxml-views/src/View";import r from"./textInputManager";export default class o extends e{constructor(e){super();this._removeFromManager=void 0;this._removeFromManager=r.addOverlayView(e)}destroy(){this._removeFromManager()}}

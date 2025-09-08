@@ -1,0 +1,1 @@
+export class ConnectorsManager{constructor(){this._cmsClient=void 0;this._connectors=void 0;this._cmsClient=null;this._connectors=new Map}setCmsClient(t){this._cmsClient=t}getCmsClient(){return this._cmsClient}setConnector(t,n){this._connectors.set(t,n)}getConnector(t){return this._connectors.get(t)}}const t=new ConnectorsManager;export default t;

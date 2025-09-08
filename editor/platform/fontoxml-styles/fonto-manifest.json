@@ -1,0 +1,6 @@
+{
+	"dependencies": {
+		"fontoxml-vendors": "*"
+	},
+	"role": "internal"
+}

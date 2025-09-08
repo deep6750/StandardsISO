@@ -1,0 +1,1 @@
+import t from"fontoxml-blueprints/src/BlueprintSelection";import e from"fontoxml-documents/src/documentsManager";export default function n(n,o){const r=e.getNodeById(n.startContainerNodeId);const s=e.getNodeById(n.endContainerNodeId);const d=new t(o);if(r&&s){d.setStart(r,n.startOffset);d.setEnd(s,n.endOffset);d.isBackwards=!!n.selectionIsBackwards}return d}

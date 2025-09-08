@@ -1,0 +1,1 @@
+let t=0;export default function e(){return t++}

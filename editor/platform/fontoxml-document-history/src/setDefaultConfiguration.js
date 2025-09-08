@@ -1,0 +1,1 @@
+import o from"fontoxml-configuration/src/configurationManager";export default function t(){o.setDefault("document-history-configuration",{});o.setDefault("document-history-scope",null);o.setDefault("are-document-history-annotation-operations-available",false);o.setDefault("document-history-show-logo",false);o.setDefault("document-history-force-click-to-load",false)}

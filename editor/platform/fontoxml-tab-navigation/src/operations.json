@@ -1,0 +1,1 @@
+{"navigate-to-next-item-in-tab-context":{"keyBinding":"tab","keyBindingDisabled":true,"steps":{"type":"command/navigate-in-tab-context","data":{"isForwards":true}}},"navigate-to-previous-item-in-tab-context":{"keyBinding":"shift+tab","keyBindingDisabled":true,"steps":{"type":"command/navigate-in-tab-context","data":{"isForwards":false}}}}

@@ -1,0 +1,1 @@
+import t from"./operations-widgets/getElementMenuButtonJsonML";import e from"./shared/isEditableView";const n=function n(o){if(!e(o)){return null}return t(o.nodeId)};export default function o(){return n}

@@ -1,0 +1,9 @@
+{
+	"dependencies": {
+		"fontoxml-design-system": "*",
+		"fontoxml-localization": "*",
+		"fontoxml-modular-ui": "*",
+		"fontoxml-vendors": "*"
+	},
+	"role": "add-on"
+}

@@ -1,0 +1,1 @@
+import{css as r}from"glamor";import o from"../border/borderRadius";import m from"../flex/flex";import e from"./formFieldBase";const f=(f="row",t,i,l,d)=>r(m(f),!i&&e(t,d),{flex:l?"1 0 0":"1"},o("s"));export default f;

@@ -1,0 +1,1 @@
+import e from"./useXPath";const r=({children:r,context:t,currentHierarchyNodeId:n,expression:o,returnType:i,variables:d})=>{if(i===undefined){throw new Error("The returnType prop is required")}const u=e(o,t,{currentHierarchyNodeId:n,expectedResultType:i,variables:d});return r(u)};export default r;

@@ -1,0 +1,1 @@
+class s{constructor(s,t){this.name=void 0;this.parentClass=void 0;this.name=s;this.parentClass=t||null}}export default s;

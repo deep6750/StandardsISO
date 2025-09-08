@@ -1,0 +1,15 @@
+{
+	"dependencies": {
+		"fontoxml-blueprints": "*",
+		"fontoxml-clipboard": "*",
+		"fontoxml-configuration": "*",
+		"fontoxml-core": "*",
+		"fontoxml-documents": "*",
+		"fontoxml-dom-identification": "*",
+		"fontoxml-dom-namespaces": "*",
+		"fontoxml-schema": "*",
+		"fontoxml-selectors": "*",
+		"fontoxml-uuid-generator": "*"
+	},
+	"role": "internal"
+}

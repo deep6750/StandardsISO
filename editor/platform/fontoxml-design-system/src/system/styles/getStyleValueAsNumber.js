@@ -1,0 +1,1 @@
+const t=(t,e,n)=>{const r=t.getPropertyValue(e);const o=n?r.length-n.length:r;return parseFloat(r.substring(0,o))};export default t;

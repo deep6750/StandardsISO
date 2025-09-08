@@ -1,0 +1,18 @@
+let e=e=>e,o,t,n,l,r,i,c,a,s,d,f,$,h,u;import m from"fontoxml-selectors/src/makeOrExpression";import p,{ensureXQExpression as g}from"fontoxml-selectors/src/xq";import w from"fontoxml-table-flow/src/createCreateCellNodeStrategy";import b from"fontoxml-table-flow/src/createCreateRowStrategy";import{createGetValueAsStringStrategy as C}from"fontoxml-table-flow/src/getSpecificationValueStrategies";import{createColumnSpanAsAttributeStrategy as Q,createRowSpanAsAttributeStrategy as y,createStringValueAsAttributeStrategy as S}from"fontoxml-table-flow/src/setAttributeStrategies";import N from"fontoxml-table-flow/src/TableDefinition";const P="http://www.w3.org/1999/xhtml";const x={table:g(`self::Q{${P}}table`),headerContainer:g(`self::Q{${P}}thead`),bodyContainer:g(`self::Q{${P}}tbody`),footerContainer:g(`self::Q{${P}}tfoot`),row:g(`self::Q{${P}}tr`),cell:g(`self::Q{${P}}td`),headerCell:g(`self::Q{${P}}th`),columnSpecificationGroup:g(`self::Q{${P}}colgroup`),columnSpecification:g(`self::Q{${P}}col`),caption:g(`self::Q{${P}}caption[parent::Q{${P}}table]`)};const X=x.headerContainer;const R=x.bodyContainer;const A=x.footerContainer;const v=x.row;const F=x.cell;const z=x.headerCell;const B=x.columnSpecification;const D=x.columnSpecificationGroup;const G=m([B,D,v,X,R,A]);const H={tablePartSelectors:x,findHeaderRowNodesXPathQuery:p(o||(o=e`
+		if (child::*[${0}])
+			then child::*[${0}]/child::*[${0}]
+			else (child::*[${0}[child::*[${0}]]])[1]/preceding-sibling::*[${0}[child::*[${0}] => count() = child::*[${0} or ${0}] => count()]] | ()`),X,X,v,v,F,v,z,F,z),findBodyRowNodesXPathQuery:p(t||(t=e`
+		if (child::*[${0}])
+			then child::*[${0}]/child::*[${0}]
+			else child::*[${0}[not(child::*[${0}] => count() = child::*[${0} or ${0}] => count())]]`),R,R,v,v,z,F,z),findFooterRowNodesXPathQuery:p(n||(n=e`
+		if (child::*[${0}])
+			then child::*[${0}]/child::*[${0}]
+			else child::*[${0}[child::*[${0}] => count() = child::*[${0} or ${0}] => count()]][last()]/following-sibling::*[${0}]`),A,A,v,v,F,F,z,v),findHeaderContainerNodesXPathQuery:p(l||(l=e`child::*[${0}]`),X),findBodyContainerNodesXPathQuery:p(r||(r=e`child::*[${0}]`),R),findFooterContainerNodesXPathQuery:p(i||(i=e`child::*[${0}]`),A),findColumnSpecificationNodesXPathQuery:p(c||(c=e`child::*[${0}]`),B),findCellNodesXPathQuery:p(a||(a=e`child::*[${0} or ${0}]`),F,z),findNonTableNodesPrecedingRowsXPathQuery:p(s||(s=e`child::*[(${0}) => not() and following-sibling::*[${0}]]`),G,G),getNumberOfColumnsXPathQuery:p(d||(d=e`
+		(
+			let $cells := (descendant::*[${0}])[1]/child::*[${0} or ${0}] return
+				for $node in $cells return
+					let $colspan := $node/@colspan => number() return
+						if ($colspan)
+							then $colspan
+							else 1
+		) => sum()`),v,F,z),getRowSpanForCellNodeXPathQuery:p(f||(f=e`let $rowspan := ./@rowspan return if ($rowspan) then $rowspan => number() else 1`)),getColumnSpanForCellNodeXPathQuery:p($||($=e`let $colspan := ./@colspan return if ($colspan) then $colspan => number() else 1`)),getDefaultColumnSpecificationStrategy(e){return{columnName:`column-${e.columnIndex}`,columnNumber:e.columnIndex}},createCellNodeStrategy:w(P,"td"),createRowStrategy:b(P,"tr"),getCellSpecificationStrategies:[C("horizontalAlignment",p(h||(h=e`./@align`))),C("verticalAlignment",p(u||(u=e`./@valign`)))],setCellNodeAttributeStrategies:[y("rowspan"),Q("colspan"),S("align","horizontalAlignment",undefined,(e=>e)),S("valign","verticalAlignment",undefined,(e=>e))]};const I=new N(H);export default I;

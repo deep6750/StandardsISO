@@ -1,0 +1,1 @@
+import a from"./api/keyboardShortcutsManager";export default function o(o){a.add(o)}

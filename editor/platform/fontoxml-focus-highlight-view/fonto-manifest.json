@@ -1,0 +1,12 @@
+{
+	"dependencies": {
+		"fontoxml-dom-utils": "*",
+		"fontoxml-modular-ui": "*",
+		"fontoxml-selection": "*",
+		"fontoxml-styles": "*",
+		"fontoxml-templated-views": "*",
+		"fontoxml-utils": "*",
+		"fontoxml-views": "*"
+	},
+	"role": "internal"
+}

@@ -1,0 +1,1 @@
+export default function e(e,a){const t=a?` for ${a}`:"";if(e.isLockAcquired&&!e.isLockAvailable){throw new Error(`The CMS returned an invalid lock state${t}: the lock should not be acquired and unavailable at the same time.`)}}

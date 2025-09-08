@@ -1,0 +1,1 @@
+import{setLogDeprecationWarning as o}from"fontoxml-configuration/src/injectLogDeprecationWarning";import r from"./logDeprecationWarning";export default()=>o(r);

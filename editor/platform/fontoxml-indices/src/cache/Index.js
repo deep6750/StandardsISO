@@ -1,0 +1,1 @@
+export default class e{doSanityCheck(e,t,l,a){}getEqualityCheck(e){return null}}

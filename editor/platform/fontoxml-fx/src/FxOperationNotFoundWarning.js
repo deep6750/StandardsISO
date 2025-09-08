@@ -1,0 +1,1 @@
+import{CompactStateMessage as o}from"fontoxml-design-system/src/components";import t from"fontoxml-localization/src/t";import{jsx as n}from"react/jsx-runtime";const a=({operationName:a})=>n(o,{connotation:"warning",visual:"exclamation-triangle",message:t("Operation {OPERATION_NAME} not found",{OPERATION_NAME:a})});export default a;

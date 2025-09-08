@@ -1,0 +1,1 @@
+export default function n(n){return n.reduce((function(n,r){if(!r||!n){return null}return n.concat(r)}),[])}

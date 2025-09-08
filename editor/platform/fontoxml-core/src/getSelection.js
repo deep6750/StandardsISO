@@ -1,0 +1,1 @@
+import e from"./dom/dom";export default function n(){if(e.selectionRange===null){return null}return{selectionRange:e.selectionRange,selectionIsBackwards:e.selectionIsBackwards}}

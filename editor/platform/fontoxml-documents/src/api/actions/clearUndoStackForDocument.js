@@ -1,0 +1,1 @@
+import o from"fontoxml-core/src/executeTransaction";import e from"fontoxml-schema-experience/src/format";const r=["clearUndoStackForDocument",function r(){o(e,(function(){}),{clearHistory:true})},undefined];export default r;

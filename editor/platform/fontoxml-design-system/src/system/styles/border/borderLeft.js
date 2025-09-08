@@ -1,0 +1,1 @@
+import{css as o}from"glamor";const r=(r,e="1px",t="solid")=>o({borderLeftColor:r,borderLeftWidth:e,borderLeftStyle:t});export default r;

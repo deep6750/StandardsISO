@@ -1,0 +1,1 @@
+import e from"fontoxml-blueprints/src/blueprintQuery";import t from"fontoxml-blueprints/src/readOnlyBlueprint";import o from"fontoxml-dom-utils/src/serializeNodeToXml";import r from"../stripMathMLNamespace";export default function n(n){let l;if(n.nodeName.indexOf(":")!==-1){const o=e.getDocumentNode(t,n);l=r(n,o.implementation.createDocument(null,"",null))}else{l=n}return o(l)}

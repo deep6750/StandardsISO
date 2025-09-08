@@ -1,0 +1,1 @@
+import e from"fontoxml-dom-utils/src/domInfo";export default function n(n,t,o){if(!n.simpleTypes){return null}return function n(r,l){if(!e.isElement(r)){throw new Error("Cannot get simple type model for nodes other than elements")}const f=t(r,l);if(!f){return null}return o[f.simpleTypeRef]||null}}

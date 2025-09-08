@@ -1,0 +1,1 @@
+import o from"./addGlobalHook";import r from"./transactions/SimpleHook";export default function t(t,n){return o(new r(t),n)}

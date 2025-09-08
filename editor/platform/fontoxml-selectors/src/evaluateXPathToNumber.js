@@ -1,0 +1,1 @@
+import t from"./evaluateXPath";import r from"./ReturnTypes";function e(e,o,u,a,f){return t(e,o,u,a,r.NUMBER,f)}export default e;

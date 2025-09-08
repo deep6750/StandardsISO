@@ -1,0 +1,1 @@
+import e from"fontoxml-base-flow/src/contentBoundaryType";import n from"./configureAsBaseObject";import o from"./inline-object/InlineImageInFrameTemplate";export default function t(t,r,i,l){n(t,r,new o(l.referenceQuery),{"is-closed":false,"content-boundary-type":e.SKIPPABLE,"inner-layout-type":"inline","layout-type":"inline"},i,l)}

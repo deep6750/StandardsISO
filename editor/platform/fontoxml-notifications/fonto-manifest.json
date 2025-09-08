@@ -1,0 +1,11 @@
+{
+	"dependencies": {
+		"fontoxml-design-system": "*",
+		"fontoxml-fx": "*",
+		"fontoxml-localization": "*",
+		"fontoxml-utils": "*",
+		"fontoxml-uuid-generator": "*",
+		"fontoxml-vendors": "*"
+	},
+	"role": "internal"
+}

@@ -1,0 +1,1 @@
+import t from"./font-stacks/fontStackManager";export default function n(n,a,o){t.registerFontStackInternal(n,a,o)}

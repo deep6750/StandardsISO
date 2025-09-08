@@ -1,0 +1,1 @@
+import e from"fontoxml-selection/src/selectionManager";import t from"fontoxml-selectors/src/useExternalDataInXPath";export default function o(o){const n=t(o.domFacade,(t=>e.selectionChangeNotifier.addCallback((()=>{if(e.getSelectedElement()===n){return}t()}))),(()=>e.getSelectedElement()));return n}

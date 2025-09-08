@@ -1,0 +1,1 @@
+import{css as o}from"glamor";import r from"./paddingLeft";import t from"./paddingRight";const m=m=>o(r(m),t(m));export default m;

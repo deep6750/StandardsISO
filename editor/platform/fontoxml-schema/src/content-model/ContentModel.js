@@ -1,0 +1,1 @@
+export let ContentModelType=function(e){e[e["EMPTY"]=0]="EMPTY";e[e["NODE"]=1]="NODE";e[e["SEQUENCE"]=2]="SEQUENCE";e[e["CHOICE"]=3]="CHOICE";e[e["REPEAT"]=4]="REPEAT";return e}({});export default class e{constructor(e,t,E){this.id=void 0;this.type=void 0;this.id=e;this.type=t;if(E){this.isFreeNode=E}}accepts(e){throw new Error("Not implemented")}isFreeNode(e){return false}}

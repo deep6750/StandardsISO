@@ -1,0 +1,1 @@
+import{getBucketForSelector as t}from"fontoxpath";function r(r){if(typeof r!=="string"){return t(r.query)}return t(r)}export default r;

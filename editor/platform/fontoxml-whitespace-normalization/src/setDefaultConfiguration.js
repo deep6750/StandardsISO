@@ -1,0 +1,1 @@
+import e from"fontoxml-configuration/src/configurationManager";export default function t(){e.setDefault("enable-experiment/normalize-whitespace",true);e.setDefault("additional-whitespace-code-points",[])}

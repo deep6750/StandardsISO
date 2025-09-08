@@ -1,0 +1,1 @@
+import t from"../../utils/isIgnoredPosition";export default function e(e,o,r,i,n,f){if(t(e,r,n)){return}f.setStart(e.container,e.offset);f.collapse(true);i(true)}

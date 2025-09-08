@@ -1,0 +1,1 @@
+import{Block as t,Label as e}from"fontoxml-design-system/src/components";import{jsx as o}from"react/jsx-runtime";const r=({children:r})=>o(t,{children:o(e,{colorName:"text-muted-color",letterSpacing:"1px",size:"s",textTransform:"uppercase",tooltipContent:r,children:r})});export default r;

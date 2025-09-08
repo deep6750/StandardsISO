@@ -1,0 +1,1 @@
+export default function t(t,e){return function n(f){for(let n=0,o=f.length;n<o;++n){const o=f[n];if(o.hasLabels()){continue}if(t.test(o.text)){o.addLabel(e)}}return f}}

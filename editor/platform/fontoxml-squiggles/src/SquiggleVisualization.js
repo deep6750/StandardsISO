@@ -1,0 +1,1 @@
+var E=function(E){E["DEFAULT"]="DEFAULT";E["ELEMENT"]="ELEMENT";E["TEXT"]="TEXT";return E}(E||{});export default E;

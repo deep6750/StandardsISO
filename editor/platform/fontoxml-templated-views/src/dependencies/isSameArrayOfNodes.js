@@ -1,0 +1,1 @@
+export default function e(e,n){if(e.length!==n.length){return false}return e.every((function(e,t){return e===n[t]}))}

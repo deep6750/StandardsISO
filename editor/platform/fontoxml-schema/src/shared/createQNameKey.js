@@ -1,0 +1,1 @@
+export default function n(n,t){return`Q{${n||"null"}}${t}`}

@@ -1,0 +1,6 @@
+let o=o=>o,t,e,r;import l from"fontoxml-selectors/src/evaluateXPathToBoolean";import n from"fontoxml-selectors/src/evaluateXPathToFirstNode";import s from"fontoxml-selectors/src/xq";import{assertIsGridModel as i,getGridModelForTableDefiningNode as a}from"fontoxml-table-flow/src/indexedTableGridModels";import f from"fontoxml-table-flow/src/tableDefinitionManager";import m from"fontoxml-table-flow/src/utils/getNodeIdsInTable";import c from"./exportTable";import{importIntoTable as b}from"./importTable";export default function d(d,p,u,x,g){const T=n(s(t||(t=o`
+		let $table := self::*[fonto:is-table(.)] return
+			if($table)
+				then $table
+				else child::*[fonto:is-table(.) and not(following-sibling::* | preceding-sibling::*)]
+		`)),d,p);if(!T){return false}if(!l(s(e||(e=o`ancestor-or-self::*[fonto:is-table(.)][1]`)),x.startContainer,p)||!l(s(r||(r=o`ancestor-or-self::*[fonto:is-table(.)][1]`)),x.endContainer,p)){return false}const h=f.getTableDefinitionForNode(T,p);const w=a(p,T,h);i(w);const N=m(w);const $=c(N,p,u);if(!$){return false}const v=JSON.parse($);return b(v,p,u,x,g)}

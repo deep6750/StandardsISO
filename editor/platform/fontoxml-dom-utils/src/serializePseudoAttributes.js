@@ -1,0 +1,1 @@
+function e(e){return e.replace(/\\/g,"\\\\").replace(/\?>/g,"?\\>").replace(/"/g,'\\"')}export default function t(t){let r="";const c=Object.keys(t).sort();for(let n=c.shift();n;n=c.shift()){r+=`${n}="${e(`${t[n]}`)}" `}return r.trim()}

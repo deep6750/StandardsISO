@@ -1,0 +1,1 @@
+import t from"fontoxml-operations/src/addAction";import o from"./api/updateInitialDocumentsList";export default function i(){t("updateInitialDocumentsList",o)}

@@ -1,0 +1,1 @@
+const n=["success","info","warning","error"];function r(r){if(r===null){return null}const t=Object.keys(r).reduce(((t,e)=>{const u=r[e];if(!u){return t}const o=n.indexOf(u.connotation);if(o>t){return o}return t}),-1);return n[t]||null}export default r;

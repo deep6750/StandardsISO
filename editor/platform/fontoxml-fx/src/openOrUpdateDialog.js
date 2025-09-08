@@ -1,0 +1,1 @@
+import o from"./modals/modalManager";export default async function a(a,e){const l=o.getRegisteredModals();const t=l.find((o=>o.Component===a));const d=()=>{o.closeModal(a)};const s=()=>{o.closeModal(a)};if(!t){o.registerModal(a,{data:e,cancelModal:d,submitModal:s})}else{o.updateModal(a,{data:e,cancelModal:d,submitModal:s})}return Promise.resolve(e)}

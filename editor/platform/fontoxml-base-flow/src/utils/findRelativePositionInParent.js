@@ -1,0 +1,1 @@
+export default function n(n,e){const t=n.clone();while(t.container!==e){if(!t.setAfter(t.container)){return null}}if(t.container!==e){return null}return t}

@@ -1,0 +1,1 @@
+import a from"./transactions/transactionManager";export default function o(o,t){return a.addGlobalHook(o,t)}

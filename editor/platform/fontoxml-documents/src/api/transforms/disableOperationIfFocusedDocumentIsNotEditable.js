@@ -1,0 +1,1 @@
+import e from"fontoxml-selection/src/selectionManager";import t from"../../documentCapabilitiesManager";const o=["disableOperationIfFocusedDocumentIsNotEditable",function o(a){const i=e.focusedDocumentId;if(i){a.operationState={active:false,enabled:t.hasCapability(i,"editable")}}return a},undefined];export default o;

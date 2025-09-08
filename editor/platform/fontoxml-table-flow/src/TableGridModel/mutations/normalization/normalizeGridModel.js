@@ -1,0 +1,1 @@
+import o from"./normalizeColumns";import r from"./normalizeRows";function m(m){r(m);o(m);m.isNormalized=true}export default m;

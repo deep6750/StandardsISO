@@ -1,0 +1,1 @@
+import e from"./logDeprecationWarning";export default function t(t,r,n,o,c){const i=()=>{e(r,o,c,`use ${n} instead`)};const a={};Object.keys(t).forEach((e=>{Object.defineProperty(a,e,{get(){i();return t[e]}})}));return a}

@@ -1,0 +1,1 @@
+import o from"fontoxml-connector/src/CmsClient";const t=new o;export default t;

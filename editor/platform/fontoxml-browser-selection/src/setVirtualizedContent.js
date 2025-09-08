@@ -1,0 +1,1 @@
+import e from"./api/browserSelectionManager";export default function t(t){e.setVirtualizedContent(t)}

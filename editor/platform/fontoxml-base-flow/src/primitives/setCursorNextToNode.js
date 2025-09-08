@@ -1,0 +1,1 @@
+import e from"./ensureValidSelection";export default function t(t,r,o,f,l){if(o){f.setStartAfter(l)}else{f.setStartBefore(l)}f.collapse(true);return e(t,r,o,f)}

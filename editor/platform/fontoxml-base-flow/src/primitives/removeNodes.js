@@ -1,0 +1,1 @@
+import{isValid as e}from"fontoxml-validation/src/validationUtils";export default function r(r,t,o,i){t.beginOverlay();for(const e of r){const r=t.getParentNode(e);if(!r){continue}t.removeChild(r,e)}if(!e(t)){t.discardOverlay();return false}t.applyOverlay();return true}

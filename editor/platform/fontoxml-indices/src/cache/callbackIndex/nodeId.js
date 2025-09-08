@@ -1,0 +1,1 @@
+const e=new WeakMap;let t=0;export function getNodeId(n){let r=e.get(n);if(r!==undefined){return r}r=t++;e.set(n,r);return r}export function hasNodeId(t){return e.has(t)}

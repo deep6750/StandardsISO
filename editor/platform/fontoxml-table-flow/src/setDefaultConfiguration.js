@@ -1,0 +1,1 @@
+import o from"fontoxml-configuration/src/configurationManager";export default function t(){o.setDefault("initial-table-overflow-mode","regular")}

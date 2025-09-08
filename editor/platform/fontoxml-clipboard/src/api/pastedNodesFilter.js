@@ -1,0 +1,1 @@
+const e={filterPastedNodes:null,otherFilterPastedNodes:[]};export default e;

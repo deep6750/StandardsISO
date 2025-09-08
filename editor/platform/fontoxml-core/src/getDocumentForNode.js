@@ -1,0 +1,1 @@
+import o from"./dom/dom";export default function e(e,r,t){if(t&&!o.hasNode(e,r)){return null}return o.getDocumentForNode(e,r)}

@@ -1,0 +1,1 @@
+import t from"./validationManager";export default function a(){t.start()}

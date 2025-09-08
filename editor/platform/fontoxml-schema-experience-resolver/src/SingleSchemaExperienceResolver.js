@@ -1,0 +1,1 @@
+import e from"./api/lazyLoadSchema";class c{constructor(e){this._schemaExperience=void 0;this._schemaExperience=e}async resolve(c){this._schemaExperience=e(this._schemaExperience);return this._schemaExperience}}export default c;

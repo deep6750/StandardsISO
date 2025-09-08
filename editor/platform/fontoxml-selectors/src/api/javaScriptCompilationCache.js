@@ -1,0 +1,1 @@
+const e=new Map;export function getFromCache(t,n){const r=e.get(t);if(!r){return null}const c=r.get(n);if(!c){return null}return c}export function saveInCache(t,n,r){let c=e.get(t);if(!c){c=new Map;e.set(t,c)}c.set(n,r)}export function clearCache(){e.clear()}

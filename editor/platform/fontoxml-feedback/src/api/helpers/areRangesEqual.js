@@ -1,0 +1,1 @@
+export default function t(t,e){return t.startContainer===e.startContainer,t.endContainer===e.endContainer,t.startOffset===e.startOffset,t.endOffset===e.endOffset}

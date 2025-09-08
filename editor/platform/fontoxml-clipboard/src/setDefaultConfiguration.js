@@ -1,0 +1,1 @@
+import e from"fontoxml-configuration/src/configurationManager";export default function t(){e.setDefault("paragraph-node-name-for-pasting",null);e.setDefault("paste-image-from-clipboard-operation-name",null);e.setDefault("enable-experiment/copy-only-visibly-selected-content",true);e.setDefault("enable-experiment/drag-and-drop-in-content",true)}

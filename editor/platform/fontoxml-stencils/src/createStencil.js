@@ -1,0 +1,1 @@
+import t from"./alignment/parseStencil";import e from"./alignment/Stencil";export default function n(n){const i=t(n);return new e(i.stencilModel,i.stencilMetadata)}

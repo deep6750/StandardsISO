@@ -1,0 +1,1 @@
+import t from"fontoxml-configuration/src/configurationManager";const e=t.get("web-reference-email-validity-regular-expression");export default function r(t){return t.startsWith("mailto:")&&e.test(t)}

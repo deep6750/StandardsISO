@@ -1,0 +1,1 @@
+export default function e(e,r){const t=(t,...n)=>{const s=e.getOrCreate(...n);return t.getFromIndex(r,s)};return Object.assign(t,{observe(t,n,...s){const o=e.getOrCreate(...s);return[t.getFromIndex(r,o,n),()=>{t.unsubscribeFromIndex(r,o,n)}]},getResources(t,...n){const s=e.getOrCreate(...n);return t.getResources(r,s)}})}

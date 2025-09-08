@@ -1,0 +1,1 @@
+export default class e{getTransactionInfo(e,t){return{commit:true}}getState(e,t){return{enabled:true,active:false}}execute(e,t){return true}}

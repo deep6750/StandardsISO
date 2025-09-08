@@ -1,0 +1,1 @@
+export const FILTERED_INSTANCE_ID_SUFFIX="-filtered";export const QUICK_NAVIGATION_FILTER_ID="quick-navigation";export const ITEM_HEIGHT_FOR_OUTLINE_ITEM=40;export const LEVEL_WIDTH=16;export const INDENT_LEVEL_WIDTH=47;

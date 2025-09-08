@@ -1,0 +1,1 @@
+import t from"fontoxml-dom-identification/src/getNodeId";export default function e(e){return{startContainerNodeId:t(e.startContainer),startOffset:e.startOffset,endContainerNodeId:t(e.endContainer),endOffset:e.endOffset,selectionIsBackwards:!!e.isBackwards}}

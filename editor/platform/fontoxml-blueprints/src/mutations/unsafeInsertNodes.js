@@ -1,0 +1,1 @@
+import e from"fontoxml-dom-utils/src/domInfo";export default function t(t,n,o){let i;let r;if(e.isTextNode(n.container)){i=o.splitText(n.container,n.offset);r=o.getParentNode(i)}else if(e.isCharacterData(n.container)){i=n.container.nextSibling;r=o.getParentNode(n.container)}else{i=n.nextSibling;r=n.parentNode}for(let e=t.shift();e;e=t.shift()){o.insertBefore(r,e,i)}}

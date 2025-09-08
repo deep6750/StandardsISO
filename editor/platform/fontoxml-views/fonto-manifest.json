@@ -1,0 +1,9 @@
+{
+	"dependencies": {
+		"fontoxml-core": "*",
+		"fontoxml-performance-profiler": "*",
+		"fontoxml-utils": "*"
+	},
+	"devDependencies": {},
+	"role": "internal"
+}

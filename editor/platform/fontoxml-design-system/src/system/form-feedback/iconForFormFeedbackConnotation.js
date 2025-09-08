@@ -1,0 +1,1 @@
+const c={error:"times-circle",warning:"exclamation-circle",info:"info-circle",success:"check-circle"};export default c;

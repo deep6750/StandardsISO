@@ -1,0 +1,1 @@
+import t from"./NodeContentModel";export default class e extends t{constructor(t,e){super(t,e)}accepts(t){return true}toString(){return`$anything$`}}

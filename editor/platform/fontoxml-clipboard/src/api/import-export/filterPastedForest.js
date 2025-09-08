@@ -1,0 +1,1 @@
+import e from"fontoxml-uuid-generator/src/generateUUID";import t from"../pastedNodesFilter";import r from"./filterUnImportableNodes";const o=(o,d,s,f)=>{let i=r(o,s);t.otherFilterPastedNodes.forEach((t=>{i=t(i,d,s,f,e)}));if(t.filterPastedNodes){i=t.filterPastedNodes(i,s)}return i};export default o;

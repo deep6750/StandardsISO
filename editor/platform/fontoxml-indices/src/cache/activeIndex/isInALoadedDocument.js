@@ -1,0 +1,1 @@
+import t from"fontoxml-dom-utils/src/domInfo";export default function o(o,e){const n=t=>{let e=o.getParentNode(t);while(e){t=e;e=o.getParentNode(e)}return t};const r=n(e);return t.isDocument(r)&&o.hasDocument(r)}

@@ -1,0 +1,15 @@
+{
+	"dependencies": {
+		"fontoxml-blueprints": "*",
+		"fontoxml-core": "*",
+		"fontoxml-documents": "*",
+		"fontoxml-dom-identification": "*",
+		"fontoxml-dom-utils": "*",
+		"fontoxml-utils": "*",
+		"fontoxml-selectors": "*"
+	},
+	"devDependencies": {
+		"fontoxml-vendors": "*"
+	},
+	"role": "internal"
+}

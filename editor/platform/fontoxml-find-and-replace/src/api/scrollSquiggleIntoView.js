@@ -1,0 +1,1 @@
+import e from"fontoxml-scroll-into-view/src/scrollIntoViewManager";export default function n(n,o){const t=n.createRange();if(!t){return}e.scrollSourceRangeIntoView("content-view",t,{alignTo:"center",padding:32},o);t.detach()}

@@ -1,0 +1,1 @@
+import o from"fontoxml-blueprints/src/readOnlyBlueprint";import r from"fontoxml-selectors/src/evaluateXPathToBoolean";export default function t(t){return r("fonto:is-node-read-only(.)",t,o)}

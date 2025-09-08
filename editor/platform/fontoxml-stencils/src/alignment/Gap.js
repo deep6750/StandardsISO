@@ -1,0 +1,1 @@
+export default class e{constructor(e,t){this.type=void 0;this.referenceNode=void 0;this.nodeId=void 0;this.name=void 0;this.gapId=void 0;this.type=e.type;if(this.type!=="attribute"){const i=t[e.index];let d;if(!i||i.type==="attribute"){d=null}else{d=i.node}this.referenceNode=d}this.type=e.type;this.nodeId=e.nodeId;this.name=e.name;this.gapId=e.gapId}}

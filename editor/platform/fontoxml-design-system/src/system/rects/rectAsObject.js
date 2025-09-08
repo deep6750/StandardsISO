@@ -1,0 +1,1 @@
+const t=t=>{if(t instanceof Object&&!(t instanceof DOMRect)){return t}return{top:t.top,bottom:t.bottom,left:t.left,right:t.right,width:t.width,height:t.height}};export default t;

@@ -1,0 +1,1 @@
+import{Block as e}from"fontoxml-design-system/src/components";import t from"./TrackedChangeCard";import{jsx as o}from"react/jsx-runtime";const a=({balloon:a,isSelected:r,onClick:i})=>o(e,{paddingSize:"m",onClick:i,"data-review-type":a.data["type"],children:o(t,{change:a.data,isSelected:r})});export default a;

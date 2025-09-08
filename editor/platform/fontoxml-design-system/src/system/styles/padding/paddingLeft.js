@@ -1,0 +1,1 @@
+import{css as a}from"glamor";import d from"./paddingValueByPaddingSize";const o=o=>a({paddingLeft:d.has(o)?d.get(o):0});export default o;

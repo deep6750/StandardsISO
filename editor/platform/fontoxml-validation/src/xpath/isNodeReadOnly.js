@@ -1,0 +1,1 @@
+import{canMutate as o}from"../validationUtils";const a=[{namespaceURI:"http://www.fontoxml.com/functions",localName:"is-node-read-only"},["node()"],"xs:boolean",(a,e)=>!o(a.domFacade,e)];export default a;

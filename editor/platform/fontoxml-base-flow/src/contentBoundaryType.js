@@ -1,0 +1,1 @@
+const e={NONE:null,INTERRUPTION:"interruption",SKIPPABLE:"skippable",REMOVED:"removed"};export default e;

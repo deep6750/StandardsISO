@@ -1,0 +1,1 @@
+export default function e(e,t){return e.map(((r,i)=>{if(i===0&&t){r.type="working-copy"}else if(i===e.length-1){r.type="first-version"}else{r.type="revision"}return r}))}

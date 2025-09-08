@@ -1,0 +1,1 @@
+import e from"./api/squiggleViewManager";export default function r(r,t){e.forceUpdateAfterCursorElementChange(r,t)}

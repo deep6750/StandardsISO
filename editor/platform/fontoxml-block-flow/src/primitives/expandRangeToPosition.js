@@ -1,0 +1,1 @@
+import t from"fontoxml-blueprints/src/blueprintQuery";export default function e(e,s,n){const r=e.container;const o=e.offset;let f;let a;if(n.isBackwards){f=n.endContainer;a=n.endOffset}else{f=n.startContainer;a=n.startOffset}const i=t.compareOffsetPositions(s,r,o,f,a)<0;if(i){n.setStart(r,o);n.setEnd(f,a)}else{n.setStart(f,a);n.setEnd(r,o)}n.isBackwards=i}

@@ -1,0 +1,36 @@
+[
+	{
+		"id": "1cec4135-7b32-4c06-bdb0-26186ea2be6d",
+		"hash": "9e0c264b8877ed8b027ef435ab6a8061",
+		"author": {
+			"id": "test-user",
+			"displayName": "Test user",
+			"email": "test@email.org",
+			"roleId": "test-user"
+		},
+		"lastModifiedTimestamp": "2025-07-09T07:02:49.926Z",
+		"_editSessionToken": "515e1957-1abe-49cc-b143-e23e309053be"
+	},
+	{
+		"id": "16f97ec2-78e1-422f-86ff-feb199a7c5ff",
+		"hash": "c1854d527b2fc9278e725eea110e90ba",
+		"author": {
+			"id": "test-user",
+			"displayName": "Test user",
+			"email": "test@email.org",
+			"roleId": "test-user"
+		},
+		"lastModifiedTimestamp": "2025-03-10T09:34:15.951Z",
+		"_editSessionToken": "d87e6537-5f97-4e82-8f8c-34c2a4a15ce6"
+	},
+	{
+		"id": "cec39b48-f50f-43cc-876c-49f492c68d91",
+		"hash": "695494549f0d42925e1ba16829c69edb",
+		"author": {
+			"displayName": "Unknown",
+			"id": "5ea664fc-b38c-4218-9a8d-e7046531f399"
+		},
+		"lastModifiedTimestamp": "2025-02-01T15:17:07.648Z",
+		"_editSessionToken": "a200effc-88fd-4dec-9ca6-fad43d238cf4"
+	}
+]

@@ -1,0 +1,1 @@
+import e from"./rendering/operationsExecutor";export default function t(t){e.setExecuteOperation(t)}

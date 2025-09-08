@@ -1,0 +1,1 @@
+import e from"../../documentsManager";const t=["setRemoteDocumentIdFromDocumentId",function(t){const o=e.getDocumentFile(t.documentId);if(!o){return t}t.remoteDocumentId=o.remoteDocumentId;return t},undefined];export default t;

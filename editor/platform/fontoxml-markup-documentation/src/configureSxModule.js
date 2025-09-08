@@ -1,0 +1,1 @@
+let e=e=>e,t;import r from"fontoxml-modular-schema-experience/src/sxManager";import o from"fontoxml-selectors/src/xq";export default function a(a){r.setMetadataDefaults({"markup-label":undefined,"title-query":"()","title-direction-query":o(t||(t=e`()`))})}

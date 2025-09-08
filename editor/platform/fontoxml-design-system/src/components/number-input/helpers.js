@@ -1,0 +1,1 @@
+const t=Math.round(Number.MIN_SAFE_INTEGER/1e3);const o=Math.round(Number.MAX_SAFE_INTEGER/1e3);export const asNumber=(t,o)=>{const r=o.toString().replace(t,".");return r==="."||r==="-"?0:parseFloat(r)};export const roundTo=(t,o)=>{const r=Math.pow(10,t);const n=Math.round(o*r)/r;return n};export const clamp=r=>{const n=Math.max(t,Math.min(r,o));return n};

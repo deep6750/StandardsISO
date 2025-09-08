@@ -1,0 +1,1 @@
+import t from"../CONSTANTS";let r=1;export default function N(){return`${t.FCQ_ANNOTATION_ID_PREFIX}-${r++}`}

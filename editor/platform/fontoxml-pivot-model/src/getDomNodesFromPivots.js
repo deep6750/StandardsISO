@@ -1,0 +1,1 @@
+import r from"fontoxml-blueprints/src/blueprintQuery";import o from"./transformers/transformPivotNodeToDomUsingTransformers";import t from"./utils/flattenArray";export default function n(n,e,m,s,f,i){const a=f.getTransformersForNode(e.container,m);const u=r.getDocumentNode(m,e.container);let c=t(n.map((function(r){return o(r,a,m,u,s)})));c=c&&i(c,m);return c}

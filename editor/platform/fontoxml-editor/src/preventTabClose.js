@@ -1,0 +1,1 @@
+const e=[];export const addPreventTabCloseCallback=(a,s)=>{e.push({callback:a,message:s})};export const getPreventTabCloseCallbacks=()=>e;

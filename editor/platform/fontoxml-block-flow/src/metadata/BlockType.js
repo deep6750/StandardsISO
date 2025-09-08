@@ -1,0 +1,1 @@
+class s{constructor(s){this.blockTypeClass=void 0;this.breakElements=void 0;this.breakTokens=void 0;this.blockTypeClass=s;this.breakElements=[];this.breakTokens=[]}}export default s;

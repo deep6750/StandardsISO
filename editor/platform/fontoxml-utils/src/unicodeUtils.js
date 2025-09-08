@@ -1,0 +1,1 @@
+export function isHighSurrogate(r){return r!==undefined&&r>=55296&&r<=56319}export function isLowSurrogate(r){return r!==undefined&&r>=56320&&r<=57343}export function isInBetweenSurrogatePair(r,e){return isHighSurrogate(r.charCodeAt(e-1))&&isLowSurrogate(r.charCodeAt(e))}

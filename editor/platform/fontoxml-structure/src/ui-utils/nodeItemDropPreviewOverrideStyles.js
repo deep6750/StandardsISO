@@ -1,0 +1,1 @@
+const e={"& outline-node":{backgroundColor:"transparent",border:"none",boxShadow:"none","& outline-node-level img":{display:"none"},'& outline-node-status-badges[has-status-badge="false"]':{display:"none"},"& outline-sticky-button-container":{display:"none"},"--structure-view-item-background-color":"var(--fds-color-selection-lightest)"}};export default e;

@@ -1,0 +1,1 @@
+import{css as o}from"glamor";const r=["statusbar","group-field-hover","positioner","drop","popover","tooltip"];const t=t=>o({zIndex:r.indexOf(t)+1});export default t;

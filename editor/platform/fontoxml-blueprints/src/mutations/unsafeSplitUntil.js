@@ -1,0 +1,1 @@
+import e from"../blueprintQuery";import t from"./unsafeSplitNode";export default function r(r,l,n,o,u){let i=null;let f=false;while(r!==n){i=t(r,l,o,!f&&u);f=true;l=e.getParentChildIndex(o,i);r=o.getParentNode(r)}return i}

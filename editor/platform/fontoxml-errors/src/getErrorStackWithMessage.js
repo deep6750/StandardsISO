@@ -1,0 +1,1 @@
+export default function t(t){if(!t){return""}const n=t.message||"";const e=t.stack||"";const s=n&&e&&!e.includes(n);return s?`${t.toString()}\n${e}`:e||n}

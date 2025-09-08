@@ -1,0 +1,29 @@
+{
+	"dependencies": {
+		"fontoxml-base-flow": "*",
+		"fontoxml-blueprints": "*",
+		"fontoxml-browser-selection": "*",
+		"fontoxml-configuration": "*",
+		"fontoxml-core": "*",
+		"fontoxml-documents": "*",
+		"fontoxml-dom-namespaces": "*",
+		"fontoxml-dom-utils": "*",
+		"fontoxml-fx": "*",
+		"fontoxml-modular-ui": "*",
+		"fontoxml-operations": "*",
+		"fontoxml-pipelined-importer": "*",
+		"fontoxml-pivot-model": "*",
+		"fontoxml-selection": "*",
+		"fontoxml-table-flow": "*",
+		"fontoxml-templated-views": "*",
+		"fontoxml-validation": "*",
+		"fontoxml-views": "*"
+	},
+	"devDependencies": {
+		"fontoxml-localization": "*",
+		"fontoxml-table-flow-cals": "*",
+		"fontoxml-table-flow-xhtml": "*",
+		"fontoxml-vendors": "*"
+	},
+	"role": "internal"
+}

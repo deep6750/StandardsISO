@@ -1,0 +1,1 @@
+import t from"fontoxml-dom-namespaces/src/namespaceManager";import r from"./primitives/parseMathMLStringIntoJsonMl";const o=["parseMathMlStringIntoJsonMl",function o(a){const e=a.mathNodeStructure||"";const n=t.getOrCreatePrefix(null,"http://www.w3.org/1998/Math/MathML");a.mathMlPart=r(e,n);return a}];export default o;

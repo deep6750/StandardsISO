@@ -1,0 +1,1 @@
+import r from"./domInfo";export default function o(o){if(typeof o==="function"){return o}if(typeof o==="string"){o=[o]}if(Array.isArray(o)){const t=o;return o=>t.some((t=>r.isElement(o,t)))}throw new Error("spec should be either a function, string or array of strings")}

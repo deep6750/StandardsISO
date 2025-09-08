@@ -1,0 +1,1 @@
+import e from"../TableGridModel/mutations/normalization/normalizeGridModel";export default function o(o,r,t,i,l){l=l.sort(((e,o)=>o-e));if(!l.every((e=>o.deleteRow(e)))){return false}e(o);return o.tableDefinition.applyToDom(o,r,t,i)}

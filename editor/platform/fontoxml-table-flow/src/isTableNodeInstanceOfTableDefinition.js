@@ -1,0 +1,1 @@
+import e from"./tableDefinitionManager";export default function n(n,t,o){const i=e.getTableDefinitionForNode(t,n);return!!(i&&i instanceof o)}

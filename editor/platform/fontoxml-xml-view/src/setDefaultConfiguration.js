@@ -1,0 +1,1 @@
+import e from"fontoxml-configuration/src/configurationManager";export default function t(){e.setDefault("show-xml-source-view-tab-label",false);e.setDefault("enable-xml-view",true);e.setDefault("enable-experiment/xml-view-force-logical-order",true)}

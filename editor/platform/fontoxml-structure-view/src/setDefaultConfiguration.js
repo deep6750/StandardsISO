@@ -1,0 +1,1 @@
+import e from"fontoxml-configuration/src/configurationManager";export default function t(){e.setDefault("structure-view-configuration",{enableDragAndDrop:false,enableStructureView:true,openStructureViewInitially:false,structureViewGlobalMenuOperations:null})}

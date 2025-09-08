@@ -1,0 +1,1 @@
+import r from"./DateTime";export default function t(t,o){const n=r.fromString(t);const e=r.fromString(o);return n.compare(e)}

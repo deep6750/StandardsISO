@@ -1,0 +1,1 @@
+import e from"fontoxml-views/src/View";import o from"./contextMenuManager";export default class r extends e{constructor(e,r){super();this._remove=void 0;this._remove=o.addView(e,r)}destroy(){this._remove()}}

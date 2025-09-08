@@ -1,0 +1,1 @@
+import{keyframes as r}from"glamor";export default function o(o){return r(o)}

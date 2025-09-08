@@ -1,0 +1,1 @@
+export default function e(e){if(typeof e!=="object"||!("namespaceUri"in e)||!("functionName"in e)){throw new Error('Resolve reference function should be an object with "namespaceUri" and "functionName" properties.')}}

@@ -1,0 +1,1 @@
+import{compareSpecificity as t}from"fontoxpath";function n(t){if(t!==undefined&&typeof t!=="string"&&"query"in t){return t.query}return t}export default function r(r,e){const o=n(r);const i=n(e);return t(o,i)}

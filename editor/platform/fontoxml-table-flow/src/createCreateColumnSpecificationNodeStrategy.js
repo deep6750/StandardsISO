@@ -1,0 +1,1 @@
+import e from"fontoxml-blueprints/src/blueprintQuery";import o from"fontoxml-dom-namespaces/src/namespaceManager";import t from"fontoxml-selectors/src/evaluateXPathToFirstNode";function n(n,r,m){return function c(s,a,i){const f=t(m,s.node,i);const u=o.createElementNS(e.getDocumentNode(i,s.node),n,r);return{insertBeforeNode:f,newColumnSpecificationNode:u}}}export default n;

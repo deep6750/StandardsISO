@@ -1,0 +1,1 @@
+import o from"./transactions/transactionManager";export function stageUndo(t,n){return o.undoStacks.stageUndo(t,n)}export function commitUndo(t){o.undoStacks.commitUndo(t)}export function stageRedo(t,n){return o.undoStacks.stageRedo(t,n)}export function commitRedo(t){o.undoStacks.commitRedo(t)}

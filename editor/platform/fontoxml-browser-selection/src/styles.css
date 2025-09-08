@@ -1,0 +1,4 @@
+span.cursor::before {
+	content: attr(virtualized-content);
+	display: inline;
+}

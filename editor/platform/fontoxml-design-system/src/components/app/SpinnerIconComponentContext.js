@@ -1,0 +1,1 @@
+import{createContext as o}from"react";import r from"../spinner-icon/DefaultSpinnerIcon";const n=o(r);export default n;

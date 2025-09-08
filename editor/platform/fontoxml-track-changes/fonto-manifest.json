@@ -1,0 +1,28 @@
+{
+	"dependencies": {
+		"fontoxml-authors": "*",
+		"fontoxml-base-flow": "*",
+		"fontoxml-blueprints": "*",
+		"fontoxml-configuration": "*",
+		"fontoxml-core": "*",
+		"fontoxml-design-system": "*",
+		"fontoxml-documents": "*",
+		"fontoxml-dom-identification": "*",
+		"fontoxml-dom-utils": "*",
+		"fontoxml-fx": "*",
+		"fontoxml-modular-ui": "*",
+		"fontoxml-operations": "*",
+		"fontoxml-selection": "*",
+		"fontoxml-squiggles": "*",
+		"fontoxml-styles": "*",
+		"fontoxml-templated-views": "*",
+		"fontoxml-utils": "*",
+		"fontoxml-uuid-generator": "*",
+		"fontoxml-validation": "*",
+		"fontoxml-vendors": "*"
+	},
+	"devDependencies": {
+		"fontoxml-remote-documents": "*"
+	},
+	"role": "add-on"
+}

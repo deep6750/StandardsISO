@@ -1,0 +1,8 @@
+{
+	"dependencies": {},
+	"devDependencies": {
+		"fontoxml-utils": "*",
+		"fontoxml-vendors": "*"
+	},
+	"role": "internal"
+}

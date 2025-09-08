@@ -1,0 +1,1 @@
+import e from"../metadata/blockTraversalHelper";export default function r(r,t,n,o,a){const i=e.getSiblingInDirection(r,t);if(i&&o.includes(i.nodeName)){n.removeChild(r.parentNode,i);return true}return false}

@@ -1,0 +1,1 @@
+import o from"fontoxml-operations/src/operationsManager";export default function r(r){o.addAlternativeOperation("move-hierarchy-node",r.name,r.priority)}

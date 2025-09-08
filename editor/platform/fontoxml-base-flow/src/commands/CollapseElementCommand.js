@@ -1,0 +1,1 @@
+import{collapseElements as o}from"fontoxml-base-flow/src/primitives";import t from"../BlueprintedCommand";function r(t,r,e){const n=r.lookup(t.contextNodeId);if(!n){return false}return o([n],r,e)}class e extends t{constructor(){super(r)}}export default e;

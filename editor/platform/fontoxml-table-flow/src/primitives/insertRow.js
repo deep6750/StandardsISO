@@ -1,0 +1,1 @@
+export default function t(t,n,o,e,i,r){const a=t.tableDefinition;t.insertRow(i,r);return a.applyToDom(t,n,o,e)}

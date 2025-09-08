@@ -1,0 +1,1 @@
+import t from"fontoxml-indices/src/createCachedComputation";import e from"fontoxml-schema-experience/src/format";const o=t(((t,o)=>e.metadata.get("layout-type",o,t)));export default o;

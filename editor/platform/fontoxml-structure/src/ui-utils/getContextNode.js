@@ -1,0 +1,1 @@
+import e from"fontoxml-documents/src/documentsManager";export default function o(o){return e.getNodeById(o.contextNodeId)||e.getNodeById(o.sourceNodeId)}

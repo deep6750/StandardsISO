@@ -1,0 +1,1 @@
+import t from"./api/contentQualityManager";export default function n(n,e){if(!Array.isArray(e)){throw new Error("The argument annotationTypeIds in registerContentQualityAnnotationTypesCategory must be an array.")}if(!e.length){throw new Error("The argument annotationTypeIds in registerContentQualityAnnotationTypesCategory cannot be empty.")}t.registerAnnotationTypesCategory(n,e)}

@@ -1,0 +1,1 @@
+import n from"fontoxml-operations/src/doesKeyboardEventSatisfyKeyBinding";import i from"../api/feedbackTypesManager";function e(e){const o=navigator.appVersion.includes("Mac");const r=i.getInPriorityOrder();return r.filter((i=>{const r=o?i.osxKeyBinding||i.keyBinding:i.keyBinding;return r&&n(o?i.osxKeyBinding||i.keyBinding:i.keyBinding,e)}))}export default e;

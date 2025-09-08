@@ -1,0 +1,1 @@
+import o from"fontoxml-templated-views/src/JsonMlTemplate";import e from"./createGroupWithBlockOrLineJsonMl";export default class t extends o{constructor(){super(((o,t)=>e("block",o,t)))}}

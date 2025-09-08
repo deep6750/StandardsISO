@@ -1,0 +1,1 @@
+import{useCallback as e,useState as o}from"react";import n from"./openModal";export default function a({ModalComponent:a,onChange:l,value:t}){const[r,f]=o(false);const p=e((()=>{f(true);n(a,{value:t}).then((e=>{l(e.value)})).finally((()=>{f(false)}))}),[l,a,t]);return{isModalOpened:r,openModal:p}}

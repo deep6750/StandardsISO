@@ -1,0 +1,1 @@
+class i{constructor(i,s,o){this._pivotType=void 0;this._matchingFlags=void 0;this.isNonConsumingTransformer=void 0;this._pivotType=i;this._matchingFlags=s;this.isNonConsumingTransformer=o}}export default i;

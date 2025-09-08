@@ -1,0 +1,1 @@
+import e from"fontoxml-fx/src/useManagerState";import t from"../structureViewManager";import r from"../useOutlineOverrides";export default function o(o){const n=r(o);return e([t.getForest(o).changeNotifier,n.selectedItemChangedNotifier],(()=>{const e=t.getForest(o);return e.getClosestAncestorItemId(n.getSelectedHierarchyNodeId(),n.getSelectedNodeId())}))}

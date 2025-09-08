@@ -1,0 +1,1 @@
+import r from"fontoxml-blueprints/src/blueprintQuery";export function getNodeFromPointer(t,o,e){let n=o;for(const o of e){if(!n){break}n=r.getChildAt(t,n,o)}return n}

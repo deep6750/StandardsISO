@@ -1,0 +1,1 @@
+import r from"./transformers/transformDomToPivotNodesUsingTransformers";import o from"./utils/cleanupPivotTrees";import t from"./utils/flattenArray";export default function n(n,e,s){const f=t(n.map((function(o){return r(s.getTransformersForNode(o,e),o,e)})));if(!f){return null}return o(f)}

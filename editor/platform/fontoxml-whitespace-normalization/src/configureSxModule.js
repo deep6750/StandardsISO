@@ -1,0 +1,1 @@
+import e from"fontoxml-modular-schema-experience/src/sxManager";export default function a(a){e.setMetadataDefaults({whitespaceMode:"auto"})}

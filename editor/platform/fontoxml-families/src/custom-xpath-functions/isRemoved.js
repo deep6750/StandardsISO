@@ -1,0 +1,1 @@
+import o from"../removed/isRemoved";const e=[{namespaceURI:"http://www.fontoxml.com/functions",localName:"is-removed"},["node()"],"xs:boolean",(e,m)=>o(m,e.domFacade)];export default e;

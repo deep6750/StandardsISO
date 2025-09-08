@@ -1,0 +1,1 @@
+import e from"./createIconWidget";export default function o(o,r){r=r||{};return o?e("dot-circle-o",r):e("circle-o",r)}

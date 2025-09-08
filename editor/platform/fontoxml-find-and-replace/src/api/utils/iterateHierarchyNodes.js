@@ -1,0 +1,1 @@
+function*e(e,i){for(let r=i;r;r=e.findNextVisibleHierarchyNode(r)){yield r}for(let r=e.getFirstVisibleHierarchyNode();r&&r!==i;r=e.findNextVisibleHierarchyNode(r)){yield r}}export default e;

@@ -1,0 +1,19 @@
+{
+	"dependencies": {
+		"fontoxml-configuration": "*",
+		"fontoxml-core": "*",
+		"fontoxml-documents": "*",
+		"fontoxml-dom-utils": "*",
+		"fontoxml-operations": "*",
+		"fontoxml-selection": "*",
+		"fontoxml-styles": "*",
+		"fontoxml-templated-views": "*",
+		"fontoxml-utils": "*",
+		"fontoxml-views": "*"
+	},
+	"devDependencies": {
+		"fontoxml-connector": "*",
+		"fontoxml-connectors-standard": "*"
+	},
+	"role": "internal"
+}

@@ -1,0 +1,1 @@
+function e(e){if(!e){return false}return Object.keys(e).reduce(((r,t)=>r||e[t]!==null),false)}export default e;

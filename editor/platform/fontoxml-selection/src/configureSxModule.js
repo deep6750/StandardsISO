@@ -1,0 +1,1 @@
+import t from"fontoxml-selectors/src/registerCustomXPathFunction";import o from"./custom-xpath-functions/currentHierarchyNodeId";export default function r(r){t(...o)}

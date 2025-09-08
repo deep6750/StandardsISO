@@ -1,0 +1,1 @@
+import e from"./api/replace/ReplaceRangesWithTextCommand";export default function a(a){a.markAsAddon();a.addCommand("replace-ranges-with-text",new e)}

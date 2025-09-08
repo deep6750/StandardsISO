@@ -1,0 +1,1 @@
+import t from"./metadata/NodeMetadataProxy";export class Format{constructor(){this.metadata=void 0;this.metadata=new t}}const a=new Format;export default a;

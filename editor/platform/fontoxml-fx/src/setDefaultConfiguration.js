@@ -1,0 +1,1 @@
+import t from"fontoxml-configuration/src/configurationManager";export default function e(){t.setDefault("enable-profiles",true);t.setDefault("profile-details-list-size-limit",null)}

@@ -1,0 +1,1 @@
+import e from"fontoxml-modular-schema-experience/src/sxManager";export default function a(a){e.setMetadataDefaults({"add-descendants-on-copy":false,"add-parent-on-copy":false})}

@@ -1,0 +1,1 @@
+import e from"./stylesheets/EmptyTemplate";export const asNothingWithMarkersTemplate=new e(false,true);const t=new e(true,true);export default t;

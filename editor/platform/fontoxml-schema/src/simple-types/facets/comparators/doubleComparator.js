@@ -1,0 +1,1 @@
+export default function r(r,t){if(r==="NaN"||t==="NaN"){return undefined}if(r===t){return 0}if(r==="INF"||t==="-INF"){return 1}if(r==="-INF"||t==="INF"){return-1}const e=parseFloat(r);const n=parseFloat(t);if(e>n){return 1}if(e<n){return-1}return 0}

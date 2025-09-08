@@ -1,0 +1,1 @@
+export const COLUMN_HIGHLIGHT_COLOR="#DADADA";export const COUNTER_NAME="columnSizingCounter";export const LETTER_ROW_HEIGHT_IN_REM=1.5;export const EMPTY_ROW_HEIGHT_IN_REM=2.5;

@@ -1,0 +1,1 @@
+import e from"fontoxml-styles/src/applyCss";const t=e({display:"block",paddingLeft:"1.5em",borderLeft:"1px dotted #bcc8ce"});export default function o(e,o){return["xml-childnodes",t,o.createTraversalPlaceholder()]}

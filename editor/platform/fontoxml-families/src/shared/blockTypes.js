@@ -1,0 +1,1 @@
+import l from"./cBlockTypeClass";import o from"./lBlockTypeClass";import p from"./pBlockTypeClass";const s={cBlockType:[{blockTypeClass:l}],lBlockType:[{blockTypeClass:o}],pBlockType:[{blockTypeClass:p}],none:[]};export default s;

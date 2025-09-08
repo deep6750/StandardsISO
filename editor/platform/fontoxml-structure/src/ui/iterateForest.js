@@ -1,0 +1,1 @@
+export default function*e(o){for(const d of o){yield d;yield*e(d.children)}}

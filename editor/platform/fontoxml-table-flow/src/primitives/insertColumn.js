@@ -1,0 +1,1 @@
+import o from"../utils/normalizeColumnWidths";export default function t(t,n,i,e,l,r){const m=t.tableDefinition;t.insertColumn(l,r);o(t);return m.applyToDom(t,n,i,e)}

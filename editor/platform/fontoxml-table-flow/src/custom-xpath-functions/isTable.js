@@ -1,0 +1,1 @@
+import e from"../tableDefinitionManager";const o=[{namespaceURI:"http://www.fontoxml.com/functions",localName:"is-table"},["node()"],"xs:boolean",function(o,n){return e.getTableDefinitions().some((e=>e.isTable(n,o.domFacade)))}];export default o;

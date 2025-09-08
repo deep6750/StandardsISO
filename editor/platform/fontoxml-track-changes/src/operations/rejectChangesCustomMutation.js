@@ -1,0 +1,1 @@
+import o from"fontoxml-base-flow/src/CustomMutationResult";import t from"./rejectChange";function e(e,n){let r=false;for(const f of(l=e.changeIds)!=null?l:[]){var l;if(t(f,n)){r=true;continue}if(!e.skipInvalid){return o.notAllowed()}}return r?o.ok():o.notAllowed()}export default e;

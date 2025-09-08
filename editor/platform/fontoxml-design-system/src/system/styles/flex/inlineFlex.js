@@ -1,0 +1,1 @@
+import{css as e}from"glamor";import r from"../reset/reset";const o=(o="row")=>e(r,{display:"inline-flex",flexDirection:o});export default o;

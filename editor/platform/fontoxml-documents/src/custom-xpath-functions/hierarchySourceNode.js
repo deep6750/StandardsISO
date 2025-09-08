@@ -1,0 +1,1 @@
+import e from"./getHierarchySourceNode";const o=[{namespaceURI:"http://www.fontoxml.com/functions",localName:"hierarchy-source-node"},["xs:string?"],"node()?",function(o,n){if(n===null){return null}return e(o,n)}];export default o;

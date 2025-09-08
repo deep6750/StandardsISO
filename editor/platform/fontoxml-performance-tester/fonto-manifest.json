@@ -1,0 +1,17 @@
+{
+	"dependencies": {
+		"fontoxml-performance-profiler": "*",
+		"fontoxml-configuration": "*",
+		"fontoxml-clipboard": "*",
+		"fontoxml-documents": "*",
+		"fontoxml-dom-identification": "*",
+		"fontoxml-operations": "*",
+		"fontoxml-errors": "*",
+		"fontoxml-remote-documents": "*",
+		"fontoxml-selectors": "*",
+		"fontoxml-views": "*",
+		"fontoxml-vendors": "*",
+		"fontoxml-find-and-replace": "*"
+	},
+	"role": "add-on"
+}

@@ -1,0 +1,1 @@
+import t from"fontoxml-operations/src/operationsManager";export default function e(e){return e.map((e=>t.getOperation(e.operationName))).reduce((async(a,n,o)=>{const r=await a;if(r!==null){return r}const i=e[o].operationData;const l=await t.getOperationState(n.name,i);return l.enabled?{operation:n,state:l,data:i}:null}),Promise.resolve(null))}

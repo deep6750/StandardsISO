@@ -1,0 +1,1 @@
+import e from"../Index";export default class t extends e{createFork(e){return new t}createIsolatedCopy(e){return new t}deleteFromDispatcher(e){}feedChanges(e,t,r,a){}get(e,t,r){let a;let n=false;try{a=r.getFromIndex(e.indexName,e.key)}catch(e){a=e;n=true}return n?r.finishWithThrow(a):r.finish(a)}getEqualityCheck(e){return e.isEqual}mergeToBase(e){}}

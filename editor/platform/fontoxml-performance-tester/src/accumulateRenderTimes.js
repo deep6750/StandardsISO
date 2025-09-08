@@ -1,0 +1,1 @@
+import e from"fontoxml-performance-profiler/src/performanceProfiler";export default function t(t,r){const o=e.getPerformanceResults();const n=[];let p=0;let f=null;let l="startType";for(let e=0;e<o.length;e++){f=o[e];switch(l){case"startType":if(f.type===t){p=f.time;l="endType"}break;case"endType":if(f.type===r&&p!==0){n.push(f.time-p);l="startType"}break}}return n}

@@ -1,0 +1,1 @@
+import r from"fontoxml-base-flow/src/BlueprintedCommand";import e from"../primitives/toggleInlineFrame";function o(r,o,t,n,m){return e(r,o,t,n,m)}class t extends r{constructor(){super(o)}}export default t;

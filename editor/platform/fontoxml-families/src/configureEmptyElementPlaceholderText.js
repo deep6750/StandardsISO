@@ -1,0 +1,1 @@
+import{ensureXQExpression as o}from"fontoxml-selectors/src/xq";export default function e(e,t,l,r){e.addDeclarations(o(t),r,{"default-placeholder":l})}

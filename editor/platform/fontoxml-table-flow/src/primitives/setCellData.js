@@ -1,0 +1,1 @@
+export default function e(e,t,n,o){const a=n.tableGridModel;n.tableCells.forEach((function(e){Object.keys(o).forEach((function(t){e.data[t]=o[t]}))}));return a.tableDefinition.applyToDom(a,n.tableDefiningNode,e,t)}

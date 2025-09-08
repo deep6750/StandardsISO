@@ -1,0 +1,1 @@
+import t from"../TableGridModel/mutations/splitting/splitSpanningCell";const n=t.splitCellIntoColumns;export default function l(t,l,i,o,e){if(e.size.columns===1){return false}const s=t.tableDefinition;n(t,e);return s.applyToDom(t,l,i,o)}

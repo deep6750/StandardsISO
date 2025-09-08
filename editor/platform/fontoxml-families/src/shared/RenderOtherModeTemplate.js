@@ -1,0 +1,1 @@
+import e from"fontoxml-templated-views/src/Template";class o extends e{constructor(e){super();this._mode=void 0;this._mode=e}render(e){e.renderRelatedNode(e.sourceNode,null,this._mode)}}export default o;

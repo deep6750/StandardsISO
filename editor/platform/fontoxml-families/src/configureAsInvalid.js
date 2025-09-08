@@ -1,0 +1,1 @@
+import{ensureXQExpression as e}from"fontoxml-selectors/src/xq";export default function o(o,t,r,s){const a=e(t);o.addDeclarations(a,s&&s.priority,{"markup-label":r,"is-sheet-frame":false,"is-invalid-due-to-selector":a})}

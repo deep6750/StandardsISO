@@ -1,0 +1,1 @@
+import{insertText as t}from"fontoxml-base-flow/src/primitives";export default function e(){return function e(n,f,r,o,i){if(n.length>1||r.index>0){return false}const s=n[0];const c=f.clone();const l=t(f,o,s.fallback(),i,c);if(!l){return false}r.index=1;f.setAtOffset(c.container,c.offset);return true}}

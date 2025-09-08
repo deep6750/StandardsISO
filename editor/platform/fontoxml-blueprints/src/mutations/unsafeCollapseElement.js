@@ -1,0 +1,1 @@
+import t from"./unsafeMoveNodes";export default function e(e,o,i){const r=i.getFirstChild(o);if(r){const s=i.getLastChild(o);t(r,s,i,e,o,true)}i.removeChild(e,o)}

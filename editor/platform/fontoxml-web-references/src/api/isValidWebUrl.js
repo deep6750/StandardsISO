@@ -1,0 +1,1 @@
+import t from"fontoxml-configuration/src/configurationManager";const e=t.get("web-reference-url-validity-regular-expression");export default function r(t){const r=t.split("://");if(r.length!==2){return false}if(r[0]!=="http"&&r[0]!=="https"&&r[0]!=="ftp"){return false}return e.test(t)}

@@ -1,0 +1,9 @@
+{
+	"dependencies": {
+		"fontoxml-dom-utils": "*",
+		"fontoxml-operations": "*",
+		"fontoxml-styles": "*",
+		"fontoxml-utils": "*"
+	},
+	"role": "internal"
+}

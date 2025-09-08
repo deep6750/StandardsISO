@@ -1,0 +1,1 @@
+import o from"fontoxml-connectors-standard/src/validateResponseProperty";import t from"fontoxml-connectors-standard/src/validateResponseStatus";export default function r(r){t(r,[200]);if(!r.ok){return}o(r.body,"profiles");r.body.profiles.forEach((t=>{o(t,"profileId");o(t,"status");if(t.status===200){o(t,"body");o(t.body,"displayName")}}))}

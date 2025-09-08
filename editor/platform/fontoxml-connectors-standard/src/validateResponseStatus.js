@@ -1,0 +1,1 @@
+export default function e(e,t,o){if(!e.status){throw new Error('Given response does not have a "status" property.')}const r=`Invalid response status code ${e.status}${o?` for ${o}`:""}, expected `;if(!t.includes(e.status)){if(t.length>1){throw new Error(`${r}one of: ${t.join(", ")}.`)}else{throw new Error(`${r}${t[0]}.`)}}}

@@ -1,0 +1,1 @@
+import e from"../TableGridModel/mutations/merging/mergeCells";const o=e.mergeCellWithCellAbove;export default function r(e,r,t,i,l,n){if(l.origin.row===0){return false}const f=e.tableDefinition;const a=o(e,l,t);if(!a){return false}return f.applyToDom(e,r,t,i)}

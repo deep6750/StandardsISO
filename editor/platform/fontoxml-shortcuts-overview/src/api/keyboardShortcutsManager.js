@@ -1,0 +1,1 @@
+class t{constructor(){this._shortcuts=[]}add(t){this._shortcuts.push(t)}getShortcuts(){return this._shortcuts}}export default new t;

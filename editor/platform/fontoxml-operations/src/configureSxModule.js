@@ -1,0 +1,1 @@
+import t from"fontoxml-modular-schema-experience/src/sxManager";import o from"fontoxml-selectors/src/registerCustomXPathFunction";import e from"./getContextualOperationsForList";export default function r(r){t.setMetadataDefaults({"contextual-operations":[]});o("fonto:contextual-operations",["node()","xs:string"],"item()",((t,o,r)=>e(o,r,t.domFacade)))}

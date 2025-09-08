@@ -1,0 +1,1 @@
+import e from"fontoxml-templated-views/src/Template";import r from"./helpers/renderNodeAsElementChangeNode";class o extends e{constructor(){super()}render(e){r(e,e.sourceNode,"addition")}}export default o;

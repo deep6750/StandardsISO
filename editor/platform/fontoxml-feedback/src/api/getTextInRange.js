@@ -1,0 +1,2 @@
+let t=t=>t,e;import n from"fontoxml-blueprints/src/readOnlyBlueprint";import r from"fontoxml-selectors/src/evaluateXPathToString";import o from"fontoxml-selectors/src/xq";export default function f(f){const a=r(o(e||(e=t`import module namespace fonto-feedback = "http://www.fontoxml.com/feedback";
+		fonto-feedback:curated-text-in-range($startContainer, $startOffset, $endContainer, $endOffset)`)),null,n,{startContainer:f.startContainer,startOffset:f.startOffset,endContainer:f.endContainer,endOffset:f.endOffset});if(/^\n+$/.exec(a)){return""}return a}

@@ -1,0 +1,1 @@
+import{parseXmlFragment as e}from"slimdom";import r from"fontoxml-dom-namespaces/src/namespaceManager";export default function a(a){try{return e(a,{treatCDataAsText:true,resolveNamespacePrefix(e){var a;return(a=r.getNamespaceUri(null,e))!=null?a:undefined}})}catch(e){throw new Error(`The XML string to parse contains invalid XML:\n${e.message}`)}}

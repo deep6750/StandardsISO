@@ -1,0 +1,1 @@
+import{css as o}from"glamor";const r=o({opacity:.4,cursor:"default"});export default r;

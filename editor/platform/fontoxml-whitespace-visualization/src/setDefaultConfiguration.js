@@ -1,0 +1,1 @@
+import t from"fontoxml-configuration/src/configurationManager";export default function i(){t.setDefault("persist-whitespace-visualization-state",true)}

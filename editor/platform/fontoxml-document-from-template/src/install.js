@@ -1,0 +1,1 @@
+import o from"fontoxml-operations/src/addAction";import t from"./api/actions/createNewDocumentFromRemoteTemplate";export default function e(){o(...t)}

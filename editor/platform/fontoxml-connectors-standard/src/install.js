@@ -1,0 +1,1 @@
+import t from"fontoxml-configuration/src/connectorsManager";const n=t.getConnector("heartbeat-connector");let e=0;function o(){const t=Date.now();const a=Math.max(0,n.heartbeatIntervalInSeconds*1e3-(t-e));setTimeout((function t(){e=Date.now();n.heartbeat().then(o,o)}),a)}export default function a(){if(n.heartbeatIntervalInSeconds){o()}}

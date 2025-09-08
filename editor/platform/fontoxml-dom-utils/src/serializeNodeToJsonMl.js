@@ -1,0 +1,1 @@
+import r from"./jsonMLMapper";export default function e(e){return r.serialize(e)}

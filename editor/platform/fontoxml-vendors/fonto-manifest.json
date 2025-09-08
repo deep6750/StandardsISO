@@ -1,0 +1,52 @@
+{
+	"dependencies": {},
+	"importAliases": [
+		{
+			"alias": "diff-match-patch",
+			"import": "fontoxml-vendors/src/diff-match-patch"
+		},
+		{
+			"alias": "fontoxpath",
+			"import": "fontoxml-vendors/src/fontoxpath"
+		},
+		{ "alias": "glamor", "import": "fontoxml-vendors/src/glamor" },
+		{
+			"alias": "messageformat",
+			"devImport": "fontoxml-vendors/src/messageformat",
+			"import": "fontoxml-vendors/src/messageformat.min"
+		},
+		{ "alias": "prsc", "import": "fontoxml-vendors/src/prsc" },
+		{
+			"alias": "react",
+			"devImport": "fontoxml-vendors/src/react",
+			"import": "fontoxml-vendors/src/react.min"
+		},
+		{
+			"alias": "react-dom",
+			"devImport": "fontoxml-vendors/src/react-dom",
+			"import": "fontoxml-vendors/src/react-dom.min"
+		},
+		{
+			"alias": "react/jsx-runtime",
+			"devImport": "fontoxml-vendors/src/react-jsx-runtime",
+			"import": "fontoxml-vendors/src/react-jsx-runtime.min"
+		},
+		{
+			"alias": "react-router-dom",
+			"devImport": "fontoxml-vendors/src/react-router-dom",
+			"import": "fontoxml-vendors/src/react-router-dom.min"
+		},
+		{
+			"alias": "react-spring",
+			"import": "fontoxml-vendors/src/react-spring.min"
+		},
+		{ "alias": "slimdom", "import": "fontoxml-vendors/src/slimdom" },
+		{
+			"alias": "unicodejs",
+			"import": "fontoxml-vendors/src/unicodejs"
+		},
+		{ "alias": "whynot", "import": "fontoxml-vendors/src/whynot" },
+		{ "alias": "xspattern", "import": "fontoxml-vendors/src/xspattern" }
+	],
+	"role": "internal"
+}

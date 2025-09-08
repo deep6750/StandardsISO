@@ -1,0 +1,1 @@
+import r from"../applyCss";import t from"./marginValueBySpaceSize";const e=e=>{var a;return r({"> :not(:last-child)":{marginRight:(a=e&&t.get(e))!=null?a:undefined}})};export default e;

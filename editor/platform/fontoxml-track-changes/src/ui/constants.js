@@ -1,0 +1,1 @@
+export const TRACK_CHANGES_BALLOON_TYPE_ID="fontoxml-track-changes";

@@ -1,0 +1,1 @@
+import o from"fontoxml-configuration/src/configurationManager";import e from"./DEFAULT_LOCALES";export default function r(){o.setDefault("preferred-locales",e);o.setDefault("remote-loaded-locales",[])}

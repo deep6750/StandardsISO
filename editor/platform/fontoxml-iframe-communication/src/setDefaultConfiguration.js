@@ -1,0 +1,1 @@
+import o from"fontoxml-configuration/src/configurationManager";export default function i(){o.setDefault("iframe-communication-operations-whitelist",[]);o.setDefault("iframe-communication-target-origin",document.location.origin)}

@@ -1,0 +1,1 @@
+import t from"fontoxml-markup-documentation/src/getTitleContent";const o=[{namespaceURI:"http://www.fontoxml.com/functions",localName:"title-content"},["node()"],"xs:string",(o,e)=>t(e,o.domFacade,o.currentContext.currentHierarchyNodeId)];export default o;

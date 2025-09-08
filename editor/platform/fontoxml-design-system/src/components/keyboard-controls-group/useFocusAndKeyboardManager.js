@@ -1,0 +1,1 @@
+import{useEffect as r,useRef as o}from"react";import e from"./focusAndKeyboardManager";let t=1;export default function n(n){const u=o(null);r((()=>{u.current=`${t}`;t++;return()=>{e.deleteKeyboardControlsGroupInfo(u.current)}}),[]);r((()=>{e.upsertKeyboardControlsGroupInfo(u.current,n)}),[n])}

@@ -1,0 +1,52 @@
+[data-current-location='/review']
+	cv-sheet-frame[display-as-locked='true']
+	> cv-block-boundary {
+	background-color: #ffffff;
+}
+
+[data-current-location='/review'] [cv-read-only] > cv-block-boundary {
+	background-color: #ffffff;
+}
+
+[data-current-location='/review']
+	[display-as-locked='true']
+	[cv-overflow-expanded],
+[data-current-location='/review'] [cv-read-only] [cv-overflow-expanded] {
+	background-color: #ffffff;
+}
+
+[data-current-location='/review'] cv-sheet-frame {
+	padding-left: 1rem;
+	padding-right: 1rem;
+}
+
+/* Hide frame widgets */
+[data-current-location='/review'] [data-use-review-styling-overrides='true'] cv-content cv-block-boundary > cv-block-header,
+/* The two attributes are needed on one element selector as well for the modals in Review. */
+[data-current-location='/review'][data-use-review-styling-overrides='true'] cv-content cv-block-boundary > cv-block-header {
+	display: none !important;
+}
+
+[data-current-location='/review'] [data-use-review-styling-overrides='true'] .element-menu-button-container,
+/* The two attributes are needed on one element selector as well for the modals in Review. */
+[data-current-location='/review'][data-use-review-styling-overrides='true'] .element-menu-button-container {
+	display: none;
+}
+
+/* Hide the frame and remove padding that's left from removing the frame widgets */
+[data-current-location='/review'] [data-use-review-styling-overrides='true'] cv-frame-with-block > cv-block-boundary,
+/* The two attributes are needed on one element selector as well for the modals in Review. */
+[data-current-location='/review'][data-use-review-styling-overrides='true'] cv-frame-with-block > cv-block-boundary {
+	background-color: transparent !important;
+	border: none !important;
+	padding: 0 !important;
+}
+
+/* Hide the frame of the inline frame family */
+[data-current-location='/review'] [data-use-review-styling-overrides='true'] cv-inline-frame,
+/* The two attributes are needed on one element selector as well for the modals in Review. */
+[data-current-location='/review'][data-use-review-styling-overrides='true'] cv-inline-frame {
+	background-color: transparent !important;
+	border: none !important;
+	padding: 0 !important;
+}

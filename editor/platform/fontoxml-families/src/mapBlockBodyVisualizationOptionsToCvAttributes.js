@@ -1,0 +1,1 @@
+export default function t(t){const e={};if(t.blockAfterWidth){e["cv-block-after-width"]=t.blockAfterWidth}if(t.blockBeforeWidth){e["cv-block-before-width"]=t.blockBeforeWidth}if(t.textAlign){e["cv-text-align"]=t.textAlign}return e}

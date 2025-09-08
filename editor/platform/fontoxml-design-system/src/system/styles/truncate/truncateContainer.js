@@ -1,0 +1,1 @@
+import{css as o}from"glamor";const r=o({overflow:"hidden"});export default r;

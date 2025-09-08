@@ -1,0 +1,1 @@
+{"xhtml-table-insert":{"label":"t__Table","description":"t__Insert a table.","icon":"table","initialData":{"childNodeStructure":["table"]},"steps":[{"type":"operation/table-insert"}]}}

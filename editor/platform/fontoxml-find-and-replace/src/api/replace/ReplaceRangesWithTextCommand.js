@@ -1,0 +1,1 @@
+import e from"fontoxml-base-flow/src/BlueprintedCommand";import r from"./replaceRangesWithText";class t extends e{constructor(){super(r)}getTransactionInfo(e,r){const t={alwaysScrollCursorIntoView:false,isTrackTextChangesCompatible:true};if(r.clearUndoStack){t.clearHistory=true}return t}}export default t;

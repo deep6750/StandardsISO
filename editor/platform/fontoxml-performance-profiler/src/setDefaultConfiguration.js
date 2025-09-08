@@ -1,0 +1,1 @@
+import e from"fontoxml-configuration/src/configurationManager";export default function a(){e.setDefault("enable-performance-metrics",false);e.setDefault("enable-xpath-performance-metrics",false)}

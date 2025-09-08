@@ -1,0 +1,1 @@
+export default function r(n){if(typeof n!=="object"){return n}if(Array.isArray(n)){return n.map(r)}if(n===null){return null}const t={};for(const e in n){t[e]=r(n[e])}return t}

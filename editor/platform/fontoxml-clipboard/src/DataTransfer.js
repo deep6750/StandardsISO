@@ -1,0 +1,1 @@
+class t{constructor(){this.types=[]}setData(t,a){}getData(t){return null}clearData(t){}}export default t;

@@ -1,0 +1,1 @@
+const t=(t,n)=>{if(!t){return[]}const e=[];(function t(r){for(let o=0,c=r.length;o<c;++o){const c=r[o];if(n(c)){e.push(c)}t(c.children)}})([t]);return e};export default t;

@@ -1,0 +1,1 @@
+import o from"fontoxml-blueprints/src/blueprintQuery";import r from"fontoxml-selectors/src/evaluateXPathToNodes";export default function e(e,t){return t.map((o=>e.lookup(o))).sort(((r,t)=>o.compareNodePositions(e,r,t))).reduce(((o,t)=>{const n=r("child::node()",t,e);o.push(...n);return o}),[])}

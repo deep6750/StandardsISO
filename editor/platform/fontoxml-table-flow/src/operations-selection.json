@@ -1,0 +1,1 @@
+{"trigger-widget-selection":{"steps":[{"type":"action/triggerTableSelection"}]},"set-border-mode-for-selected-cells":{"description":"t__Target the borders in the selected cells for this border mode.","steps":[{"type":"action/setBorderModeForSelectedCells"}]}}

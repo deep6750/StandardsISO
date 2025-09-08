@@ -1,0 +1,1 @@
+import t from"fontoxml-indices/src/createCachedComputation";import o from"fontoxml-schema-experience/src/format";const e=t(((t,e)=>{var r;return(r=o.metadata.get("supports-block-layout",e,t))!=null?r:false}));export default e;

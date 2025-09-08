@@ -1,0 +1,1 @@
+export const CONTENT_QUALITY_NAVIGATOR_ID="fontoxml-content-quality";

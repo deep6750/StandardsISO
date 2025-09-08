@@ -1,0 +1,1 @@
+import o from"../validateResponseStatus";export default function t(t){o(t,[200,403,404,500]);if(t.ok){if(!(t.body instanceof Blob)){throw new Error("response body is not a Blob.")}}}

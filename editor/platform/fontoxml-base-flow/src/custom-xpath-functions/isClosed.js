@@ -1,0 +1,1 @@
+import e from"fontoxml-schema-experience/src/format";import o from"../flowMetadataHelper";export default function r(r,t){return o.isClosed(r,t,e)}

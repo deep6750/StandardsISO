@@ -1,0 +1,1 @@
+import{ensureXQExpression as e}from"fontoxml-selectors/src/xq";export default function t(t,o,l){l=l||{};const n=e(o);t.addDeclarations(n,0,{"read-only-config":{selector:n,allowAnnotations:!!l.allowAnnotations,editableSubtreeSelector:l.editableSubtreeSelector?e(l.editableSubtreeSelector):null}})}

@@ -1,0 +1,1 @@
+function e(e,t){return e.length!==t.length||e.some(((e,n)=>t[n]!==e))}export default e;

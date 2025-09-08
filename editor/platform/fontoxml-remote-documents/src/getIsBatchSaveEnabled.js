@@ -1,0 +1,1 @@
+import e from"fontoxml-configuration/src/configurationManager";let t=e.get("enable-experiment/request-batching-document-save");export function setIsBatchSaveEnabled(e){t=e}export default function n(){return t}

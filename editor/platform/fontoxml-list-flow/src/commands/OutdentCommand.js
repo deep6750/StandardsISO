@@ -1,0 +1,1 @@
+import t from"fontoxml-base-flow/src/BlueprintedCommand";import r from"../primitives/outdentList";import o from"./findListItems";function e(t,e,n,s,i){const m=o(e,s);if(m.length===0){return false}return r(m,e,n)}class n extends t{constructor(){super(e)}}export default n;

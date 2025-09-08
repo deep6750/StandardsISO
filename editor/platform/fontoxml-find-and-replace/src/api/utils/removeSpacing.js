@@ -1,0 +1,1 @@
+export default function e(e){return e?e.replace(/(\t\r\n|\n|\t|\r)/gm," ").replace(/  +/g," "):""}

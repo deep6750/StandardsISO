@@ -1,0 +1,1 @@
+import t from"fontoxml-modular-ui/src/uiManager";import o from"fontoxml-selectors/src/addExternalValue";export default r=>{const n="current-route";const e=o("http://www.fontoxml.com/functions","current-route","xs:string","xs:string",false);t.currentLocationChangedNotifier.addCallback((()=>{const o=t.getCurrentLocation().pathname;void e(n,o)}))};

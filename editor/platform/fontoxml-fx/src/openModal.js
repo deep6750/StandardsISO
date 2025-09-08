@@ -1,0 +1,1 @@
+import o from"fontoxml-selection/src/selectionManager";import e from"./modals/modalManager";export default async function t(t,r){return new Promise(((a,n)=>{o.preventEditorFocus();let l;const s=()=>{o.allowEditorFocus();l();n(undefined)};const c=e=>{o.allowEditorFocus();l();a(e)};l=e.registerModal(t,{data:r,cancelModal:s,submitModal:c})}))}

@@ -1,0 +1,1 @@
+import o from"fontoxml-fx/src/profile/api/Profile";import r from"fontoxml-fx/src/profile/api/profileStore";export default async function i(i){const e=[];i.forEach((r=>{const i=r.author;e.push(new o(i.id,i.displayName));r.replies.forEach((r=>{e.push(new o(r.author.id,r.author.displayName))}))}));await r.registerProfiles(e)}

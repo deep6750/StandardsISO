@@ -1,0 +1,1 @@
+import o from"./unicodejs-for-dom/DomString";import r from"./unicodejs-for-dom/wordbreak";export{o as DomString,r as wordbreak};

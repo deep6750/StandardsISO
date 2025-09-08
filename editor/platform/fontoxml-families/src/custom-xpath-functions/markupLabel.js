@@ -1,0 +1,1 @@
+import e from"fontoxml-markup-documentation/src/getMarkupLabelPrivate";const o=[{namespaceURI:"http://www.fontoxml.com/functions",localName:"markup-label"},["node()"],"xs:string",(o,a)=>e(a,undefined,o.domFacade)||a.nodeName];export default o;

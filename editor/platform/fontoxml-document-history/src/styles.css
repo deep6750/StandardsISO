@@ -1,0 +1,27 @@
+/* These are the same styles that editor and review set for themselves in
+fontoxml-families/styles.css (but with a lot of extra stuff)
+fontoxml-feedback/styles.css (but with a few more review specific styling overrides)
+this below is what is minimally needed to work with the layout code in
+DocumentsList.tsx and FxBalloonRenderer.tsx, which are also used by DH. */
+
+[data-current-location='/history']
+	cv-sheet-frame[display-as-locked='true']
+	> cv-block-boundary {
+	background-color: #ffffff;
+}
+
+[data-current-location='/history'] [cv-read-only] > cv-block-boundary {
+	background-color: #ffffff;
+}
+
+[data-current-location='/history']
+	[display-as-locked='true']
+	[cv-overflow-expanded],
+[data-current-location='/history'] [cv-read-only] [cv-overflow-expanded] {
+	background-color: #ffffff;
+}
+
+[data-current-location='/history'] cv-sheet-frame {
+	padding-left: 1rem;
+	padding-right: 1rem;
+}

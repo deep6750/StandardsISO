@@ -1,0 +1,1 @@
+const e=new Map;export default function n(n){let t=e.get(n);if(t===undefined){try{t=JSON.parse(n);if(!t.documentId||!t.fromRevisionId||!t.toRevisionId){t=null}}catch(e){t=null}e.set(n,t)}return t}

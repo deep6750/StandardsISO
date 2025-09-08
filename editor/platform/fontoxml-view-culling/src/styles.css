@@ -1,0 +1,34 @@
+/*
+Placeholder used to remove the contents of off-screen views from the DOM.
+Essentially a single div, but styled to look just enough like a sheet frame to
+not be noticeable in the brief time it takes the browser to fire the
+intersection observer callback that puts the actual view contents back in place.
+*/
+cv-view-culling-placeholder {
+	display: block;
+	padding: 0 1rem 1rem;
+	transition: padding 256ms ease-out;
+}
+.display-mode--document cv-view-culling-placeholder {
+	padding-bottom: 1px;
+}
+[cv-document-width='maximized'] cv-view-culling-placeholder {
+	padding: 0;
+}
+
+cv-view-culling-placeholder::before {
+	content: '';
+	display: block;
+	height: 100%;
+	background: #fff;
+	box-shadow: 0 0.25rem 0.5rem rgba(114, 114, 114, 0.0625),
+		0 0.125rem 0.25rem rgba(114, 114, 114, 0.25), 0 0 0 1px #cfcfcf;
+	border-radius: var(--fontoxml-border-radius);
+}
+.display-mode--document cv-view-culling-placeholder::before {
+	box-shadow: 0 0.25rem 0.5rem rgba(114, 114, 114, 0.0625),
+		0 0 0.25rem rgba(114, 114, 114, 0.25), 0 0 0 1px #cfcfcf;
+}
+[cv-document-width='maximized'] cv-view-culling-placeholder::before {
+	box-shadow: none;
+}

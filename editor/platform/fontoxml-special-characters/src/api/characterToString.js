@@ -1,0 +1,1 @@
+function n(n){return n.codePoints.map((function(n){return String.fromCodePoint(parseInt(n.substr(2),16))})).join("")}export default n;

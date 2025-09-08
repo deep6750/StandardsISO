@@ -1,0 +1,1 @@
+class t{constructor(t,i,s,d,h){this.id=void 0;this.type=void 0;this.isStart=void 0;this.hasEnd=void 0;this.data=void 0;this.id=t;this.type=i;this.isStart=s;this.hasEnd=d;this.data=h}}export default t;

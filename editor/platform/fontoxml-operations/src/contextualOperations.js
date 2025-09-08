@@ -1,0 +1,1 @@
+export function isContextualOperation(n){return n.name!==undefined}export function isContextualOperationMenuGroup(n){return n.contents!==undefined&&n.subMenuLabel===undefined}export function isContextualOperationMenuItemWithDrop(n){return n.contents!==undefined&&n.subMenuLabel!==undefined}

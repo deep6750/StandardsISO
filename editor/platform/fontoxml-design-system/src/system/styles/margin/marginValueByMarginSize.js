@@ -1,0 +1,1 @@
+const e=new Map;e.set(0,0);e.set("0",0);e.set("auto","auto");e.set("s",".25rem");e.set("sm",".375rem");e.set("m",".5rem");e.set("ml",".625rem");e.set("l","1rem");export default e;

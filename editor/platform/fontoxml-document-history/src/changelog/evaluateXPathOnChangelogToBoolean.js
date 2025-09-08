@@ -1,0 +1,1 @@
+import e from"fontoxml-blueprints/src/readOnlyBlueprint";import o from"fontoxml-selectors/src/evaluateXPathToBoolean";import r from"../api/changelogNamespaceResolver";export default function t(t,a,l){return o(t,a,e,l,{namespaceResolver:r})}

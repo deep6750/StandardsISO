@@ -1,0 +1,1 @@
+function r(){return r=Object.assign?Object.assign.bind():function(r){for(var n=1;n<arguments.length;n++){var a=arguments[n];for(var t in a)({}).hasOwnProperty.call(a,t)&&(r[t]=a[t])}return r},r.apply(null,arguments)}import{css as n}from"glamor";export default function a(a){return Array.isArray(a)?Object.assign({},...a.map((r=>n(r)))):r({},n(a))}

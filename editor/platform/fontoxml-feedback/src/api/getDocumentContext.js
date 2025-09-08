@@ -1,0 +1,1 @@
+import o from"fontoxml-blueprints/src/Blueprint";import t from"fontoxml-documents/src/documentsManager";import r from"fontoxml-schema-experience/src/format";export default function n(n){const e=t.getDocument(n);if(!e){return null}const m=e.dom;const c=new o(m);return{blueprint:c,format:r}}

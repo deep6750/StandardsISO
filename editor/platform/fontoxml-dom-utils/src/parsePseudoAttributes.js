@@ -1,0 +1,1 @@
+const e=/(?:([^=\s]+)="((?:[^"\\]|\\.)*)"\s?)/g;function t(e){return e.replace(/\\"/g,'"').replace(/\?\\>/g,"?>").replace(/\\\\/g,"\\")}export default function c(c){const n=Object.create(null);if(!c){return n}e.lastIndex=0;for(let r=e.exec(c);r;r=e.exec(c)){const e=r[1];const c=r[2];n[e]=t(c)}return n}

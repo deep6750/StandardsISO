@@ -1,0 +1,1 @@
+import e from"fontoxml-templated-views/src/overlayViewManager";import t from"./api/SquiggleOverlayView";export default function o(){e.useOverlay(["content-view","content-preview"],(function(e){return new t(e.getViewRootNode(),e.getTemplatedView())}))}

@@ -1,0 +1,1 @@
+import o from"fontoxml-modular-ui/src/uiManager";import r from"./ui/NodesBrowserModal";export default function e(){o.registerReactComponent("NodesBrowserModal",r)}

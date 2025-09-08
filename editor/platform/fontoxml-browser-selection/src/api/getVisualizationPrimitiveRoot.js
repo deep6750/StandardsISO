@@ -1,0 +1,1 @@
+import o from"fontoxml-dom-utils/src/domInfo";export default function t(t){const n=o.isElement(t)?t:t==null?void 0:t.parentElement;return n?n.closest(":not(cv-content,cv-block-body)"):null}

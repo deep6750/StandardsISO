@@ -1,0 +1,1 @@
+import{createContext as e}from"react";const d=e({connotation:undefined,isInsideModal:false,modalTitleId:undefined});export default d;

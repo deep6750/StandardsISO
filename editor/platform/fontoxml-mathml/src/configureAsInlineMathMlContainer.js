@@ -1,0 +1,1 @@
+import o from"fontoxml-base-flow/src/contentBoundaryType";import t from"fontoxml-families/src/configureAsBaseObject";import{ensureXQExpression as e}from"fontoxml-selectors/src/xq";import r from"./api/template/WirisMathMLTemplate";export default function n(n,m,i,f,a){f=f?e(f):f;t(n,m,new r(f,true),{"content-boundary-type":o.SKIPPABLE,"layout-type":"inline"},i,a)}

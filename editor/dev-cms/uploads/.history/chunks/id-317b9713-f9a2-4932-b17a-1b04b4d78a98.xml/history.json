@@ -1,0 +1,24 @@
+[
+	{
+		"id": "42520846-1045-4e4f-9ebc-e81f8b05e845",
+		"hash": "3f9f708119e36761c4854015a1fa7d6d",
+		"author": {
+			"id": "test-user",
+			"displayName": "Test user",
+			"email": "test@email.org",
+			"roleId": "test-user"
+		},
+		"lastModifiedTimestamp": "2025-07-09T07:02:50.214Z",
+		"_editSessionToken": "515e1957-1abe-49cc-b143-e23e309053be"
+	},
+	{
+		"id": "87e5af30-a6a6-40ee-ab0b-7aabc4312de2",
+		"hash": "110ce56e1cf14ad6173a7df02d2ebc29",
+		"author": {
+			"displayName": "Unknown",
+			"id": "d43735e8-0936-4364-bce3-d5054c45a678"
+		},
+		"lastModifiedTimestamp": "2025-02-01T15:17:02.804Z",
+		"_editSessionToken": "a200effc-88fd-4dec-9ca6-fad43d238cf4"
+	}
+]

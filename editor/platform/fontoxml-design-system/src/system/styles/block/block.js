@@ -1,0 +1,1 @@
+import{css as t}from"glamor";import o from"../reset/reset";const r=t(o,{display:"block",minHeight:0,minWidth:0});export default r;

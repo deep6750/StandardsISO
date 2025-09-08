@@ -1,0 +1,1 @@
+class e{onAfterCommand(e,r){}onAfterCommit(e,r){}onAfterRollback(e){}onBeforeBlueprintRealize(e,r,n){return true}hasPendingWork(){return false}}export default e;

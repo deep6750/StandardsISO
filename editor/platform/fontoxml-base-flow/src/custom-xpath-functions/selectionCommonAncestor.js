@@ -1,0 +1,1 @@
+import o from"./getSelectionCommonAncestor";const e=[{namespaceURI:"http://www.fontoxml.com/functions",localName:"selection-common-ancestor"},[],"node()?",e=>o(e)];export default e;

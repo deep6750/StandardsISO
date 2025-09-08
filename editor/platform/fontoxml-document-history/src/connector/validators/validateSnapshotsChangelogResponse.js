@@ -1,0 +1,1 @@
+import o from"fontoxml-connectors-standard/src/validateResponseProperty";import t from"fontoxml-connectors-standard/src/validateResponseStatus";export default function n(n){t(n,[200,400,401,403,404,500,502]);if(n.ok){o(n.body,"content")}}

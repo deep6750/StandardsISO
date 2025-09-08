@@ -1,0 +1,1 @@
+import o from"fontoxml-core/src/Hook";class c extends o{constructor(o){super();this._commandExecutedCallback=void 0;this._commandExecutedCallback=o}onAfterCommand(o,c){const t=this._commandExecutedCallback;t()}}export default c;

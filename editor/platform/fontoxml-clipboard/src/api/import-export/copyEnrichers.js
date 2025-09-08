@@ -1,0 +1,1 @@
+const e=[];const n=function n(r,t,c){e.forEach((function(e){c=e(r,t,c)}));return c};const r={executeEnrichers:n,registeredEnrichers:e};export default r;

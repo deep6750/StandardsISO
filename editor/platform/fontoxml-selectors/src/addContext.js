@@ -1,0 +1,1 @@
+const n=[];export default function o(o){n.push(o);return function o(){n.pop()}}export function log(o){console.log(`fn:trace()\n----------\n${o}\n${n.concat().reverse().join("\n")}`)}

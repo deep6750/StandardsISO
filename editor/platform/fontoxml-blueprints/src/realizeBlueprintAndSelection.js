@@ -1,0 +1,1 @@
+import t from"./blueprintQuery";export default function e(e,n,s){const o=s.startContainer;const r=s.startOffset;const c=s.endContainer;const a=s.endOffset;const i=s.isBackwards;n.realize();if(s.isEmpty){e.clearSelection();return}const f=t.getDocumentNode(n,o);const d=f.createRange();d.setStart(o,r);d.setEnd(c,a);e.select(d,i);d.detach()}

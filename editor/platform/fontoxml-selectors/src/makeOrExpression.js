@@ -1,0 +1,1 @@
+let e=e=>e,r,t;import f from"./xq";export default function n(n){if(n.length===0){return f(r||(r=e`false()`))}return n.reduce(((r,n)=>f(t||(t=e`${0} or ${0}`),r,n)))}

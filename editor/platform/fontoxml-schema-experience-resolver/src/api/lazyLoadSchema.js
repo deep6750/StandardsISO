@@ -1,0 +1,1 @@
+function e(e){if(!e){return undefined}if(typeof e==="function"){return e()}if(typeof e.then==="function"){return e}return Promise.resolve(e)}export default e;

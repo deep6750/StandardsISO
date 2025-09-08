@@ -1,0 +1,1 @@
+import t from"./deleteAfterDragOrCut";export default function o(o,e,n,i,f){if(i){const s=o.getPosition(i.startPositionId);const r=o.getPosition(i.endPositionId);if(f){e.setStart(s.container,s.offset);e.setEnd(r.container,r.offset)}else if(s.container!==r.container||s.offset!==r.offset){t(o,n,i)}}}

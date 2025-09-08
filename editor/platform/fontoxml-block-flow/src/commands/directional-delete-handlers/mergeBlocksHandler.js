@@ -1,0 +1,1 @@
+import o from"../../primitives/mergeBlocks";export default function t(t,e,i,r,c,n){const f=t.clone();const m=o(t,e,i,c,f);if(m){r(true)}}

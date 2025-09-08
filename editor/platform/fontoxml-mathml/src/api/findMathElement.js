@@ -1,0 +1,1 @@
+let t=t=>t,o;import r from"fontoxml-blueprints/src/readOnlyBlueprint";import e from"fontoxml-documents/src/documentsManager";import n from"fontoxml-selectors/src/evaluateXPathToFirstNode";import m from"fontoxml-selectors/src/xq";export default function s(s){const l=e.getNodeById(s);return n(m(o||(o=t`descendant-or-self::Q{http://www.w3.org/1998/Math/MathML}math`)),l,r)}

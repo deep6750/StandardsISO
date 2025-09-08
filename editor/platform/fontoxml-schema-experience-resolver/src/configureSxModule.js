@@ -1,0 +1,1 @@
+import a from"fontoxml-dom-namespaces/src/namespaceManager";export default function e(e){a.addNamespace("xsi","http://www.w3.org/2001/XMLSchema-instance")}

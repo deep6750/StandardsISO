@@ -1,0 +1,1 @@
+import{css as o}from"glamor";export default function l(l,r){o.global(l,r)}

@@ -1,0 +1,1 @@
+import e from"fontoxml-base-flow/src/BlueprintedCommand";import r from"../primitives/toggleNestableInlineFrame";function t(e,t,o,n,m){return r(e,t,o,n,m)}class o extends e{constructor(){super(t)}}export default o;

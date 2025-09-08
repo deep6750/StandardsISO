@@ -1,0 +1,1 @@
+import t from"./resizeRectWithOffsetRect";export default function e(e,i){return t(e,{width:0,height:0,top:i,left:0,right:0,bottom:i})}

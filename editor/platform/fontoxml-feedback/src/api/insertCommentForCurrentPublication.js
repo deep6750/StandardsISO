@@ -1,0 +1,1 @@
+import e from"./feedbackManager";export default function t(t){e.createAddingItem(t,"GLOBAL")}

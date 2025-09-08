@@ -1,0 +1,1 @@
+import e from"../../flowMetadataHelper";export default function i(i,l,o,s,t,a){const f=l?i.nextSibling:i.previousSibling;if(f&&!e.isDetached(f,o,t)&&e.isClosed(f,o,t)){s(false)}else if(!f&&e.isClosed(i.parentNode,o,t)){s(false)}}

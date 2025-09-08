@@ -1,0 +1,1 @@
+import n from"./commands/NavigateInContentCommand";import o from"./commands/NavigateToPositionCommand";export default function a(a){a.addCommand("navigate-in-content",new n).addCommand("navigate-to-position",new o)}

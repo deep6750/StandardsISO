@@ -1,0 +1,1 @@
+var e=function(e){e["block"]="block";e["frame"]="frame";e["group"]="group";e["inline"]="inline";e["table"]="table";e["text"]="text";return e}(e||{});export default e;

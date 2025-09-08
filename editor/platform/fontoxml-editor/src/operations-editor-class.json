@@ -1,0 +1,1 @@
+{"toggle-editor-class":{"steps":{"type":"action/toggleEditorClass","data":{"class":"{{class}}","forceState":"{{forceState}}"}}}}

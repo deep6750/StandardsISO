@@ -1,0 +1,1 @@
+import{css as o}from"glamor";import r from"../color/color";export const focusedBoxShadow=`0 0 8px ${r("focused-box-shadow")}`;const d=r=>o([r&&{boxShadow:focusedBoxShadow},{outline:"none"}]);export default d;

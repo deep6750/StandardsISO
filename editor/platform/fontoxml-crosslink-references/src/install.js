@@ -1,0 +1,1 @@
+import e from"fontoxml-focus-highlight-view/src/nodeHighlightManager";import o from"fontoxml-modular-ui/src/uiManager";import t from"./ui/DocumentPreviewModal";export default function i(){e.styleAsSelectionHighlight("target-element","#fdd835");o.registerReactComponent("DocumentPreviewModal",t)}

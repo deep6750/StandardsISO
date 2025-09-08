@@ -1,0 +1,1 @@
+import o from"fontoxml-base-flow/src/getLayoutType";const t=[{namespaceURI:"http://www.fontoxml.com/functions",localName:"block-layout"},["node()"],"xs:boolean",(t,a)=>o(t.domFacade,a)==="block"];export default t;

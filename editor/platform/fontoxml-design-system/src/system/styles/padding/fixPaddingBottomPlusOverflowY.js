@@ -1,0 +1,1 @@
+import t from"../applyCss";import e from"./paddingInPxByPaddingSize";function o(t){var o;if(typeof t==="object"){let o=0;if(t.vertical){o=e.get(t.vertical)}if(t.bottom){o=e.get(t.bottom)}return o}return(o=t&&e.get(t))!=null?o:undefined}const n=e=>t([{paddingBottom:0},{"::after":{content:'""',display:"block",flex:"none",height:o(e)}}]);export default n;

@@ -1,0 +1,1 @@
+class e{constructor(){this._overrideByPathname=new Map}register(e,t){this._overrideByPathname.set(e,t)}getOverrides(e){return this._overrideByPathname.get(e)}}const t=new e;export default t;

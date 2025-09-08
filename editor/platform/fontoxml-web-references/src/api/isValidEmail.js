@@ -1,0 +1,1 @@
+const a="[a-z0-9!#$%&'*+/=?^_`{|}~\\-]+(\\.[a-z0-9!#$%&'*+/=?^_`{|}~\\-]+)*";const t="([a-z0-9]([a-z0-9-]*[a-z0-9])?\\.)*([a-z0-9]([a-z0-9-]*[a-z0-9]))?";const z=new RegExp(`^(${a}@${t})$`,"i");export default function n(a){return z.test(a)}

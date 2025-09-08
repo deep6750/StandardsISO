@@ -1,0 +1,1 @@
+export default function n(n,o,t,i,c){const e=t.columnSpecifications;c.forEach((function(n,o){e[o].columnWidth=n}));return t.tableDefinition.applyToDom(t,i,n,o)}

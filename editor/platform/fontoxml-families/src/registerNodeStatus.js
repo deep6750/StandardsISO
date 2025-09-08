@@ -1,0 +1,1 @@
+import o from"fontoxml-node-status/src/DefaultStatusBadge";import t from"fontoxml-node-status/src/nodeStatusManager";export default function n(n,e,p={}){if(!p.component){p.component=o;if(!p.componentProps){p.componentProps={}}if(!p.componentProps.label){p.componentProps.label=e}}t.register(n,e,p.component,p.componentProps,p.groupName,p.hideInFilter)}

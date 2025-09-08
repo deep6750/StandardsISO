@@ -1,0 +1,1 @@
+import o from"fontoxml-families/src/isNodeInInlineLayout";const n=[{namespaceURI:"http://www.fontoxml.com/functions",localName:"in-inline-layout"},["node()"],"xs:boolean",(n,e)=>o(e,n.domFacade)];export default n;

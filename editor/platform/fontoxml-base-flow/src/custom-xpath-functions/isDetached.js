@@ -1,0 +1,1 @@
+import e from"fontoxml-schema-experience/src/format";import r from"../flowMetadataHelper";export default function t(t,o){return r.isDetached(t,o,e)}

@@ -1,0 +1,1 @@
+import e from"fontoxml-base-flow/src/flowMetadataHelper";export default function i(i,t,l,o,r,s){let f=t?i.nextSibling:i.previousSibling;while(f&&e.isClosed(f,l,r)){if(t){i.setAfter(f)}else{i.setBefore(f)}f=t?i.nextSibling:i.previousSibling}if(!f&&e.isClosed(i.parentNode,l,r)){o(true)}}

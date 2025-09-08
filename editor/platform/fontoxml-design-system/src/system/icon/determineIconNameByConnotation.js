@@ -1,0 +1,1 @@
+export const determineIconNameByConnotation=e=>{switch(e){case"success":return"check-circle";case"warning":return"exclamation-triangle";case"error":return"fas fa-times-square";case"info":return"info-circle";default:return"car"}};

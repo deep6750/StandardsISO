@@ -1,0 +1,1 @@
+import{CANCEL_OPERATION as o}from"fontoxml-operations/src/addAction";import r from"../uiManager";export default function t({remoteDocumentIds:t}){if(!t){return o}r.go("editor",{documentIds:t});return undefined}

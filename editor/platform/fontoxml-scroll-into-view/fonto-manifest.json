@@ -1,0 +1,16 @@
+{
+	"dependencies": {
+		"fontoxml-configuration": "*",
+		"fontoxml-blueprints": "*",
+		"fontoxml-documents": "*",
+		"fontoxml-dom-utils": "*",
+		"fontoxml-operations": "*",
+		"fontoxml-selectors": "*",
+		"fontoxml-templated-views": "*",
+		"fontoxml-views": "*"
+	},
+	"devDependencies": {
+		"fontoxml-editor": "*"
+	},
+	"role": "internal"
+}

@@ -1,0 +1,1 @@
+const e=new Map;e.set("circle","50%");e.set("xs",".125rem");e.set("s",".25rem");e.set("m",".5rem");e.set("l","1rem");e.set("xl","1.5rem");export default e;

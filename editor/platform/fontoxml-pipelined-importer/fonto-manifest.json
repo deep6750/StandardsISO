@@ -1,0 +1,14 @@
+{
+	"dependencies": {
+		"fontoxml-base-flow": "*",
+		"fontoxml-blueprints": "*",
+		"fontoxml-modular-schema-experience": "*",
+		"fontoxml-validation": "*"
+	},
+	"devDependencies": {
+		"fontoxml-clipboard": "*",
+		"fontoxml-core": "*",
+		"fontoxml-vendors": "*"
+	},
+	"role": "internal"
+}

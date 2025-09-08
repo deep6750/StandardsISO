@@ -1,0 +1,1 @@
+import e from"./getCurrentHierarchyNodeId";const r=[{namespaceURI:"http://www.fontoxml.com/functions",localName:"current-hierarchy-node-id"},[],"xs:string?",r=>e(r)];export default r;

@@ -1,0 +1,1 @@
+import o from"fontoxml-selection/src/selectionManager";import e from"./modals/modalManager";export default function t(t,r){o.preventEditorFocus();let a;function l(){o.allowEditorFocus();a()}function n(){e.updateModalRenderer()}a=e.registerModal(t,{data:r});return{closeModal:l,updateModal:n}}

@@ -1,0 +1,1 @@
+import e from"./cache/createCachedComputation";import t from"./indicesManager";export default function a(a,r){return e(t.getIndexSet(),"callback-index",a,r)}
